@@ -136,6 +136,17 @@ function buildMap(list, target) {
 buildMap(STUDENT, $("#mapStudent"));
 buildMap([BYID.teacher], $("#mapTeacher"));
 
+// ---------- side navigation ----------
+var navList = $("#navList"), navBtn = $("#navBtn");
+[{id:"home", n:"", t:"Home"}].concat(MODULES).forEach(function (m) {
+  var cls = m.id === "home" ? "home" : m.id === "final" ? "sep" : "";
+  navList.appendChild(el("li", {"data-nav": m.id, "class": cls}, '<a href="#' + m.id + '"><span class="n">' + m.n + '</span><span class="t">' + m.t + '</span></a>'));
+});
+function setNav(open) { document.body.classList.toggle("nav-open", open); navBtn.setAttribute("aria-expanded", open ? "true" : "false"); }
+navBtn.addEventListener("click", function () { setNav(!document.body.classList.contains("nav-open")); });
+$("#main").addEventListener("click", function () { setNav(false); });
+document.addEventListener("keydown", function (e) { if (e.key === "Escape") setNav(false); });
+
 function refresh() {
   var n = STUDENT.filter(function (m) { return state.done[m.id]; }).length;
   var pct = Math.round(100 * n / STUDENT.length);
@@ -144,6 +155,7 @@ function refresh() {
   MODULES.forEach(function (m) {
     var li = $('[data-map="' + m.id + '"]');
     if (li) { li.classList.toggle("done", !!state.done[m.id]); $(".sr", li).textContent = state.done[m.id] ? ", completed" : ", not completed"; }
+    var nv = $('[data-nav="' + m.id + '"]'); if (nv) nv.classList.toggle("done", !!state.done[m.id]);
     var st = $('[data-status="' + m.id + '"]'); if (st) st.textContent = state.done[m.id] ? "Completed" : "";
     var b = $('[data-complete="' + m.id + '"]');
     if (b) {
@@ -224,6 +236,8 @@ function route() {
   var sec = $('.view[data-view="' + id + '"]');
   mountWidgets(sec);
   window.scrollTo(0, 0);
+  $$("[data-nav] a").forEach(function (a) { if (a.getAttribute("href") === "#" + id) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current"); });
+  setNav(false);
   var h = id === "home" ? null : $("#h-" + id);
   if (h && route.ready) h.focus({preventScroll:true});
   route.ready = true;

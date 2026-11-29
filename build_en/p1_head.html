@@ -34,7 +34,25 @@
 html{-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--bg);color:var(--fg);font-family:var(--font-body);font-size:17px;line-height:1.6;overflow-x:hidden}
 .wrap{padding-left:max(16px, env(safe-area-inset-left,0px));padding-right:max(16px, env(safe-area-inset-right,0px));padding-bottom:max(32px, env(safe-area-inset-bottom,0px))}
-.col{max-width:780px;margin:0 auto}
+.col{max-width:960px;margin:0 auto}
+.top .col{max-width:none}
+/* side navigation */
+:root{--side-w:270px;--top-h:57px}
+.side{position:fixed;z-index:9;left:0;top:calc(var(--top-h) + env(safe-area-inset-top,0px));bottom:0;width:var(--side-w);overflow-y:auto;background:var(--bg);border-right:1px solid var(--line);padding:.6rem .5rem max(1rem, env(safe-area-inset-bottom,0px)) max(.5rem, env(safe-area-inset-left,0px))}
+.side ol{list-style:none;margin:0;padding:0}
+.side li{margin:0}
+.side a{display:grid;grid-template-columns:1.9rem 1fr 14px;gap:.4rem;align-items:center;padding:.42rem .5rem;border-radius:6px;color:var(--fg);text-decoration:none;font-size:.9rem;line-height:1.25}
+.side a:hover{background:var(--surface-2)}
+.side .n{font-family:var(--font-mono);font-size:.78rem;color:var(--muted)}
+.side li.home .t{font-weight:600}
+.side li.sep{border-top:1px solid var(--line);margin-top:.4rem;padding-top:.4rem}
+.side a::after{content:"";width:10px;height:10px;border-radius:50%;border:1.5px solid var(--line)}
+.side li.home a::after{border:0}
+.side li.done a::after{background:var(--good);border-color:var(--good)}
+.side a[aria-current="page"]{background:var(--surface);box-shadow:inset 3px 0 0 var(--accent)}
+.side a[aria-current="page"] .t{color:var(--accent);font-weight:600}
+@media (min-width:1100px){#navBtn{display:none}main.wrap{margin-left:var(--side-w)}}
+@media (max-width:1099px){.side{width:min(300px,86vw);transform:translateX(-100%);visibility:hidden;transition:transform .2s,visibility .2s;box-shadow:0 0 24px rgba(0,0,0,.25)}body.nav-open .side{transform:none;visibility:visible}}
 a{color:var(--accent);text-underline-offset:2px}
 a:hover{text-decoration-thickness:2px}
 :focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:3px}
