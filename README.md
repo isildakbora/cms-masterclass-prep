@@ -30,6 +30,7 @@ Sayfalar tek dosyadır ve çevrimdışı çalışır (yalnızca yazı tipleri Go
 ## Kaynaklar / Sources
 
 - QuarkNet CMS WZH measurement: https://quarknet.org/content/cms-wzh-path-measurement
+- QuarkNet CMS Masterclass Documentation: https://quarknet.org/content/cms-masterclass-documentation
 - Olay görüntüleri / event images: QuarkNet CMS WZH Masterclass cheat sheet.
 
 Prof. Dr. Bora Işıldak, Yıldız Teknik Üniversitesi

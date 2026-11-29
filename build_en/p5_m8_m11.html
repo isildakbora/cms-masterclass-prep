@@ -127,15 +127,17 @@
   </ul>
   <p>The practice files contain the one-electron-one-muon case and the case of a green track without an ECAL deposit. Events with three leptons or with a same-charge pair do not occur in them; you may meet such events in real data.</p>
 
-  <h2>The real iSpy settings</h2>
+  <h2>The real iSpy and CIMA steps</h2>
   <ol class="steps">
-    <li>Open <a href="https://ispy-masterclass.web.cern.ch/" target="_blank" rel="noopener">iSpy-webgl</a> in an up-to-date browser and load the data file you were given.</li>
-    <li>Set the camera to <strong>Orthographic</strong> and switch to the <strong>Y-X</strong> view (the transverse view; the charge rule refers to this view).</li>
-    <li>Turn on <strong>HCal Outer</strong>, turn off <strong>Reco tracks</strong>, turn on <strong>Missing Et (PAT)</strong>.</li>
-    <li>For the mass, select the relevant tracks and press the <kbd>m</kbd> key.</li>
-    <li>Enter the result in <a href="https://cima2.web.cern.ch/index.html" target="_blank" rel="noopener">CIMA</a> together with the event number.</li>
+    <li>Open <a href="https://ispy-masterclass.web.cern.ch/" target="_blank" rel="noopener">iSpy-webgl</a> in an up-to-date browser (Firefox, Chrome, Edge or Safari). Choose the folder icon at the top left, then <strong>Open file(s) from web</strong> in the window that appears.</li>
+    <li>Choose your assigned data group (N5, N10, N25, N50 or N100) and the file in it (<code>masterclass_n.ig</code>). All 100 events of the file load; choose the first event in the list on the left and press <strong>Load</strong>.</li>
+    <li>Set the camera to <strong>Orthographic</strong> and switch to the <strong>Y-X</strong> view (the transverse view; the charge rule refers to this view). Zoom with the magnifier buttons; move between events with the right and left arrow buttons.</li>
+    <li>Turn on <strong>HCal Outer</strong> and <strong>Missing Et (PAT)</strong>. To hide the many yellow low-energy tracks, uncheck <em>show</em> under <strong>Tracks (reco.)</strong>.</li>
+    <li>If it is hard to see which way a track bends, check <strong>Show track curvature guide</strong> under <strong>Settings</strong>.</li>
+    <li>For the mass, move the mouse until a track turns grey and click; repeat for the second (and if needed third and fourth) track, then press the <kbd>m</kbd> key. The p<sub>T</sub> of a selected track appears in the table below the display; use it to decide which tracks matter.</li>
+    <li>In <a href="https://cima2.web.cern.ch/index.html" target="_blank" rel="noopener">CIMA</a>, choose your masterclass (by date), your location and your file. The file number has the form "group.file": file 6 of group N25 is 25.6. For each event choose the <strong>Final State</strong> and the <strong>Primary State</strong>, enter the mass if it is a neutral-particle candidate, and press <strong>Next</strong>.</li>
   </ol>
-  <p>For detailed screenshots and current steps, see the <a href="https://quarknet.org/cmsdoc2026" target="_blank" rel="noopener">QuarkNet CMS Masterclass documents</a>.</p>
+  <p>For a walkthrough with screenshots see the QuarkNet <a href="https://quarknet.org/content/cms-masterclass-documentation" target="_blank" rel="noopener">CMS Masterclass Documentation</a> page; for a video of the steps see the <a href="https://web.quarknet.org/mc/videos/CMSanalysis_20feb2024.mp4" target="_blank" rel="noopener">analysis screencast</a>.</p>
   <div class="callout"><b class="lbl">Note for teachers</b>In the lab, do not answer students' "What is this?" directly; with questions such as "How many tracks are there? What colour? Is there MET?", get them to apply the rule themselves.</div>
 </section>
 

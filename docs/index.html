@@ -760,15 +760,17 @@ details.faq p{margin:.4rem 0 .2rem;color:var(--fg)}
   </ul>
   <p>Alıştırma dosyalarında bir elektron ile bir müonun birlikte olduğu durum ve ECAL'de birikim bırakmayan yeşil iz durumu vardır. Üç leptonlu ya da aynı yüklü çift içeren olaylar bu dosyalarda yoktur; bunlarla gerçek veride karşılaşabilirsiniz.</p>
 
-  <h2>Gerçek iSpy ayarları</h2>
+  <h2>Gerçek iSpy ve CIMA adımları</h2>
   <ol class="steps">
-    <li><a href="https://ispy-masterclass.web.cern.ch/" target="_blank" rel="noopener">iSpy-webgl</a>'i güncel bir tarayıcıda açın ve size verilen veri dosyasını yükleyin.</li>
-    <li>Kamerayı <strong>Orthographic</strong> yapın ve <strong>Y-X</strong> görünümüne geçin (enine görünüm; yük kuralı bu görünüme göredir).</li>
-    <li><strong>HCal Outer</strong>'ı açın, <strong>Reco tracks</strong>'i kapatın, <strong>Missing Et (PAT)</strong>'ı açın.</li>
-    <li>Kütle için ilgili izleri seçin ve <kbd>m</kbd> tuşuna basın.</li>
-    <li>Sonucu <a href="https://cima2.web.cern.ch/index.html" target="_blank" rel="noopener">CIMA</a>'da olay numarasıyla birlikte girin.</li>
+    <li><a href="https://ispy-masterclass.web.cern.ch/" target="_blank" rel="noopener">iSpy-webgl</a>'i güncel bir tarayıcıda (Firefox, Chrome, Edge ya da Safari) açın. Sol üstteki klasör simgesini seçin ve açılan pencerede <strong>Open file(s) from web</strong>'i seçin.</li>
+    <li>Size atanan veri grubunu (N5, N10, N25, N50 ya da N100) ve içindeki dosyayı (<code>masterclass_n.ig</code>) seçin. Dosyadaki 100 olayın tamamı yüklenir; soldaki listeden ilk olayı seçip <strong>Load</strong>'a basın.</li>
+    <li>Kamerayı <strong>Orthographic</strong> yapın ve <strong>Y-X</strong> görünümüne geçin (enine görünüm; yük kuralı bu görünüme göredir). Büyüteç düğmeleriyle yakınlaştırın; olaylar arasında sağ ve sol ok düğmeleriyle geçin.</li>
+    <li><strong>HCal Outer</strong>'ı ve <strong>Missing Et (PAT)</strong>'ı açın. Çok sayıdaki sarı, düşük enerjili izi gizlemek için <strong>Tracks (reco.)</strong> altındaki <em>show</em> kutusunu kapatın.</li>
+    <li>Bir izin hangi yöne kıvrıldığını görmek zorsa <strong>Settings</strong>'te <strong>Show track curvature guide</strong>'ı işaretleyin.</li>
+    <li>Kütle için fareyi bir iz griye dönene kadar gezdirip tıklayın; ikinci (gerekirse üçüncü ve dördüncü) iz için tekrarlayın, sonra <kbd>m</kbd> tuşuna basın. Seçtiğiniz izin p<sub>T</sub>'si görüntünün altındaki tabloda görünür; hangi izlerin önemli olduğuna karar verirken buna bakın.</li>
+    <li><a href="https://cima2.web.cern.ch/index.html" target="_blank" rel="noopener">CIMA</a>'da masterclass'ınızı (tarihe göre), yerinizi ve dosyanızı seçin. Dosya numarası "grup.dosya" biçimindedir: N25 grubunun 6. dosyası 25.6 olur. Her olay için <strong>Final State</strong> ve <strong>Primary State</strong>'i seçin, nötr parçacık adayıysa kütleyi girin ve <strong>Next</strong>'e basın.</li>
   </ol>
-  <p>Ayrıntılı ekran görüntüleri ve güncel adımlar için <a href="https://quarknet.org/cmsdoc2026" target="_blank" rel="noopener">QuarkNet CMS masterclass belgelerine</a> bakın.</p>
+  <p>Ekran görüntüleriyle anlatım için QuarkNet <a href="https://quarknet.org/content/cms-masterclass-documentation" target="_blank" rel="noopener">CMS Masterclass Documentation</a> sayfasına, adımların videosu için <a href="https://web.quarknet.org/mc/videos/CMSanalysis_20feb2024.mp4" target="_blank" rel="noopener">analiz ekran kaydına</a> (İngilizce) bakın.</p>
   <div class="callout"><b class="lbl">Öğretmene not</b>Laboratuvarda öğrencilerin "Bu ne?" sorusuna doğrudan cevap vermeyin; "Kaç iz var? Hangi renk? MET var mı?" gibi sorularla kuralı kendilerinin uygulamasını sağlayın.</div>
 </section>
 
@@ -862,12 +864,13 @@ details.faq p{margin:.4rem 0 .2rem;color:var(--fg)}
 
   <h2>Teknik hazırlık</h2>
   <ol class="steps">
-    <li><strong>İnternet:</strong> Bütün bilgisayarlar aynı anda çevrim içi araçları kullanacak; sağlam bir bağlantı ayarlayın ve gün öncesinde aynı ağda deneyin.</li>
+    <li><strong>İnternet:</strong> Bütün bilgisayarlar aynı anda çevrim içi araçları kullanacak; sağlam bir bağlantı ayarlayın ve gün öncesinde aynı ağda deneyin. Çevrimdışı çalışma önerilmez; zorunluysa CMS masterclass koordinasyonuyla önceden iletişime geçin.</li>
     <li><strong>Tarayıcı:</strong> Güncel bir tarayıcı gerekir; iSpy-webgl WebGL kullanır. Okul bilgisayarlarında grafik sürücüsü ve tarayıcı sürümünü önceden kontrol edin.</li>
     <li><strong>iSpy'ı açma:</strong> <a href="https://ispy-masterclass.web.cern.ch/" target="_blank" rel="noopener">iSpy-webgl</a>'i açın, bir örnek veri dosyası yükleyin; Orthographic, Y-X görünümü, HCal Outer açık, Reco tracks kapalı, Missing Et (PAT) açık ayarlarını yapın; iki izi seçip <kbd>m</kbd> ile kütle hesaplatın. Bunu her bilgisayarda en az bir kez deneyin.</li>
     <li><strong>CIMA:</strong> <a href="https://cima2.web.cern.ch/index.html" target="_blank" rel="noopener">CIMA</a>'yı önce deneme ortamında (sandbox) kullanın; okulunuzun ve grupların veri dosyası atamalarını kontrol edin.</li>
-    <li><strong>Yedek:</strong> Oturumdan önce düzenleyiciye grubunuzun hangi sonuç aracını kullanacağını sorun. Size atanan CIMA çalışma alanını ya da Google Sheet'i deneyin ve bir yedeği önceden kararlaştırın.</li>
-    <li><strong>Belgeler:</strong> <a href="https://quarknet.org/content/cms-wzh-path-measurement" target="_blank" rel="noopener">WZH ölçüm sayfası</a> ve <a href="https://quarknet.org/cmsdoc2026" target="_blank" rel="noopener">CMS masterclass belgeleri</a>; hile kâğıdını her masaya basılı koyun.</li>
+    <li><strong>Veri grupları:</strong> iSpy'daki 190 veri dosyasının her birinde 100 olay vardır. Dosyalar N5, N10, N25, N50 ve N100 gruplarına ayrılır; sayı, gruptaki dosya sayısıdır. Yaklaşık 300 dört leptonlu olay her gruba eşit dağıtılmıştır: N5'te dosya başına yaklaşık 60, N100'de yaklaşık 3 dört leptonlu olay düşer. Her öğrenci çifti bir dosya analiz eder; hangi grubun kullanılacağı sınıf büyüklüğüne bağlıdır, atamayı düzenleyiciden öğrenin.</li>
+    <li><strong>Yedek:</strong> Oturumdan önce düzenleyiciye grubunuzun hangi sonuç aracını kullanacağını sorun. Size atanan CIMA çalışma alanını ya da Google Sheet'i deneyin ve bir yedeği önceden kararlaştırın. Google Sheet'te <em>Next</em> düğmesi yoktur ve sonuçlar doğrudan satırlara girilir; öğrenciler kendi dosya numaralarının (ör. 10.4) satırında çalışmalı, başkasının satırının üstüne yazmamalıdır.</li>
+    <li><strong>Belgeler:</strong> <a href="https://quarknet.org/content/cms-wzh-path-measurement" target="_blank" rel="noopener">WZH ölçüm sayfası</a> ve <a href="https://quarknet.org/cmsdoc2026" target="_blank" rel="noopener">CMS masterclass belgeleri</a>, <a href="https://quarknet.org/content/cms-masterclass-documentation" target="_blank" rel="noopener">CMS Masterclass Documentation</a> (gün akışı, öğrenci adımları, örnek tartışma soruları); hile kâğıdını her masaya basılı koyun.</li>
   </ol>
 
   <h2>Sınıf yönetimi</h2>
