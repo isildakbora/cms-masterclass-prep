@@ -1,0 +1,192 @@
+
+<!-- ================= M8 ================= -->
+<section class="view" data-view="m8" hidden>
+  <div class="goals"><h3>Öğrenme hedefleri</h3><ul>
+    <li>Değişmez kütleyi enerji ve momentumdan hesaplayabilmek.</li>
+    <li>Değişmez kütlenin neden her gözlem çerçevesinde aynı çıktığını açıklayabilmek.</li>
+    <li>Bir izi sözde hızlılık η ve azimut açısı φ ile tarif edip iki leptonlu bir olayda kütle formülünü uygulayabilmek.</li>
+    <li>Kütlenin neden yalnızca nötr parçacık adayları için girildiğini söyleyebilmek.</li>
+  </ul></div>
+
+  <h2>Görmediğimiz parçacığın kütlesi</h2>
+  <p>Z bozonu dedektöre ulaşmadan iki leptona bozunur. Elimizde yalnızca bu iki leptonun enerjileri ve momentumları vardır. Enerji ve momentum korunduğu için, ana parçacığın enerjisi ürünlerin enerjilerinin toplamına, momentumu da ürünlerin momentumlarının vektör toplamına eşittir. Buradan ana parçacığın kütlesini buluruz (<i>c</i> = 1 birimlerinde):</p>
+  <span class="eq">M² = (E<sub>1</sub> + E<sub>2</sub>)² − |<b class="vec">p</b><sub>1</sub> + <b class="vec">p</b><sub>2</sub>|²</span>
+  <p>Bu niceliğe <dfn>değişmez kütle</dfn> denir. Durgun bir tek parçacık için momentum sıfırdır ve formül E = m c²'ye indirgenir.</p>
+
+  <h2>Neden "değişmez"?</h2>
+  <p>Aynı olayı farklı hızlarda hareket eden iki gözlemci izlerse, ölçtükleri toplam enerji farklı, ölçtükleri toplam momentum da farklı çıkar. Ama E² − |<b class="vec">p</b>|² birleşimi (c = 1 birimlerinde) özel göreliliğe göre bütün gözlemciler için aynıdır. Bir çubuğu döndürünce x ve y bileşenleri değişir ama boyu değişmez; değişmez kütle de enerji–momentumun bu "boyu" gibidir.</p>
+  <p>Ana parçacığın kendi durgun çerçevesinde toplam momentum sıfırdır ve M toplam enerjiye eşittir: bu, parçacığın kütlesidir. Laboratuvarda Z yavaş da hızlı da hareket edebilir; ölçtüğümüz E ve p bu yüzden farklıdır ama M aynı kalır: hızlı hareket eden bir ana parçacık için bile yeniden oluşturulan değişmez kütle aynıdır. Böylece dedektörde ölçtüğümüz leptonlardan, ana parçacığın kütlesini doğrudan elde ederiz.</p>
+
+  <h2>Dedektörün dilinde: p<sub>T</sub>, η ve φ</h2>
+  <ul>
+    <li><dfn>φ</dfn> (fi, azimut açısı): enine düzlemde, izin x ekseniyle yaptığı açı.</li>
+    <li><dfn>η</dfn> (eta, <dfn>sözde hızlılık</dfn>): kutup açısından türetilen, izin demet eksenine göre eğimini anlatan birimsiz bir koordinat. η = −ln tan(θ/2); burada θ izin demet ekseniyle açısıdır. Demete dik bir iz için η = 0; demete yaklaştıkça |η| büyür.</li>
+    <li><dfn>cosh</dfn> (hiperbolik kosinüs): cosh x = (e<sup>x</sup> + e<sup>−x</sup>)/2.</li>
+  </ul>
+  <p>Leptonların kütlesi p<sub>T</sub>'lerinin yanında çok küçükse (E ≫ m; müon için 105,7 MeV, elektron için 0,511 MeV), formül şu yaklaşık biçime gelir:</p>
+  <span class="eq">M² ≈ 2 p<sub>T1</sub> p<sub>T2</sub> [ cosh(η<sub>1</sub> − η<sub>2</sub>) − cos(φ<sub>1</sub> − φ<sub>2</sub>) ]</span>
+  <p>Lepton kütlelerini ihmal etmek, Z örneğindeki birbirinden ayrık ve enerjik leptonlar için iyi çalışır. Neredeyse paralel izlerde hesaplayıcıdaki kütlesiz ve genel sonucu karşılaştırın.</p>
+  <p>iSpy'da izleri seçip <kbd>m</kbd> tuşuna bastığınızda program bu hesabı sizin için yapar.</p>
+  <div class="widget" data-widget="mass"></div>
+
+  <h2>Çözümlü örnek: iki müon → Z?</h2>
+  <p>Bu olayı yukarıdaki hesaplayıcıda yeniden üretmek için φ<sub>1</sub> = 28,65° ve φ<sub>2</sub> = −148,97° girin. Aşağıdaki tablo radyan kullanır.</p>
+  <div class="tbl"><table>
+    <thead><tr><th></th><th class="num">p<sub>T</sub> (GeV)</th><th class="num">η</th><th class="num">φ (rad)</th></tr></thead>
+    <tbody>
+      <tr><td>μ<sup>+</sup></td><td class="num">46</td><td class="num">0,20</td><td class="num">0,50</td></tr>
+      <tr><td>μ<sup>−</sup></td><td class="num">44</td><td class="num">−0,15</td><td class="num">−2,60</td></tr>
+    </tbody></table></div>
+  <ol class="steps">
+    <li>Farklar: η<sub>1</sub> − η<sub>2</sub> = 0,35; φ<sub>1</sub> − φ<sub>2</sub> = 3,10 rad (iki müon enine düzlemde neredeyse sırt sırta).</li>
+    <li>cosh(0,35) ≈ 1,0619; cos(3,10) ≈ −0,9991. Köşeli parantez: 1,0619 − (−0,9991) = 2,0610.</li>
+    <li>2 · 46 · 44 = 4048. M² ≈ 4048 · 2,0610 ≈ 8343 GeV².</li>
+    <li>M ≈ √8343 ≈ 91,3 GeV. Z bozonunun kütlesine (91,19 GeV) çok yakın: iyi bir Z adayı.</li>
+  </ol>
+  <p>Aynı olayı tam formülle denetleyelim: iki müonun enerjileri ≈ 46,92 GeV ve ≈ 44,50 GeV, toplam ≈ 91,42 GeV; toplam momentumun büyüklüğü ≈ 3,80 GeV. M² = 91,42² − 3,80² ≈ 8343 GeV², yani yine M ≈ 91,3 GeV. Laboratuvarda bu Z adayı küçük bir momentumla hareket ediyordu, ama hesaplanan kütle bundan etkilenmedi.</p>
+
+  <h2>Kütleyi ne zaman gireriz?</h2>
+  <p>CIMA'da kütle yalnızca <strong>nötr parçacık</strong> (NP) adayları için girilir: iki ya da dört lepton gördüğümüz olaylar (Z, Higgs, J/ψ, Υ...). W adaylarında kütle girilmez: nötrinonun boylamsal momentumu bilinmediği için tek bir olaydan W'nin kütlesi bu formülle hesaplanamaz.</p>
+</section>
+
+<!-- ================= M9 ================= -->
+<section class="view" data-view="m9" hidden>
+  <div class="goals"><h3>Öğrenme hedefleri</h3><ul>
+    <li>W, Z ve Higgs bozonlarının masterclass'ta kullanılan bozunum kanallarını sayabilmek.</li>
+    <li>Bu bozunumların iSpy'da nasıl göründüğünü örnek görüntülerden tanıyabilmek.</li>
+    <li>Rezonansı, kütle histogramındaki bir tepe olarak tanımlayabilmek.</li>
+    <li>J/ψ ve Υ mezonlarını içerikleri ve kütleleriyle bilmek.</li>
+  </ul></div>
+
+  <h2>Kısa ömürlü devler</h2>
+  <p>W, Z ve Higgs bozonları üretildikten çok kısa süre sonra daha hafif parçacıklara bozunur. Biz yalnızca bozunma ürünlerini görürüz. W ve Z en çok kuark çiftlerine bozunur; ama bunlar dedektörde <dfn>jet</dfn> denen dağınık hadron demetleri olarak görünür ve çarpışmadaki başka süreçlerle kolayca karışır. Bu yüzden masterclass'ta daha temiz görünen <strong>lepton</strong> bozunumlarını kullanırız.</p>
+  <div class="tbl"><table>
+    <thead><tr><th>Parçacık</th><th class="num">Kütle</th><th>Masterclass kanalları</th><th>iSpy'da</th></tr></thead>
+    <tbody>
+      <tr><td>W<sup>±</sup></td><td class="num">80,37 GeV</td><td>W → eν, W → μν</td><td>1 lepton + MET (genellikle &gt; 20 GeV)</td></tr>
+      <tr><td>Z</td><td class="num">91,19 GeV</td><td>Z → ee, Z → μμ</td><td>2 zıt yüklü lepton, az ya da hiç MET</td></tr>
+      <tr><td>H</td><td class="num">125,1 GeV</td><td>H → ZZ* → 4 lepton. Yıldız, Z'lerden en az birinin "sanal" (kütle kabuğu dışında) olduğunu gösterir: o lepton çiftinin kütlesi 91 GeV'den belirgin biçimde küçüktür.</td><td>4 lepton (iki zıt yüklü çift)</td></tr>
+    </tbody></table></div>
+  <p>W, e ve μ kanallarına yaklaşık eşit olasılıkla bozunur; Z de öyle. Bunun nedeni <dfn>lepton evrenselliği</dfn>dir: zayıf etkileşim elektron ve müona aynı güçle etki eder.</p>
+
+  <h2>Hile kâğıdındaki örnek olaylar</h2>
+  <div class="figrow">
+    <figure><img src="{{IMG:cs-004.jpg}}" alt="Enine görünümde W → eν adayı: merkezden çıkan yeşil kısa bir elektron izi ve ona yaklaşık zıt yönde mor bir kayıp enerji çizgisi." width="375" height="365" loading="lazy"><figcaption>W → eν: yeşil elektron izi + mor MET. Görsel: QuarkNet CMS WZH Masterclass hile kâğıdı</figcaption></figure>
+    <figure><img src="{{IMG:cs-005.jpg}}" alt="Enine görünümde W → μν adayı: müon odalarına kadar uzanan kırmızı müon izi ve mor kayıp enerji çizgisi." width="371" height="358" loading="lazy"><figcaption>W → μν: kırmızı müon izi müon odalarına ulaşır + mor MET. Görsel: QuarkNet CMS WZH Masterclass hile kâğıdı</figcaption></figure>
+    <figure><img src="{{IMG:cs-006.jpg}}" alt="Üç boyutlu görünümde Z → μμ adayı: iki kırmızı müon izi, her biri müon odalarına gidiyor." width="374" height="319" loading="lazy"><figcaption>Z → μμ: iki kırmızı müon izi. Görsel: QuarkNet CMS WZH Masterclass hile kâğıdı</figcaption></figure>
+    <figure><img src="{{IMG:cs-007.jpg}}" alt="Üç boyutlu görünümde Z → ee adayı: iki yeşil elektron izi, ECAL içinde bitiyor." width="400" height="371" loading="lazy"><figcaption>Z → ee: iki yeşil elektron izi. Görsel: QuarkNet CMS WZH Masterclass hile kâğıdı</figcaption></figure>
+    <figure><img src="{{IMG:cs-016.jpg}}" alt="Higgs → ZZ adayı: dört lepton izi; kırmızı müon izleri müon odalarına uzanıyor." width="616" height="351" loading="lazy"><figcaption>H → ZZ* → 4 lepton. Görsel: QuarkNet CMS WZH Masterclass hile kâğıdı</figcaption></figure>
+    <figure><img src="{{IMG:cs-012.jpg}}" alt="Enine görünümde H → γγ adayı: ECAL'de enerji bırakan iki foton, iz sürücüde yüksek enerjili iz yok." width="422" height="357" loading="lazy"><figcaption>H → γγ, Higgs'in başka bir bozunma kanalıdır. WZH lepton ölçümünde iki fotonlu bir giriş yoktur. Burada: iki foton, izsiz ECAL birikimleri. Görsel: QuarkNet CMS WZH Masterclass hile kâğıdı</figcaption></figure>
+  </div>
+  <p>Gerçek olaylarda bu "temiz" örneklerin yanında başka izler de bulunur. Bunlar çarpışmanın geri kalanından gelir ve hızlı analizi zorlaştırır; yine de çoğu zaman iyi bir tahmin yapılabilir. Higgs'in kütlesi iki Z'nin toplam kütlesinden (≈ 182 GeV) küçük olduğu için H → ZZ*'da Z'lerden en az biri "sanal"dır (kütle kabuğu dışında): o lepton çiftinin kütlesi 91 GeV'den belirgin biçimde küçük çıkar.</p>
+  <div class="callout info"><b class="lbl">Dikkat</b>Masterclass sınıflandırma listesinde iki fotonlu (γγ) bir kategori yoktur. Böyle bir olayla karşılaşırsanız moderatörünüze danışın.</div>
+
+  <h2>Rezonanslar: histogramdaki tepeler</h2>
+  <p>Çok sayıda olayın değişmez kütlesini bir <dfn>histograma</dfn> (kütle aralıklarına düşen olay sayısını gösteren çubuk grafiğe) koyduğumuzda, kısa ömürlü bir parçacığın kütlesinde bir tepe belirir. Bu tepeye <dfn>rezonans</dfn> denir. Tepe sonsuz ince değildir: Z'nin doğal genişliği Γ ≈ 2,50 GeV'dir. Gördüğünüz tepeyi dedektör çözünürlüğü ve kutu genişliği de etkiler. Genişlik ile ömür ters orantılıdır (τ ≈ ħ/Γ); Z'nin ömrü ≈ 3 × 10<sup>−25</sup> s'dir. Bu kadar kısa yaşayan bir parçacığı ancak ürünlerinden tanıyabiliriz.</p>
+  <h3>J/ψ ve Υ</h3>
+  <ul>
+    <li><strong>J/ψ</strong> ("ce-psi"): bir c (tılsımlı) kuark ile onun karşıtından (c <span class="bar">c</span>) oluşan bir mezon; kütlesi 3,097 GeV. J/ψ bozunumlarının yaklaşık %6'sı bir müon çifti verir; bu kanal kolay tanınır.</li>
+    <li><strong>Υ</strong> ("üpsilon"), en hafif hali Υ(1S): bir b (alt) kuark ile karşıtından (b <span class="bar">b</span>) oluşur; kütlesi 9,460 GeV. O da iki müona bozunabilir.</li>
+  </ul>
+  <p><dfn>Mezon</dfn>, bir kuark ile bir karşıt kuarktan oluşan hadrondur. İki leptonlu kütle histogramınızda ≈ 3 GeV (J/ψ), ≈ 10 GeV (Υ) ve ≈ 90 GeV (Z) civarında tepeler görmeyi bekleyebilirsiniz.</p>
+</section>
+
+<!-- ================= M10 ================= -->
+<section class="view" data-view="m10" hidden>
+  <div class="goals"><h3>Öğrenme hedefleri</h3><ul>
+    <li>Bir olayı QuarkNet WZH kurallarına göre sınıflandırabilmek.</li>
+    <li>Belirsiz olaylarda hangi kuralın uygulanacağını bilmek.</li>
+    <li>iSpy'ı masterclass ayarlarıyla açıp kütle hesaplatabilmek.</li>
+  </ul></div>
+
+  <h2>Olay laboratuvarı</h2>
+  <p>Aşağıdaki laboratuvarda iSpy'a benzeyen sadeleştirilmiş olayları sınıflandırın. Bu 40 olaylık alıştırma dosyaları bilgisayarla üretilmiştir. Nadir kanallar, onları tanımayı alıştırabilmeniz için bilerek daha sık konmuştur. Masterclass gününde, CMS'in kaydettiği gerçek çarpışmalardan oluşan ayrı bir 100 olaylık dosyayı inceleyeceksiniz. Her olay bir adaydır; amaç, kuralları hızlı ve tutarlı uygulamayı öğrenmektir.</p>
+  <div class="widget" data-widget="eventlab"></div>
+
+  <h2>Sınıflandırma kuralları</h2>
+  <div class="tbl"><table>
+    <thead><tr><th class="num">#</th><th>Gördüğünüz</th><th>Kategori</th><th>Sonra</th></tr></thead>
+    <tbody>
+      <tr><td class="num">1</td><td>1 uzun kırmızı müon izi <strong>+ MET (genellikle &gt; 20 GeV)</strong></td><td>μν (W adayı)</td><td rowspan="2">Kıvrımdan W<sup>+</sup> ya da W<sup>−</sup>; yük belirlenemezse W<sup>±</sup></td></tr>
+      <tr><td class="num">2</td><td>1 kısa yeşil elektron izi (ECAL'de biter) <strong>+ MET (genellikle &gt; 20 GeV)</strong></td><td>eν (W adayı)</td></tr>
+      <tr><td class="num">3</td><td>1 zıt yüklü müon çifti (μ<sup>+</sup>μ<sup>−</sup>)</td><td>μμ</td><td rowspan="2">Nötr parçacık (NP) adayı; kütleyi girin → 2-lepton histogramı</td></tr>
+      <tr><td class="num">4</td><td>1 zıt yüklü elektron çifti (e<sup>+</sup>e<sup>−</sup>)</td><td>ee</td></tr>
+      <tr><td class="num">5</td><td>2 zıt yüklü elektron çifti</td><td>4e</td><td rowspan="3">NP adayı; kütleyi girin → 4-lepton histogramı</td></tr>
+      <tr><td class="num">6</td><td>2 zıt yüklü müon çifti</td><td>4μ</td></tr>
+      <tr><td class="num">7</td><td>1 zıt yüklü elektron çifti + 1 zıt yüklü müon çifti</td><td>2e2μ</td></tr>
+      <tr><td class="num">—</td><td>Hiçbirine uymuyor (örneğin MET'i çok küçük olan tek bir lepton)</td><td>zoo</td><td>Sınıflanamayan olay</td></tr>
+    </tbody></table></div>
+  <p>ee ya da μμ için aynı çeşitten bir zıt yüklü çift arayın. Dört lepton için böyle iki çift arayın. Burada "elektron" pozitronları, "müon" da karşıt müonları kapsar.</p>
+  <p>Laboratuvarda (ve CIMA'da) iki şey girersiniz. <strong>Son durum</strong> gördüğünüzdür: eν, μν, ee, μμ, 4e, 4μ, 2e2μ ya da zoo. <strong>Birincil durum</strong> aday ana parçacıktır: W<sup>+</sup>, W<sup>−</sup>, W<sup>±</sup> ya da NP (nötr parçacık). Sınıflandıramadığınız bir olay için ikisinde de zoo seçin.</p>
+
+  <h3>Belirsiz olaylarda</h3>
+  <ul>
+    <li>ECAL'de enerji bırakmayan bir "elektron" izini elektron sayma; at.</li>
+    <li>Bir elektron ve bir müon varsa, p<sub>T</sub>'si düşük olanı at.</li>
+    <li>Aynı çeşitten (her iki yük işaretini de içeren) üç lepton varsa, zıt yüklü bir çift seç.</li>
+    <li>İki elektron ve bir müon varsa müonu, iki müon ve bir elektron varsa elektronu at. Sonra kalan çiftin yüklerine bak.</li>
+  </ul>
+  <p>Alıştırma dosyalarında bir elektron ile bir müonun birlikte olduğu durum ve ECAL'de birikim bırakmayan yeşil iz durumu vardır. Üç leptonlu ya da aynı yüklü çift içeren olaylar bu dosyalarda yoktur; bunlarla gerçek veride karşılaşabilirsiniz.</p>
+
+  <h2>Gerçek iSpy ayarları</h2>
+  <ol class="steps">
+    <li><a href="https://ispy-masterclass.web.cern.ch/" target="_blank" rel="noopener">iSpy-webgl</a>'i güncel bir tarayıcıda açın ve size verilen veri dosyasını yükleyin.</li>
+    <li>Kamerayı <strong>Orthographic</strong> yapın ve <strong>Y-X</strong> görünümüne geçin (enine görünüm; yük kuralı bu görünüme göredir).</li>
+    <li><strong>HCal Outer</strong>'ı açın, <strong>Reco tracks</strong>'i kapatın, <strong>Missing Et (PAT)</strong>'ı açın.</li>
+    <li>Kütle için ilgili izleri seçin ve <kbd>m</kbd> tuşuna basın.</li>
+    <li>Sonucu <a href="https://cima2.web.cern.ch/index.html" target="_blank" rel="noopener">CIMA</a>'da olay numarasıyla birlikte girin.</li>
+  </ol>
+  <p>Ayrıntılı ekran görüntüleri ve güncel adımlar için <a href="https://quarknet.org/cmsdoc2026" target="_blank" rel="noopener">QuarkNet CMS masterclass belgelerine</a> bakın.</p>
+  <div class="callout"><b class="lbl">Öğretmene not</b>Laboratuvarda öğrencilerin "Bu ne?" sorusuna doğrudan cevap vermeyin; "Kaç iz var? Hangi renk? MET var mı?" gibi sorularla kuralı kendilerinin uygulamasını sağlayın.</div>
+</section>
+
+<!-- ================= M11 ================= -->
+<section class="view" data-view="m11" hidden>
+  <div class="goals"><h3>Öğrenme hedefleri</h3><ul>
+    <li>e:μ ve W<sup>+</sup>:W<sup>−</sup> oranlarının beklenen değerlerini ve nedenlerini açıklayabilmek.</li>
+    <li>2- ve 4-leptonlu kütle histogramlarındaki tepeleri yorumlayabilmek.</li>
+    <li>Bir sayımın istatistiksel belirsizliğini √N ile tahmin edebilmek.</li>
+    <li>"Başka yere bak" etkisini (look-elsewhere) tanıyıp aşırı yorumdan kaçınabilmek.</li>
+  </ul></div>
+
+  <h2>e:μ oranı</h2>
+  <p>W ve Z bozonları elektron ve müona aynı güçle bağlanır (lepton evrenselliği). Alıştırma laboratuvarı, W → eν adaylarının sayısını W → μν adaylarının sayısına böler. Bozunma olasılıkları eşit olduğu için oranın bire yakın olması beklenir; ama seçim ve algılama verimleri gözlenen oranı değiştirebilir ve olay sayısı sınırlıdır. Sınıfın sonucu için size atanan analiz aracındaki lepton sayılarını kullanın.</p>
+
+  <h2>W<sup>+</sup>:W<sup>−</sup> oranı</h2>
+  <p>W<sup>+</sup> çoğunlukla u <span class="bar">d</span>'dan, W<sup>−</sup> çoğunlukla d <span class="bar">u</span>'dan üretilir. Proton uud olduğundan, yani iki u'ya karşı bir d değerlik kuarkı taşıdığından, W<sup>+</sup> daha sık oluşur: W<sup>+</sup>:W<sup>−</sup> &gt; 1.</p>
+  <p>Oran tam 2 değildir: <span class="bar">d</span> ve <span class="bar">u</span> karşıt kuarkları denizden gelir, deniz kuarkları her iki yükteki W'ye de katkı verir, ve u ile d kuarklarının proton içindeki momentum dağılımları farklıdır. Referans değerler:</p>
+  <ul>
+    <li>QuarkNet masterclass referansı ≈ 1,4</li>
+    <li>CMS'in 7 TeV ölçümü ≈ 1,42</li>
+    <li>13 TeV'de ≈ 1,3</li>
+  </ul>
+
+  <h2>Bir sayımın belirsizliği: √N</h2>
+  <p>Rastgele ortaya çıkan N olay sayarsanız, aynı deneyin bir tekrarı tipik olarak yaklaşık √N kadar farklı bir sayı verir (N birkaç onun üzerindeyse iyi bir yaklaşımdır). Bu, rastgele ortaya çıkan bir kategorinin sayımı için geçerlidir (ör. dosyanızdaki W<sup>+</sup> adaylarının sayısı); dosyadaki sabit olay sayısı için değil. Bağıl belirsizlik √N / N = 1/√N'dir: 100 olayda ≈ %10, 10 000 olayda ≈ %1.</p>
+  <p>Örnek: 42 W<sup>+</sup> ve 30 W<sup>−</sup> saydınız. Oran 42/30 = 1,4. İki sayının bağıl belirsizlikleri birleşince oranın bağıl belirsizliği ≈ √(1/42 + 1/30) ≈ 0,24; yani oran ≈ 1,4 ± 0,3. Bu hesap, büyük ve bağımsız sayımlar için yaklaşık bir istatistiksel belirsizliktir. Sayılardan biri sıfırsa bu formül çalışmaz, ama ölçülen oran yine söylenebilir (ör. 0/30 = 0). Bu sonuç 1,0'dan da 1,7'den de kesin olarak ayrılamaz. Bu yüzden bütün grupların ve okulların verileri birleştirilir: olay sayısı arttıkça belirsizlik küçülür.</p>
+
+  <h2>Kütle histogramları</h2>
+  <h3>2 lepton</h3>
+  <p>Beklenen tepeler: ≈ 3 GeV (J/ψ), ≈ 10 GeV (Υ) ve ≈ 90 GeV (Z). Hangi tepenin en yüksek olduğu örneğinize ve kutu genişliklerine bağlıdır.</p>
+  <h3>4 lepton</h3>
+  <ul>
+    <li>≈ 90 GeV: dört leptona bozunan Z'ler (Z → 4ℓ).</li>
+    <li>≈ 125 GeV: olası Higgs adayları. 125 GeV civarındaki birkaç olay bir Higgs bozunumuyla uyumludur, ama arka plan da böyle olaylar üretebilir. Masterclass örneği, bu bölgeden bir Higgs sinyali ortaya koymak için çok küçüktür.</li>
+    <li>≈ 180 GeV'in üstü: iki gerçek Z bozonunun birlikte üretildiği ZZ çiftleri.</li>
+    <li>Ayrıca küçük, rastgele tümsekler.</li>
+  </ul>
+
+  <h2>Başka yere bak etkisi</h2>
+  <p>Histogramda çok sayıda kutu varsa, bunlardan birinin şans eseri yukarı fırlaması beklenen bir şeydir. Örneğin bir kutunun ortalamasının en az iki standart sapma üstüne dalgalanma olasılığı ≈ %2,3 ise (tek yönlü, çan eğrisi yaklaşımında), 50 kutulu bir histogramda böyle bir tümseği ortalama ≈ 1 kutuda görmeyi bekleriz. Buna <dfn>başka yere bak etkisi</dfn> (look-elsewhere effect) denir: "Bir yerde" bir tümsek bulmak, belirli bir kütlede beklenen bir tepe bulmaktan çok daha kolaydır. Yeni bir parçacık iddiası için fizikçiler bu yüzden çok yüksek bir anlamlılık ister ve sonucu başka verilerle sınar.</p>
+
+  <h2>Videokonferansa hazırlık</h2>
+  <p>Videokonferansta okulunuzun sonuçlarını paylaşacak ve CERN'deki moderatörlere soru sorabileceksiniz. Hazırlanırken şunları düşünün:</p>
+  <ul>
+    <li>e:μ ve W<sup>+</sup>:W<sup>−</sup> oranınız kaç? Belirsizliği aşağı yukarı ne kadar?</li>
+    <li>2-lepton histogramınızda hangi tepeleri görüyorsunuz? Beklenen yerlerde mi?</li>
+    <li>4-lepton histogramınızda 125 GeV civarında aday var mı? Bundan ne sonuç çıkarabilirsiniz, ne çıkaramazsınız?</li>
+    <li>Sınıflandırmakta en çok zorlandığınız olay hangisiydi, neden?</li>
+    <li>Moderatöre sormak istediğiniz bir soru: ör. "CMS'te bir olayın kaydedilmesine nasıl karar veriliyor?" ya da "Higgs'in keşfinde hangi kanallar kullanıldı?"</li>
+  </ul>
+  <div class="callout"><b class="lbl">Öğretmene not</b>Kendi sonuçlarınızı tartışırken farklı grupların oranlarını yan yana yazmak, √N fikrini somutlaştırır: küçük gruplar daha çok dağılır, birleşik sonucun belirsizliği küçülür ve genellikle referans değere daha yakın düşer.</div>
+</section>

@@ -1,0 +1,164 @@
+
+<!-- ================= M4 ================= -->
+<section class="view" data-view="m4" hidden>
+  <div class="goals"><h3>Öğrenme hedefleri</h3><ul>
+    <li>Bir parçacığın algılanabilmesi için madde ile nasıl etkileşmesi gerektiğini açıklayabilmek.</li>
+    <li>Yüklü parçacıkların, fotonların, hadronların ve nötrinoların maddeyle etkileşme yollarını eşleştirebilmek.</li>
+    <li>İz sürücü, kalorimetre, sintilatör + fotoçoğaltıcı ve gazlı dedektörün çalışma ilkesini özetleyebilmek.</li>
+    <li>Monte Carlo üretimi → dedektör simülasyonu → veri analizi zincirini tarif edebilmek.</li>
+  </ul></div>
+
+  <h2>Ne beklediğimizi bilmeden ne bulduğumuzu anlayamayız</h2>
+  <p>Deneysel parçacık fiziğinde doğayı bilgisayarda taklit ederiz: Standart Model'in ya da öngördüğümüz yeni fiziğin ürettiği olayları üretir, bunların dedektörümüzde nasıl sinyaller bırakacağını hesaplarız. Zincir üç adımdır:</p>
+  <ol class="steps">
+    <li><strong>Monte Carlo olay üretimi.</strong> <dfn>Monte Carlo</dfn>, rastgele sayılarla olasılık dağılımlarından örnek çeken hesaplama yöntemidir. Kuramın öngördüğü olasılıklarla sanal çarpışmalar üretilir.</li>
+    <li><strong>Dedektör simülasyonu</strong> (yine Monte Carlo). Üretilen parçacıkların dedektör malzemesinden geçişi ve bıraktıkları sinyaller adım adım hesaplanır.</li>
+    <li><strong>Veri analizi.</strong> Gerçek veriler simülasyonla karşılaştırılır. Bulmak istediğimiz şeyi hangi dedektörle bulabileceğimizi de böyle anlarız.</li>
+  </ol>
+
+  <h2>Bir parçacık nasıl algılanır?</h2>
+  <p>Bir parçacığı algılamak için dedektörün malzemesiyle etkileşmesi ve ölçülebilir bir enerji bırakması gerekir. Bu enerjiyi elektriksel bir sinyale (genellikle bir potansiyel farkı ya da akıma) dönüştürebilirsek ölçebiliriz.</p>
+  <div class="tbl"><table>
+    <thead><tr><th>Parçacık</th><th>Başlıca etkileşim yolları</th></tr></thead>
+    <tbody>
+      <tr><td>Yüklü parçacıklar</td><td><dfn>İyonlaşma</dfn> (atomlardan elektron koparma), <dfn>frenleme ışınımı</dfn> (Bremsstrahlung: yön değiştiren yükün foton salması; özellikle elektronlar için önemli), <dfn>Čerenkov ışınımı</dfn> (ortamdaki ışık hızından hızlı giden yükün ışık konisi salması)</td></tr>
+      <tr><td>Hadronlar</td><td>Çekirdeklerle <dfn>nükleer etkileşimler</dfn> (güçlü etkileşim)</td></tr>
+      <tr><td>Foton</td><td><dfn>Fotoelektrik olay</dfn> (düşük enerji), <dfn>Compton saçılması</dfn> (orta enerji), <dfn>elektron–pozitron çifti üretimi</dfn> (enerji 1,022 MeV'den büyükse mümkündür; yüksek enerjide baskındır)</td></tr>
+      <tr><td>Nötrino</td><td>Elektrik ya da renk yükü yoktur; zayıf etkileşimleri o kadar seyrektir ki çarpışma dedektörlerinden neredeyse her zaman iz bırakmadan geçer</td></tr>
+    </tbody></table></div>
+  <p>Eski <dfn>bulut</dfn> ve <dfn>kabarcık odalarında</dfn> yüklü parçacığın geride bıraktığı iyonlar, damlacık ya da kabarcık zincirleri oluşturur ve iz fotoğraflanabilir. Bugünkü dedektörler aynı fikri elektronik olarak uygular.</p>
+
+  <h2>İz sürücüler</h2>
+  <p><dfn>İz sürücü</dfn> (tracker), yüklü bir parçacığın geçtiği noktaları çok hassas ölçer; noktalar birleştirilince iz ortaya çıkar. CMS'in iz sürücüsü silisyumdur: yüklü parçacık silisyumda elektron–boşluk çiftleri oluşturur, bu yük küçük şerit ve piksellerde toplanır. İz sürücü parçacığı durdurmamaya çalışır; bu yüzden olabildiğince az malzemeyle yapılır. Manyetik alan içinde izin kıvrımından yükün işareti ve enine momentum bulunur (Modül 6).</p>
+
+  <h2>Gazlı dedektörler</h2>
+  <p>Gazın içinden geçen yüklü parçacık gaz atomlarını iyonlaştırır. Yüksek gerilim altındaki bir telin çevresinde bu elektronlar çoğalır ve ölçülebilir bir akım darbesi oluşur. <dfn>Geiger–Müller sayacı</dfn> bu ilkenin en basit örneğidir: tek bir telle parçacığı sayar.</p>
+  <p><dfn>Çok telli orantılı oda</dfn> ise iki katot levha arasına gerilmiş çok sayıda anot teli kullanır. Böylece geniş bir alanda, birim zamanda çok daha fazla ölçüm yapılabilir; yüklü parçacıkların izi sürülebilir ve birim yolda kaybedilen enerjiden (dE/dx) parçacık tanımlanabilir. Katot şeritlerindeki sinyal dağılımının merkezi, kullanılan düzene göre ≈ 50–300 μm hassasiyetle bulunabilir. Bu dedektörü geliştiren Georges Charpak 1992 Nobel Fizik Ödülü'nü aldı. CMS'in müon odaları da gazlı dedektörlerdir.</p>
+
+  <h2>Kalorimetreler</h2>
+  <p><dfn>Kalorimetre</dfn>, parçacığı durdurarak enerjisini ölçer. Yüksek enerjili bir elektron ya da foton yoğun bir malzemeye girince bir <dfn>parçacık sağanağı</dfn> (duş) başlar: frenleme ışınımı ve çift üretimi birbirini izler. Sağanaktaki parçacık sayısı bir en büyük değere kadar artar, sonra parçacıkların enerjisi azaldıkça düşer. Sağanağın toplam sinyali, iyi bir yaklaşıkla gelen parçacığın enerjisiyle orantılıdır.</p>
+  <ul>
+    <li><strong>Örneklemeli kalorimetre:</strong> yoğun soğurucu katmanlar ile ışık algılayan (sintilatör) katmanlar art arda dizilir; algılayıcı, içinden geçen parçacık sayısıyla orantılı sinyal üretir. CMS hadronik kalorimetresinin (HCAL) fıçı ve uç kapak bölümlerinde pirinç soğurucu ve plastik sintilatör kullanılır.</li>
+    <li><strong>Homojen kalorimetre:</strong> malzemenin kendisi hem soğurur hem ışık üretir. CMS'in elektromanyetik kalorimetresi (ECAL) çok yoğun kurşun tungstat (PbWO<sub>4</sub>) kristallerinden yapılmıştır. Kurşun tungstat kristalleri kısa bir sintilasyon ışığı parıltısı yayar. Duyarlı ışık algılayıcıları bu ışığı ölçer; kalibrasyon sinyali bırakılan enerjiye çevirir.</li>
+  </ul>
+
+  <h2>Sintilatörler ve fotoçoğaltıcı tüpler</h2>
+  <p><dfn>Sintilatör</dfn>, içinden yüklü parçacık geçince kısa bir ışık parıltısı yayan malzemedir. Bu zayıf ışık bir <dfn>fotoçoğaltıcı tüp</dfn> (PMT, Photomultiplier Tube) ile elektrik sinyaline çevrilebilir: ışık önce fotokatotta fotoelektrik olayla elektron koparır; elektron, art arda dizilmiş ve gittikçe yüksek gerilimdeki elektrotlara (dinotlara) çarparak her basamakta çoğalır. Sonunda tek bir fotoelektrondan bile ölçülebilir bir akım darbesi elde edilebilir. (Modern dedektörlerde aynı işi yapan yarı iletken ışık algılayıcıları da kullanılır.)</p>
+
+  <div class="callout"><b class="lbl">Öğretmene not</b>Bulut odası gösterisi bu modülün "iyonlaşma izi" fikrini doğrudan gösterir; QuarkNet de günün başında böyle bir gösteri deneyi önerir.</div>
+</section>
+
+<!-- ================= M5 ================= -->
+<section class="view" data-view="m5" hidden>
+  <div class="goals"><h3>Öğrenme hedefleri</h3><ul>
+    <li>CMS'in katmanlarını içten dışa sıralayıp her birinin ne ölçtüğünü söyleyebilmek.</li>
+    <li>Elektron, foton, yüklü ve yüksüz hadron, müon ve nötrinonun dedektördeki imzasını ayırt edebilmek.</li>
+    <li>iSpy'daki renk dilini (yeşil elektron, kırmızı müon, mor kayıp enerji) okuyabilmek.</li>
+  </ul></div>
+
+  <h2>Bir soğan gibi katmanlar</h2>
+  <p>CMS, çarpışma noktasını saran silindirik bir dedektördür: ≈ 21 m uzunluğunda, 15 m çapında ve ≈ 14 000 ton ağırlığındadır. İçten dışa katmanları:</p>
+  <div class="tbl"><table>
+    <thead><tr><th>Katman</th><th>Ne yapar?</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Silisyum iz sürücü</strong><br><small>dış yarıçap ≈ 1,1 m</small></td><td>Yüklü parçacıkların izlerini ölçer; kıvrımdan yükün işareti ve enine momentum bulunur.</td></tr>
+      <tr><td><strong>ECAL</strong> elektromanyetik kalorimetre<br><small>≈ 76 000 PbWO<sub>4</sub> kristali</small></td><td>Elektronları ve fotonları durdurup enerjilerini ölçer.</td></tr>
+      <tr><td><strong>HCAL</strong> hadronik kalorimetre<br><small>pirinç + sintilatör (fıçı ve uç kapaklar)</small></td><td>Hadronları (proton, nötron, pion...) durdurup enerjilerini ölçer.</td></tr>
+      <tr><td><strong>Süperiletken solenoid</strong><br><small>iç çap 6 m, B = 3,8 T</small></td><td>İz sürücüdeki yüklü parçacıkların yolunu büken güçlü manyetik alanı üretir.</td></tr>
+      <tr><td><strong>Müon odaları</strong><br><small>demir dönüş boyunduruğu içinde</small></td><td>Bütün iç katmanları geçebilen müonları algılar.</td></tr>
+    </tbody></table></div>
+  <p><dfn>Tesla</dfn> (T) manyetik alan birimidir; 3,8 T, Dünya'nın manyetik alanından yaklaşık yüz bin kat (10<sup>5</sup> mertebesinde) güçlüdür. <dfn>Dönüş boyunduruğu</dfn>, mıknatısın alan çizgilerini dışarıda geri toplayan demir yapıdır.</p>
+
+  <h2>Parçacık imzaları</h2>
+  <p>Her parçacık türü katmanlarda farklı bir iz bırakır. Bu iz desenine <dfn>imza</dfn> diyoruz:</p>
+  <div class="tbl"><table>
+    <thead><tr><th>Parçacık</th><th>İz sürücü</th><th>ECAL</th><th>HCAL</th><th>Müon odaları</th></tr></thead>
+    <tbody>
+      <tr><td>Elektron</td><td>iz</td><td>enerjisinin neredeyse tamamı</td><td>—</td><td>—</td></tr>
+      <tr><td>Foton</td><td>iz yok (dönüşmemişse)</td><td>enerjisinin neredeyse tamamı</td><td>—</td><td>—</td></tr>
+      <tr><td>Yüklü hadron</td><td>iz</td><td>biraz</td><td>büyük kısmı</td><td>—</td></tr>
+      <tr><td>Yüksüz hadron</td><td>iz yok</td><td>az</td><td>büyük kısmı</td><td>—</td></tr>
+      <tr><td>Müon</td><td>iz</td><td>çok az</td><td>çok az</td><td>iz</td></tr>
+      <tr><td>Nötrino</td><td colspan="4">hiçbir şey; olası varlığı yalnızca kayıp enine momentumdan çıkarılır (Modül 7)</td></tr>
+    </tbody></table></div>
+  <p>Elektron ve foton ikisi de ECAL'de durur; farkı iz sürücü söyler. Elektronun genellikle çarpışma noktasından başlayan ve ECAL birikimiyle eşleşen bir izi vardır. Dönüşmemiş bir fotonun ECAL birikimi vardır ama böyle bir izi yoktur. Dönüşmüş bir foton, iz sürücünün içinde başlayan iki iz bırakabilir.</p>
+  <div class="widget" data-widget="signatures"></div>
+
+  <h2>iSpy'da renkler</h2>
+  <p>Olay görüntüleyici gerçek renkleri değil, okumayı kolaylaştıran yapay renkleri kullanır. Masterclass hile kâğıdındaki (ve bu setteki) gelenek:</p>
+  <ul>
+    <li><span style="color:var(--trk-e);font-weight:600">Yeşil</span>: elektron izi (kısa; ECAL'de biter).</li>
+    <li><span style="color:var(--trk-mu);font-weight:600">Kırmızı</span>: müon izi (uzun; müon odalarına kadar gider). Müon odaları da kırmızı çerçeveyle çizilir.</li>
+    <li><span style="color:var(--met);font-weight:600">Mor/macenta ok</span>: kayıp enine momentum (büyüklüğü MET'tir).</li>
+    <li><span style="color:var(--ecal);font-weight:600">Açık mavi</span>: ECAL; <span style="color:var(--hcal);font-weight:600">sarı</span>: HCAL dış katmanı.</li>
+  </ul>
+  <figure>
+    <img src="{{IMG:cs-013.jpg}}" alt="iSpy'da iki olay: solda elektron izleri, ECAL silindiri ve HCAL dış katmanı; sağda bir müon izi, müon odaları ve müon isabetleri ile kayıp momentum çizgisi etiketlenmiş." width="1221" height="457" loading="lazy">
+    <figcaption>Olayların öğeleri, etiketli. Bu görselde renkler farklı bir ayarla çizilmiştir (ör. HCAL mavi, müon odaları camgöbeği); etiketler hangi öğenin ne olduğunu gösterir. Görsel: QuarkNet CMS WZH Masterclass hile kâğıdı</figcaption>
+  </figure>
+</section>
+
+<!-- ================= M6 ================= -->
+<section class="view" data-view="m6" hidden>
+  <div class="goals"><h3>Öğrenme hedefleri</h3><ul>
+    <li>Enine momentumu (p<sub>T</sub>) tanımlayabilmek.</li>
+    <li>Manyetik alanda iz yarıçapını r = p<sub>T</sub> / (0,3 B) ile hesaplayabilmek.</li>
+    <li>iSpy enine görünümünde izin kıvrılma yönünden yükü bulabilmek.</li>
+    <li>Yüksek momentumlu izlerde yükü belirlemenin neden zorlaştığını açıklayabilmek.</li>
+  </ul></div>
+
+  <h2>Enine momentum</h2>
+  <p>Proton demetlerinin hareket ettiği doğrultuya <dfn>demet ekseni</dfn> (z ekseni) diyelim. Bir parçacığın momentumunun demet eksenine dik bileşenine <dfn>enine momentum</dfn> denir ve p<sub>T</sub> ile gösterilir ("p-T"). iSpy'ın <dfn>enine görünümü</dfn> (Y-X görünümü), dedektöre demet ekseni boyunca baktığımız görünümdür; bu görünümde bir izin yarıçapı, verilen alan ve yük için p<sub>T</sub>'yi verir.</p>
+
+  <h2>Manyetik alan izi büker</h2>
+  <p>Manyetik alanda hareket eden yüklü parçacığa, hızına dik bir kuvvet etki eder (<dfn>Lorentz kuvveti</dfn>). Bu kuvvet parçacığın süratini değiştirmez. Demet boyunca uzanan düzgün bir alanda yüklü bir parçacık genellikle bir sarmal (helis) çizer. Bu sarmalın enine düzlemdeki izdüşümü bir çemberdir. Alan ve yükün büyüklüğü sabitken yarıçap enine momentumu verir. Kıvrılma yönü yükün işaretini, izin demete göre ne kadar eğik olduğu da demet boyunca momentumu verir. Birim yüklü bir parçacık için enine çemberin yarıçapı:</p>
+  <span class="eq">r [m] = p<sub>T</sub> [GeV/c] / (0,3 · B [T])</span>
+  <p>CMS'te B = 3,8 T, yani 0,3 · B = 1,14. Örnekler:</p>
+  <div class="tbl"><table>
+    <thead><tr><th class="num">p<sub>T</sub></th><th class="num">r</th><th>iz sürücüde (yarıçap ≈ 1,1 m) görünüş</th></tr></thead>
+    <tbody>
+      <tr><td class="num">≈ 0,63 GeV</td><td class="num">≈ 0,55 m</td><td>çapı iz sürücünün yarıçapına eşit; daha düşük p<sub>T</sub>'li izler iz sürücünün içinde dönüp kıvrılır</td></tr>
+      <tr><td class="num">1 GeV</td><td class="num">≈ 0,88 m</td><td>belirgin biçimde kıvrık</td></tr>
+      <tr><td class="num">10 GeV</td><td class="num">≈ 8,8 m</td><td>hafif kıvrık</td></tr>
+      <tr><td class="num">40 GeV</td><td class="num">≈ 35 m</td><td>neredeyse düz</td></tr>
+    </tbody></table></div>
+  <p>Ne kadar düz göründüğünü <dfn>sagitta</dfn> ile ölçebiliriz. İz üzerindeki iki noktayı düz bir kirişle birleştirin. Kirişin uzunluğu L olsun. Sagitta s, kirişten yaya olan en büyük uzaklıktır. L, r'den çok küçükse s ≈ L² / (8 r). L = 1,1 m için 10 GeV'lik izde s ≈ 1,7 cm, 40 GeV'lik izde s ≈ 4 mm'dir. Yani W ve Z bozunumlarından gelen yüksek p<sub>T</sub>'li leptonların kıvrımı gözle zor seçilir; görüntüyü büyütmek ve izin iki ucuna dikkatle bakmak gerekir.</p>
+
+  <h2>Kıvrımdan yük</h2>
+  <p>Aynı alanda pozitif ve negatif yükler zıt yönlere kıvrılır. iSpy enine görünümünde (Y-X, QuarkNet geleneği):</p>
+  <ul>
+    <li><strong>pozitif</strong> iz, merkezden dışarı giderken <strong>saat yönünde</strong>,</li>
+    <li><strong>negatif</strong> iz, <strong>saat yönünün tersine</strong> kıvrılır.</li>
+  </ul>
+  <p>Bu kural görünümün yönüne bağlıdır: dedektöre öbür taraftan bakarsanız yönler yer değiştirir. Bu yüzden her zaman Y-X görünümünü kullanın. W adaylarında yük, W<sup>+</sup> mi W<sup>−</sup> mi olduğunu belirler: W<sup>+</sup> → pozitif lepton, W<sup>−</sup> → negatif lepton.</p>
+  <div class="widget" data-widget="curvature"></div>
+  <div class="callout"><b class="lbl">Öğretmene not</b>Kıvrım çok az ise öğrenciler W<sup>±</sup> ("yük belirlenemedi") seçeneğini kullanabilir. Yükü tahmin etmeye zorlamak W<sup>+</sup>:W<sup>−</sup> oranını bozabilir.</div>
+</section>
+
+<!-- ================= M7 ================= -->
+<section class="view" data-view="m7" hidden>
+  <div class="goals"><h3>Öğrenme hedefleri</h3><ul>
+    <li>Momentum korunumunu enine düzlemde uygulayabilmek.</li>
+    <li>Kayıp enine momentum vektörünü ve büyüklüğü olan MET'i tanımlayıp yönünü bulabilmek.</li>
+    <li>Nötrinonun neden neredeyse her zaman CMS'ten görünmeden kaçtığını açıklayabilmek.</li>
+    <li>MET'i W ve Z adaylarını ayırmak için kullanabilmek.</li>
+  </ul></div>
+
+  <h2>Hayalet parçacık</h2>
+  <p><dfn>Nötrino</dfn> kütlesi çok küçük, elektrik ve renk yükü olmayan bir leptondur. Zayıf etkileşimleri o kadar seyrektir ki CMS'ten neredeyse her zaman hiçbir iz bırakmadan kaçar. W bozonu bir elektron ya da müon ile bir nötrinoya bozunduğunda nötrinoyu göremeyiz. Bu alıştırmada olası varlığını momentum dengesizliğinden çıkarırız.</p>
+
+  <h2>Enine düzlemde momentum dengesi</h2>
+  <p>Çarpışmadan önce protonlar demet ekseni boyunca hareket eder; enine momentumları sıfıra çok yakındır. Momentum korunduğu için çarpışmadan sonra bütün parçacıkların enine momentumlarının vektör toplamı da ≈ 0 olmalıdır.</p>
+  <p>Yeniden oluşturulan parçacıkların enine momentum vektörlerini ok gibi uç uca ekleyin. Bu toplamın tersi <dfn>kayıp enine momentum</dfn> vektörüdür, <b class="vec">p</b><sub>T</sub><sup>miss</sup>. Büyüklüğüne <dfn>MET</dfn> (missing transverse energy, kayıp enine enerji; E<sub>T</sub><sup>miss</sup>) denir. Bu dengesizliği bir nötrino oluşturabilir, ama dedektör etkileri de katkıda bulunabilir.</p>
+  <span class="eq"><b class="vec">p</b><sub>T</sub><sup>miss</sup> = − Σ <b class="vec">p</b><sub>T</sub> (yeniden oluşturulan bütün parçacıklar), MET = |<b class="vec">p</b><sub>T</sub><sup>miss</sup>|</span>
+  <p>Neden yalnızca enine? Çünkü çarpışan kuark ve gluonların demet ekseni boyunca ne kadar momentum taşıdığını bilmeyiz (Modül 3); başlangıçtaki boylamsal momentum bilinmediği için boylamsal dengeyi kuramayız.</p>
+  <div class="widget" data-widget="met"></div>
+
+  <h2>W mi, Z mi?</h2>
+  <ul>
+    <li><strong>W → ℓν</strong> (ℓ: elektron ya da müon): tek bir elektron ya da müon ile birlikte büyük bir MET (genellikle 20 GeV'den büyük) bir W → ℓν bozunumunu düşündürür. Görünmeyen ürün nötrinodur; W önerilen ana parçacıktır. W'nin enine momentumu küçükse lepton ile nötrino enine düzlemde neredeyse zıt yönleri gösterir.</li>
+    <li><strong>Z → ℓℓ</strong>: iki görünen, zıt yüklü lepton; MET genellikle 20 GeV'den küçüktür ya da hiç yoktur.</li>
+  </ul>
+  <p>Ölçüm hataları ve dedektörün göremediği bölgeler de küçük bir MET oluşturabilir. Bu yüzden 20 GeV kesin bir sınır değil, iyi çalışan bir yol göstericidir. 20 GeV civarında sınıflandırmanız için olayın geri kalanına bakın.</p>
+  <div class="callout"><b class="lbl">Öğretmene not</b>QuarkNet'in "The Case of the Hidden Neutrino" etkinliği, momentum vektörlerini kâğıt üzerinde toplayarak aynı fikri işler.</div>
+</section>

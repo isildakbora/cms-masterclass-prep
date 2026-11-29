@@ -1,0 +1,191 @@
+<!-- ================= M8 ================= -->
+<section class="view" data-view="m8" hidden>
+  <div class="goals"><h3>Learning goals</h3><ul>
+    <li>Calculate the invariant mass from energy and momentum.</li>
+    <li>Explain why the invariant mass comes out the same in every frame of observation.</li>
+    <li>Describe a track using pseudorapidity η and azimuthal angle φ, and apply the mass formula to an event with two leptons.</li>
+    <li>Say why a mass is entered only for neutral-particle candidates.</li>
+  </ul></div>
+
+  <h2>The mass of a particle we do not see</h2>
+  <p>A Z boson decays into two leptons before it reaches the detector. All we have are the energies and momenta of these two leptons. Because energy and momentum are conserved, the energy of the parent particle equals the sum of the energies of the products, and its momentum equals the vector sum of the momenta of the products. From this we find the mass of the parent particle (in units where <i>c</i> = 1):</p>
+  <span class="eq">M² = (E<sub>1</sub> + E<sub>2</sub>)² − |<b class="vec">p</b><sub>1</sub> + <b class="vec">p</b><sub>2</sub>|²</span>
+  <p>This quantity is called the <dfn>invariant mass</dfn>. For a single particle at rest the momentum is zero and the formula reduces to E = m c².</p>
+
+  <h2>Why "invariant"?</h2>
+  <p>If two observers moving at different speeds watch the same event, the total energy they measure is different and so is the total momentum. But the combination E² − |<b class="vec">p</b>|² (in units where c = 1) is the same for all observers according to special relativity. When you rotate a rod, its x and y components change but its length does not; the invariant mass is like this "length" of the energy–momentum.</p>
+  <p>In the parent particle's own rest frame the total momentum is zero and M equals the total energy: this is the mass of the particle. In the laboratory the Z can move slowly or fast; the E and p we measure are therefore different, but M stays the same: the reconstructed invariant mass is the same even for a fast-moving parent. In this way, from the leptons measured in the detector, we obtain the mass of the parent particle directly.</p>
+
+  <h2>In the language of the detector: p<sub>T</sub>, η and φ</h2>
+  <ul>
+    <li><dfn>φ</dfn> (phi, azimuthal angle): in the transverse plane, the angle of the track with the x axis.</li>
+    <li><dfn>η</dfn> (eta, <dfn>pseudorapidity</dfn>): a dimensionless coordinate derived from the polar angle, describing the inclination of the track relative to the beam axis. η = −ln tan(θ/2), where θ is the angle of the track with the beam axis. For a track perpendicular to the beam, η = 0; |η| grows as the track gets closer to the beam.</li>
+    <li><dfn>cosh</dfn> (hyperbolic cosine): cosh x = (e<sup>x</sup> + e<sup>−x</sup>)/2.</li>
+  </ul>
+  <p>If the mass of the leptons is very small compared with their p<sub>T</sub> (E ≫ m; 105.7 MeV for the muon, 0.511 MeV for the electron), the formula takes this approximate form:</p>
+  <span class="eq">M² ≈ 2 p<sub>T1</sub> p<sub>T2</sub> [ cosh(η<sub>1</sub> − η<sub>2</sub>) − cos(φ<sub>1</sub> − φ<sub>2</sub>) ]</span>
+  <p>Neglecting lepton masses works well for the separated, energetic leptons in the Z example. For nearly parallel tracks, compare the massless and the general result in the calculator.</p>
+  <p>When you select tracks in iSpy and press the <kbd>m</kbd> key, the program does this calculation for you.</p>
+  <div class="widget" data-widget="mass"></div>
+
+  <h2>Worked example: two muons → Z?</h2>
+  <p>To reproduce this event in the calculator above, enter φ<sub>1</sub> = 28.65° and φ<sub>2</sub> = −148.97°. The table below uses radians.</p>
+  <div class="tbl"><table>
+    <thead><tr><th></th><th class="num">p<sub>T</sub> (GeV)</th><th class="num">η</th><th class="num">φ (rad)</th></tr></thead>
+    <tbody>
+      <tr><td>μ<sup>+</sup></td><td class="num">46</td><td class="num">0.20</td><td class="num">0.50</td></tr>
+      <tr><td>μ<sup>−</sup></td><td class="num">44</td><td class="num">−0.15</td><td class="num">−2.60</td></tr>
+    </tbody></table></div>
+  <ol class="steps">
+    <li>Differences: η<sub>1</sub> − η<sub>2</sub> = 0.35; φ<sub>1</sub> − φ<sub>2</sub> = 3.10 rad (the two muons are almost back to back in the transverse plane).</li>
+    <li>cosh(0.35) ≈ 1.0619; cos(3.10) ≈ −0.9991. The square bracket: 1.0619 − (−0.9991) = 2.0610.</li>
+    <li>2 · 46 · 44 = 4048. M² ≈ 4048 · 2.0610 ≈ 8343 GeV².</li>
+    <li>M ≈ √8343 ≈ 91.3 GeV. Very close to the mass of the Z boson (91.19 GeV): a good Z candidate.</li>
+  </ol>
+  <p>Let us check the same event with the full formula: the energies of the two muons are ≈ 46.92 GeV and ≈ 44.50 GeV, a total of ≈ 91.42 GeV; the magnitude of the total momentum is ≈ 3.80 GeV. M² = 91.42² − 3.80² ≈ 8343 GeV², so again M ≈ 91.3 GeV. In the laboratory this Z candidate was moving with a small momentum, but the calculated mass was not affected by it.</p>
+
+  <h2>When do we enter the mass?</h2>
+  <p>In CIMA the mass is entered only for <strong>neutral-particle</strong> (NP) candidates: events in which we see two or four leptons (Z, Higgs, J/ψ, Υ...). The mass is not entered for W candidates: because the longitudinal momentum of the neutrino is unknown, the mass of the W cannot be calculated from a single event with this formula.</p>
+</section>
+
+<!-- ================= M9 ================= -->
+<section class="view" data-view="m9" hidden>
+  <div class="goals"><h3>Learning goals</h3><ul>
+    <li>List the decay channels of the W, Z and Higgs bosons used in the Masterclass.</li>
+    <li>Recognise how these decays look in iSpy from example images.</li>
+    <li>Describe a resonance as a peak in a mass histogram.</li>
+    <li>Know the J/ψ and Υ mesons by their content and masses.</li>
+  </ul></div>
+
+  <h2>Short-lived giants</h2>
+  <p>The W, Z and Higgs bosons decay into lighter particles a very short time after they are produced. We see only the decay products. The W and Z decay most often into pairs of quarks; but these appear in the detector as scattered sprays of hadrons called <dfn>jets</dfn> and are easily confused with other processes in the collision. This is why in the Masterclass we use the cleaner-looking <strong>lepton</strong> decays.</p>
+  <div class="tbl"><table>
+    <thead><tr><th>Particle</th><th class="num">Mass</th><th>Masterclass channels</th><th>In iSpy</th></tr></thead>
+    <tbody>
+      <tr><td>W<sup>±</sup></td><td class="num">80.37 GeV</td><td>W → eν, W → μν</td><td>1 lepton + MET (usually &gt; 20 GeV)</td></tr>
+      <tr><td>Z</td><td class="num">91.19 GeV</td><td>Z → ee, Z → μμ</td><td>2 oppositely charged leptons, little or no MET</td></tr>
+      <tr><td>H</td><td class="num">125.1 GeV</td><td>H → ZZ* → 4 leptons. The asterisk means that at least one Z is "virtual" (off shell): the mass of its lepton pair is well below 91 GeV.</td><td>4 leptons (two opposite-charge pairs)</td></tr>
+    </tbody></table></div>
+  <p>The W decays into the e and μ channels with approximately equal probability; so does the Z. The reason is <dfn>lepton universality</dfn>: the weak interaction couples to the electron and the muon with the same strength.</p>
+
+  <h2>Example events from the cheat sheet</h2>
+  <div class="figrow">
+    <figure><img src="{{IMG:cs-004.jpg}}" alt="A W → eν candidate in the transverse view: a short green electron track leaving the centre and a purple missing-energy line in roughly the opposite direction." width="375" height="365" loading="lazy"><figcaption>W → eν: green electron track + purple MET. Image: QuarkNet CMS WZH Masterclass cheat sheet</figcaption></figure>
+    <figure><img src="{{IMG:cs-005.jpg}}" alt="A W → μν candidate in the transverse view: a red muon track reaching the muon chambers and a purple missing-energy line." width="371" height="358" loading="lazy"><figcaption>W → μν: the red muon track reaches the muon chambers + purple MET. Image: QuarkNet CMS WZH Masterclass cheat sheet</figcaption></figure>
+    <figure><img src="{{IMG:cs-006.jpg}}" alt="A Z → μμ candidate in the three-dimensional view: two red muon tracks, each going out to the muon chambers." width="374" height="319" loading="lazy"><figcaption>Z → μμ: two red muon tracks. Image: QuarkNet CMS WZH Masterclass cheat sheet</figcaption></figure>
+    <figure><img src="{{IMG:cs-007.jpg}}" alt="A Z → ee candidate in the three-dimensional view: two green electron tracks, ending inside the ECAL." width="400" height="371" loading="lazy"><figcaption>Z → ee: two green electron tracks. Image: QuarkNet CMS WZH Masterclass cheat sheet</figcaption></figure>
+    <figure><img src="{{IMG:cs-016.jpg}}" alt="A Higgs → ZZ candidate: four lepton tracks; the red muon tracks reach the muon chambers." width="616" height="351" loading="lazy"><figcaption>H → ZZ* → 4 leptons. Image: QuarkNet CMS WZH Masterclass cheat sheet</figcaption></figure>
+    <figure><img src="{{IMG:cs-012.jpg}}" alt="An H → γγ candidate in the transverse view: two photons depositing energy in the ECAL, with no high-energy track in the tracker." width="422" height="357" loading="lazy"><figcaption>H → γγ is another Higgs decay channel. The WZH lepton measurement has no diphoton entry. Here: two photons, ECAL deposits without tracks. Image: QuarkNet CMS WZH Masterclass cheat sheet</figcaption></figure>
+  </div>
+  <p>In real events, besides these "clean" examples there are other tracks as well. They come from the rest of the collision and make quick analysis harder; even so, a good guess can usually be made. Because the mass of the Higgs is smaller than the total mass of two Z bosons (≈ 182 GeV), at least one of the Z bosons in H → ZZ* is "virtual" (off shell): the mass of that lepton pair comes out clearly below 91 GeV.</p>
+  <div class="callout info"><b class="lbl">Note</b>The Masterclass classification list has no category for two photons (γγ). If you come across such an event, ask your moderator.</div>
+
+  <h2>Resonances: peaks in the histogram</h2>
+  <p>When we put the invariant mass of many events into a <dfn>histogram</dfn> (a bar chart showing the number of events that fall in each mass interval), a peak appears at the mass of a short-lived particle. This peak is called a <dfn>resonance</dfn>. The peak is not infinitely narrow: the Z's natural width is Γ ≈ 2.50 GeV. Detector resolution and binning also affect the peak you see. Width and lifetime are inversely proportional (τ ≈ ħ/Γ); the lifetime of the Z is ≈ 3 × 10<sup>−25</sup> s. A particle that lives this briefly can only be recognised from its products.</p>
+  <h3>J/ψ and Υ</h3>
+  <ul>
+    <li><strong>J/ψ</strong> ("jay-psi"): a meson made of a c (charm) quark and its antiquark (c <span class="bar">c</span>); its mass is 3.097 GeV. About 6% of J/ψ decays produce a muon pair, a channel that is easy to recognise.</li>
+    <li><strong>Υ</strong> ("upsilon"), in its lightest state Υ(1S): made of a b (bottom) quark and its antiquark (b <span class="bar">b</span>); its mass is 9.460 GeV. It too can decay into two muons.</li>
+  </ul>
+  <p>A <dfn>meson</dfn> is a hadron made of one quark and one antiquark. In your two-lepton mass histogram you can expect to see peaks around ≈ 3 GeV (J/ψ), ≈ 10 GeV (Υ) and ≈ 90 GeV (Z).</p>
+</section>
+
+<!-- ================= M10 ================= -->
+<section class="view" data-view="m10" hidden>
+  <div class="goals"><h3>Learning goals</h3><ul>
+    <li>Classify an event according to the QuarkNet WZH rules.</li>
+    <li>Know which rule to apply in ambiguous events.</li>
+    <li>Open iSpy with the Masterclass settings and have it calculate a mass.</li>
+  </ul></div>
+
+  <h2>Event lab</h2>
+  <p>In the lab below, classify simplified events that resemble iSpy. These 40-event practice files are computer-generated. Rare channels are deliberately more frequent so you can practise identifying them. On the Masterclass day, you will analyse a separate 100-event file of recorded CMS collisions. Every event is a candidate; the aim is to learn to apply the rules quickly and consistently.</p>
+  <div class="widget" data-widget="eventlab"></div>
+
+  <h2>Classification rules</h2>
+  <div class="tbl"><table>
+    <thead><tr><th class="num">#</th><th>What you see</th><th>Category</th><th>Then</th></tr></thead>
+    <tbody>
+      <tr><td class="num">1</td><td>1 long red muon track <strong>+ MET (usually &gt; 20 GeV)</strong></td><td>μν (W candidate)</td><td rowspan="2">W<sup>+</sup> or W<sup>−</sup> from the curvature; W<sup>±</sup> if the charge cannot be determined</td></tr>
+      <tr><td class="num">2</td><td>1 short green electron track (ends in the ECAL) <strong>+ MET (usually &gt; 20 GeV)</strong></td><td>eν (W candidate)</td></tr>
+      <tr><td class="num">3</td><td>1 opposite-charge muon pair (μ<sup>+</sup>μ<sup>−</sup>)</td><td>μμ</td><td rowspan="2">Neutral-particle (NP) candidate; enter the mass → 2-lepton histogram</td></tr>
+      <tr><td class="num">4</td><td>1 opposite-charge electron pair (e<sup>+</sup>e<sup>−</sup>)</td><td>ee</td></tr>
+      <tr><td class="num">5</td><td>2 opposite-charge electron pairs</td><td>4e</td><td rowspan="3">NP candidate; enter the mass → 4-lepton histogram</td></tr>
+      <tr><td class="num">6</td><td>2 opposite-charge muon pairs</td><td>4μ</td></tr>
+      <tr><td class="num">7</td><td>1 opposite-charge electron pair + 1 opposite-charge muon pair</td><td>2e2μ</td></tr>
+      <tr><td class="num">—</td><td>Fits none of these (for example, a single lepton with very little MET)</td><td>zoo</td><td>Event that cannot be classified</td></tr>
+    </tbody></table></div>
+  <p>For ee or μμ, look for one opposite-charge pair of the same flavour. For four leptons, look for two such pairs. Here "electrons" includes positrons, and "muons" includes antimuons.</p>
+  <p>In the lab (and in CIMA) you enter two things. The <strong>final state</strong> is what you see: eν, μν, ee, μμ, 4e, 4μ, 2e2μ or zoo. The <strong>primary state</strong> is the candidate parent particle: W<sup>+</sup>, W<sup>−</sup>, W<sup>±</sup> or NP (neutral particle). For an event you cannot classify, choose zoo in both.</p>
+
+  <h3>In ambiguous events</h3>
+  <ul>
+    <li>Do not count an "electron" track that leaves no energy in the ECAL as an electron; discard it.</li>
+    <li>If there is one electron and one muon, discard the one with the lower p<sub>T</sub>.</li>
+    <li>If there are three leptons of the same flavour (including both charge signs), choose an oppositely charged pair.</li>
+    <li>With two electrons and one muon, discard the muon. With two muons and one electron, discard the electron. Then check the charges of the remaining pair.</li>
+  </ul>
+  <p>The practice files contain the one-electron-one-muon case and the case of a green track without an ECAL deposit. Events with three leptons or with a same-charge pair do not occur in them; you may meet such events in real data.</p>
+
+  <h2>The real iSpy settings</h2>
+  <ol class="steps">
+    <li>Open <a href="https://ispy-masterclass.web.cern.ch/" target="_blank" rel="noopener">iSpy-webgl</a> in an up-to-date browser and load the data file you were given.</li>
+    <li>Set the camera to <strong>Orthographic</strong> and switch to the <strong>Y-X</strong> view (the transverse view; the charge rule refers to this view).</li>
+    <li>Turn on <strong>HCal Outer</strong>, turn off <strong>Reco tracks</strong>, turn on <strong>Missing Et (PAT)</strong>.</li>
+    <li>For the mass, select the relevant tracks and press the <kbd>m</kbd> key.</li>
+    <li>Enter the result in <a href="https://cima2.web.cern.ch/index.html" target="_blank" rel="noopener">CIMA</a> together with the event number.</li>
+  </ol>
+  <p>For detailed screenshots and current steps, see the <a href="https://quarknet.org/cmsdoc2026" target="_blank" rel="noopener">QuarkNet CMS Masterclass documents</a>.</p>
+  <div class="callout"><b class="lbl">Note for teachers</b>In the lab, do not answer students' "What is this?" directly; with questions such as "How many tracks are there? What colour? Is there MET?", get them to apply the rule themselves.</div>
+</section>
+
+<!-- ================= M11 ================= -->
+<section class="view" data-view="m11" hidden>
+  <div class="goals"><h3>Learning goals</h3><ul>
+    <li>Explain the expected values of the e:μ and W<sup>+</sup>:W<sup>−</sup> ratios and the reasons for them.</li>
+    <li>Interpret the peaks in the 2-lepton and 4-lepton mass histograms.</li>
+    <li>Estimate the statistical uncertainty of a count with √N.</li>
+    <li>Recognise the look-elsewhere effect and avoid over-interpretation.</li>
+  </ul></div>
+
+  <h2>The e:μ ratio</h2>
+  <p>The W and Z bosons couple to the electron and the muon with the same strength (lepton universality). The practice lab reports the number of W → eν candidates divided by the number of W → μν candidates. Equal decay probabilities give an expectation near one, although selection and detection efficiencies can change the observed ratio, and the number of events is limited. For the class result, use the lepton counts in your assigned analysis tool.</p>
+
+  <h2>The W<sup>+</sup>:W<sup>−</sup> ratio</h2>
+  <p>W<sup>+</sup> is mostly produced from u <span class="bar">d</span>, and W<sup>−</sup> mostly from d <span class="bar">u</span>. Because the proton is uud, that is, it carries two u valence quarks to one d, W<sup>+</sup> forms more often: W<sup>+</sup>:W<sup>−</sup> &gt; 1.</p>
+  <p>The ratio is not exactly 2: the <span class="bar">d</span> and <span class="bar">u</span> antiquarks come from the sea, sea quarks contribute to the W of both charges, and the momentum distributions of the u and d quarks inside the proton are different. Reference values:</p>
+  <ul>
+    <li>QuarkNet Masterclass reference ≈ 1.4</li>
+    <li>CMS measurement at 7 TeV ≈ 1.42</li>
+    <li>At 13 TeV ≈ 1.3</li>
+  </ul>
+
+  <h2>The uncertainty of a count: √N</h2>
+  <p>If you count N randomly occurring events, a repeat of the same experiment would typically give a count that differs by about √N (a good approximation if N is above a few tens). This applies to counts of a randomly occurring category, such as the number of W<sup>+</sup> candidates in your file, not to the fixed number of events in the file. The relative uncertainty is √N / N = 1/√N: ≈ 10% for 100 events, ≈ 1% for 10,000 events.</p>
+  <p>Example: you counted 42 W<sup>+</sup> and 30 W<sup>−</sup>. The ratio is 42/30 = 1.4. Combining the relative uncertainties of the two counts, the relative uncertainty of the ratio is ≈ √(1/42 + 1/30) ≈ 0.24; that is, the ratio is ≈ 1.4 ± 0.3. This propagation is an approximate statistical uncertainty for large independent counts. If one count is zero it fails, even though the measured ratio can still be stated (e.g. 0/30 = 0). This result cannot be separated with certainty from either 1.0 or 1.7. This is why the data of all groups and schools are combined: the more events there are, the smaller the uncertainty.</p>
+
+  <h2>Mass histograms</h2>
+  <h3>2 leptons</h3>
+  <p>Expected peaks: ≈ 3 GeV (J/ψ), ≈ 10 GeV (Υ) and ≈ 90 GeV (Z). Which peak is tallest depends on your sample and bin widths.</p>
+  <h3>4 leptons</h3>
+  <ul>
+    <li>≈ 90 GeV: Z bosons that decay into four leptons (Z → 4ℓ).</li>
+    <li>≈ 125 GeV: possible Higgs candidates. A few events near 125 GeV are compatible with a Higgs decay, but background can also produce them. The Masterclass sample is too small to establish a Higgs signal from this region.</li>
+    <li>Above ≈ 180 GeV: ZZ pairs in which two real Z bosons are produced together.</li>
+    <li>Also small, random bumps.</li>
+  </ul>
+
+  <h2>The look-elsewhere effect</h2>
+  <p>If a histogram has many bins, it is to be expected that one of them will jump up by chance. For example, if the probability that a bin fluctuates at least two standard deviations above its mean is ≈ 2.3% (one-sided, in the bell-curve approximation), then in a histogram with 50 bins we expect to see such a bump in ≈ 1 bin on average. This is called the <dfn>look-elsewhere effect</dfn>: finding a bump "somewhere" is much easier than finding an expected peak at a specific mass. This is why, for a claim of a new particle, physicists demand a very high significance and test the result with other data.</p>
+
+  <h2>Preparing for the videoconference</h2>
+  <p>In the videoconference you will share your school's results and be able to ask the moderators at CERN questions. As you prepare, think about the following:</p>
+  <ul>
+    <li>What are your e:μ and W<sup>+</sup>:W<sup>−</sup> ratios? Roughly how large is the uncertainty?</li>
+    <li>Which peaks do you see in your 2-lepton histogram? Are they at the expected places?</li>
+    <li>Are there candidates near 125 GeV in your 4-lepton histogram? What can you conclude from this, and what can you not conclude?</li>
+    <li>Which event was the hardest for you to classify, and why?</li>
+    <li>A question you would like to ask the moderator: e.g. "How is it decided that an event at CMS is recorded?" or "Which channels were used in the discovery of the Higgs?"</li>
+  </ul>
+  <div class="callout"><b class="lbl">Note for teachers</b>When discussing your own results, writing the ratios of different groups side by side makes the √N idea concrete: small groups scatter more, the uncertainty of the combined result is smaller, and it usually lands closer to the reference value.</div>
+</section>

@@ -1,0 +1,163 @@
+<!-- ================= M4 ================= -->
+<section class="view" data-view="m4" hidden>
+  <div class="goals"><h3>Learning goals</h3><ul>
+    <li>Explain how a particle must interact with matter in order to be detected.</li>
+    <li>Match the ways in which charged particles, photons, hadrons and neutrinos interact with matter.</li>
+    <li>Summarise how a tracker, a calorimeter, a scintillator with a photomultiplier and a gas detector work.</li>
+    <li>Describe the chain of Monte Carlo generation → detector simulation → data analysis.</li>
+  </ul></div>
+
+  <h2>We cannot understand what we find without knowing what to expect</h2>
+  <p>In experimental particle physics we imitate nature on a computer: we generate the events that the Standard Model, or the new physics we are looking for, would produce, and we calculate what signals they would leave in our detector. The chain has three steps:</p>
+  <ol class="steps">
+    <li><strong>Monte Carlo event generation.</strong> <dfn>Monte Carlo</dfn> is a computational method that draws samples from probability distributions using random numbers. Virtual collisions are produced with the probabilities predicted by the theory.</li>
+    <li><strong>Detector simulation</strong> (again Monte Carlo). The passage of the generated particles through the detector material and the signals they leave are calculated step by step.</li>
+    <li><strong>Data analysis.</strong> The real data are compared with the simulation. This is also how we learn which detector we need in order to find what we want to find.</li>
+  </ol>
+
+  <h2>How is a particle detected?</h2>
+  <p>To detect a particle, it has to interact with the detector material and leave a measurable amount of energy. If we can convert this energy into an electrical signal (usually a potential difference or a current), we can measure it.</p>
+  <div class="tbl"><table>
+    <thead><tr><th>Particle</th><th>Main ways of interacting</th></tr></thead>
+    <tbody>
+      <tr><td>Charged particles</td><td><dfn>Ionisation</dfn> (knocking electrons off atoms), <dfn>bremsstrahlung</dfn> (a charge that changes direction emits a photon; especially important for electrons), <dfn>Cherenkov radiation</dfn> (a charge moving faster than the speed of light in the medium emits a cone of light)</td></tr>
+      <tr><td>Hadrons</td><td><dfn>Nuclear interactions</dfn> with nuclei (strong interaction)</td></tr>
+      <tr><td>Photon</td><td><dfn>Photoelectric effect</dfn> (low energy), <dfn>Compton scattering</dfn> (medium energy), <dfn>electron–positron pair production</dfn> (possible if the energy is greater than 1.022 MeV; dominant at high energy)</td></tr>
+      <tr><td>Neutrino</td><td>No electric or colour charge; its weak interactions are so rare that it almost always passes through collider detectors without leaving a trace</td></tr>
+    </tbody></table></div>
+  <p>In the old <dfn>cloud chambers</dfn> and <dfn>bubble chambers</dfn>, the ions left behind by a charged particle form chains of droplets or bubbles, and the track can be photographed. Today's detectors apply the same idea electronically.</p>
+
+  <h2>Trackers</h2>
+  <p>A <dfn>tracker</dfn> measures very precisely the points through which a charged particle passes; when the points are joined, the track appears. The CMS tracker is made of silicon: a charged particle creates electron–hole pairs in the silicon, and this charge is collected in small strips and pixels. A tracker tries not to stop the particle, so it is built with as little material as possible. From the curvature of the track in a magnetic field, the sign of the charge and the transverse momentum are found (Module 6).</p>
+
+  <h2>Gas detectors</h2>
+  <p>A charged particle passing through a gas ionises the gas atoms. Around a wire at high voltage these electrons multiply and a measurable current pulse forms. The <dfn>Geiger–Müller counter</dfn> is the simplest example of this principle: it counts particles with a single wire.</p>
+  <p>A <dfn>multiwire proportional chamber</dfn> uses many anode wires stretched between two cathode plates. This allows many more measurements per unit time over a large area; the tracks of charged particles can be followed, and a particle can be identified from the energy lost per unit path length (dE/dx). The centre of the signal distribution on the cathode strips can be found to a precision of ≈ 50–300 μm, depending on the design. Georges Charpak, who developed this detector, received the 1992 Nobel Prize in Physics. The muon chambers of CMS are also gas detectors.</p>
+
+  <h2>Calorimeters</h2>
+  <p>A <dfn>calorimeter</dfn> measures a particle's energy by stopping it. When a high-energy electron or photon enters a dense material, a <dfn>particle shower</dfn> begins: bremsstrahlung and pair production follow one another. The number of shower particles grows to a maximum and then falls as the particle energies drop. The total signal of the shower is, to a good approximation, proportional to the energy of the incoming particle.</p>
+  <ul>
+    <li><strong>Sampling calorimeter:</strong> dense absorber layers and light-detecting (scintillator) layers are stacked alternately; the sensing layer produces a signal proportional to the number of particles passing through it. The barrel and endcap parts of the CMS hadronic calorimeter (HCAL) use brass absorber and plastic scintillator.</li>
+    <li><strong>Homogeneous calorimeter:</strong> the material itself both absorbs and produces light. The electromagnetic calorimeter of CMS (ECAL) is made of very dense lead tungstate (PbWO<sub>4</sub>) crystals. The lead tungstate crystals emit a short flash of scintillation light. Sensitive photodetectors measure that light, and calibration converts the signal to deposited energy.</li>
+  </ul>
+
+  <h2>Scintillators and photomultiplier tubes</h2>
+  <p>A <dfn>scintillator</dfn> is a material that emits a short flash of light when a charged particle passes through it. This faint light can be converted into an electrical signal by a <dfn>photomultiplier tube</dfn> (PMT): the light first knocks an electron off the photocathode through the photoelectric effect; the electron then strikes a series of electrodes (dynodes) at successively higher voltages and is multiplied at each step. In the end, even a single photoelectron can give a measurable current pulse. (Modern detectors also use semiconductor light sensors that do the same job.)</p>
+
+  <div class="callout"><b class="lbl">Note for teachers</b>A cloud chamber demonstration shows this module's idea of an "ionisation track" directly; QuarkNet also suggests such a demonstration experiment at the start of the day.</div>
+</section>
+
+<!-- ================= M5 ================= -->
+<section class="view" data-view="m5" hidden>
+  <div class="goals"><h3>Learning goals</h3><ul>
+    <li>List the layers of CMS from the inside out and say what each one measures.</li>
+    <li>Tell apart the detector signature of an electron, a photon, a charged and a neutral hadron, a muon and a neutrino.</li>
+    <li>Read the colour code in iSpy (green electron, red muon, purple missing energy).</li>
+  </ul></div>
+
+  <h2>Layers like an onion</h2>
+  <p>CMS is a cylindrical detector that surrounds the collision point: it is ≈ 21 m long, 15 m in diameter and weighs ≈ 14,000 tonnes. Its layers from the inside out:</p>
+  <div class="tbl"><table>
+    <thead><tr><th>Layer</th><th>What it does</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Silicon tracker</strong><br><small>outer radius ≈ 1.1 m</small></td><td>Measures the tracks of charged particles; the sign of the charge and the transverse momentum are found from the curvature.</td></tr>
+      <tr><td><strong>ECAL</strong> electromagnetic calorimeter<br><small>≈ 76,000 PbWO<sub>4</sub> crystals</small></td><td>Stops electrons and photons and measures their energy.</td></tr>
+      <tr><td><strong>HCAL</strong> hadronic calorimeter<br><small>brass + scintillator (barrel and endcaps)</small></td><td>Stops hadrons (proton, neutron, pion...) and measures their energy.</td></tr>
+      <tr><td><strong>Superconducting solenoid</strong><br><small>inner diameter 6 m, B = 3.8 T</small></td><td>Produces the strong magnetic field that bends the paths of charged particles in the tracker.</td></tr>
+      <tr><td><strong>Muon chambers</strong><br><small>inside the iron return yoke</small></td><td>Detect muons, which can pass through all the inner layers.</td></tr>
+    </tbody></table></div>
+  <p>The <dfn>tesla</dfn> (T) is the unit of magnetic field; 3.8 T is about a hundred thousand times (of the order of 10<sup>5</sup>) stronger than the Earth's magnetic field. The <dfn>return yoke</dfn> is the iron structure that collects the magnet's field lines again on the outside.</p>
+
+  <h2>Particle signatures</h2>
+  <p>Each type of particle leaves a different trace in the layers. We call this pattern of traces a <dfn>signature</dfn>:</p>
+  <div class="tbl"><table>
+    <thead><tr><th>Particle</th><th>Tracker</th><th>ECAL</th><th>HCAL</th><th>Muon chambers</th></tr></thead>
+    <tbody>
+      <tr><td>Electron</td><td>track</td><td>almost all of its energy</td><td>—</td><td>—</td></tr>
+      <tr><td>Photon</td><td>no track (if unconverted)</td><td>almost all of its energy</td><td>—</td><td>—</td></tr>
+      <tr><td>Charged hadron</td><td>track</td><td>some</td><td>most of it</td><td>—</td></tr>
+      <tr><td>Neutral hadron</td><td>no track</td><td>little</td><td>most of it</td><td>—</td></tr>
+      <tr><td>Muon</td><td>track</td><td>very little</td><td>very little</td><td>track</td></tr>
+      <tr><td>Neutrino</td><td colspan="4">nothing; its possible presence is inferred only from missing transverse momentum (Module 7)</td></tr>
+    </tbody></table></div>
+  <p>Electrons and photons both stop in the ECAL; the tracker tells them apart. An electron usually has a track from the collision point matched to its ECAL deposit. An unconverted photon has an ECAL deposit without such a track. A converted photon can leave two tracks starting inside the tracker.</p>
+  <div class="widget" data-widget="signatures"></div>
+
+  <h2>Colours in iSpy</h2>
+  <p>The event display uses not real colours but artificial colours that make reading easier. The convention on the Masterclass cheat sheet (and in this set):</p>
+  <ul>
+    <li><span style="color:var(--trk-e);font-weight:600">Green</span>: electron track (short; ends in the ECAL).</li>
+    <li><span style="color:var(--trk-mu);font-weight:600">Red</span>: muon track (long; reaches the muon chambers). The muon chambers are also drawn with a red outline.</li>
+    <li><span style="color:var(--met);font-weight:600">Purple/magenta arrow</span>: missing transverse momentum (its magnitude is the MET).</li>
+    <li><span style="color:var(--ecal);font-weight:600">Light blue</span>: ECAL; <span style="color:var(--hcal);font-weight:600">yellow</span>: outer layer of the HCAL.</li>
+  </ul>
+  <figure>
+    <img src="{{IMG:cs-013.jpg}}" alt="Two events in iSpy: on the left, electron tracks, the ECAL cylinder and the outer HCAL layer; on the right, a muon track, the muon chambers and muon hits, with the missing momentum line labelled." width="1221" height="457" loading="lazy">
+    <figcaption>The elements of the events, labelled. In this image the colours are drawn with a different setting (e.g. HCAL blue, muon chambers cyan); the labels show which element is which. Image: QuarkNet CMS WZH Masterclass cheat sheet</figcaption>
+  </figure>
+</section>
+
+<!-- ================= M6 ================= -->
+<section class="view" data-view="m6" hidden>
+  <div class="goals"><h3>Learning goals</h3><ul>
+    <li>Define transverse momentum (p<sub>T</sub>).</li>
+    <li>Calculate the radius of a track in a magnetic field with r = p<sub>T</sub> / (0.3 B).</li>
+    <li>Find the charge from the direction in which a track curves in the iSpy transverse view.</li>
+    <li>Explain why determining the charge becomes harder for tracks with high momentum.</li>
+  </ul></div>
+
+  <h2>Transverse momentum</h2>
+  <p>Let us call the direction in which the proton beams travel the <dfn>beam axis</dfn> (the z axis). The component of a particle's momentum perpendicular to the beam axis is called the <dfn>transverse momentum</dfn> and is written p<sub>T</sub> ("p-T"). The <dfn>transverse view</dfn> of iSpy (the Y-X view) is the view in which we look at the detector along the beam axis; in this view the radius of a track gives its p<sub>T</sub> (for a given field and charge).</p>
+
+  <h2>A magnetic field bends the track</h2>
+  <p>A charged particle moving in a magnetic field feels a force perpendicular to its velocity (the <dfn>Lorentz force</dfn>). This force does not change the particle's speed. In a uniform field along the beam, a charged particle generally follows a helix. Its transverse projection is a circle. For a fixed field and charge magnitude, the radius gives the transverse momentum. The bend direction gives the charge sign, and how steeply the track is inclined to the beam gives the momentum along the beam. For a particle with one unit of charge, the radius of the transverse circle is:</p>
+  <span class="eq">r [m] = p<sub>T</sub> [GeV/c] / (0.3 · B [T])</span>
+  <p>In CMS, B = 3.8 T, so 0.3 · B = 1.14. Examples:</p>
+  <div class="tbl"><table>
+    <thead><tr><th class="num">p<sub>T</sub></th><th class="num">r</th><th>Appearance in the tracker (radius ≈ 1.1 m)</th></tr></thead>
+    <tbody>
+      <tr><td class="num">≈ 0.63 GeV</td><td class="num">≈ 0.55 m</td><td>its diameter equals the radius of the tracker; tracks with lower p<sub>T</sub> loop and curl up inside the tracker</td></tr>
+      <tr><td class="num">1 GeV</td><td class="num">≈ 0.88 m</td><td>clearly curved</td></tr>
+      <tr><td class="num">10 GeV</td><td class="num">≈ 8.8 m</td><td>slightly curved</td></tr>
+      <tr><td class="num">40 GeV</td><td class="num">≈ 35 m</td><td>almost straight</td></tr>
+    </tbody></table></div>
+  <p>We can measure how straight a track looks with the <dfn>sagitta</dfn>. Draw a straight chord between two points on the track. Let L be the chord length. The sagitta s is the greatest distance from the chord to the arc. For L much smaller than r, s ≈ L² / (8 r). For L = 1.1 m, s ≈ 1.7 cm for a 10 GeV track and s ≈ 4 mm for a 40 GeV track. This means the curvature of high-p<sub>T</sub> leptons from W and Z decays is hard to see by eye; you need to zoom in and look carefully at both ends of the track.</p>
+
+  <h2>Charge from the curvature</h2>
+  <p>In the same field, positive and negative charges curve in opposite directions. In the iSpy transverse view (Y-X, the QuarkNet convention):</p>
+  <ul>
+    <li>a <strong>positive</strong> track curves <strong>clockwise</strong> as it moves outward from the centre,</li>
+    <li>a <strong>negative</strong> track curves <strong>anticlockwise</strong>.</li>
+  </ul>
+  <p>This rule depends on the direction of the view: if you look at the detector from the other side, the directions swap. This is why you should always use the Y-X view. For W candidates, the charge decides whether it is a W<sup>+</sup> or a W<sup>−</sup>: W<sup>+</sup> → positive lepton, W<sup>−</sup> → negative lepton.</p>
+  <div class="widget" data-widget="curvature"></div>
+  <div class="callout"><b class="lbl">Note for teachers</b>If the curvature is very small, students can use the W<sup>±</sup> ("charge could not be determined") option. Forcing them to guess the charge can distort the W<sup>+</sup>:W<sup>−</sup> ratio.</div>
+</section>
+
+<!-- ================= M7 ================= -->
+<section class="view" data-view="m7" hidden>
+  <div class="goals"><h3>Learning goals</h3><ul>
+    <li>Apply momentum conservation in the transverse plane.</li>
+    <li>Define the missing transverse momentum vector and its magnitude, MET, and find its direction.</li>
+    <li>Explain why a neutrino almost always escapes CMS unseen.</li>
+    <li>Use MET to separate W and Z candidates.</li>
+  </ul></div>
+
+  <h2>The ghost particle</h2>
+  <p>The <dfn>neutrino</dfn> is a lepton with a very small mass and no electric or colour charge. Its weak interactions are so rare that it almost always escapes CMS without leaving any trace. When a W boson decays into an electron or a muon and a neutrino, we cannot see the neutrino. In this exercise we infer its possible presence from the momentum imbalance.</p>
+
+  <h2>Momentum balance in the transverse plane</h2>
+  <p>Before the collision, the protons move along the beam axis; their transverse momentum is very close to zero. Because momentum is conserved, the vector sum of the transverse momenta of all particles after the collision must also be ≈ 0.</p>
+  <p>Add the reconstructed transverse momentum vectors like arrows, tip to tail. The negative of their sum is the <dfn>missing transverse momentum</dfn> vector, <b class="vec">p</b><sub>T</sub><sup>miss</sup>. Its magnitude is called <dfn>MET</dfn> (missing transverse energy, E<sub>T</sub><sup>miss</sup>). A neutrino can produce this imbalance, but detector effects can also contribute.</p>
+  <span class="eq"><b class="vec">p</b><sub>T</sub><sup>miss</sup> = − Σ <b class="vec">p</b><sub>T</sub> (all reconstructed particles), MET = |<b class="vec">p</b><sub>T</sub><sup>miss</sup>|</span>
+  <p>Why only transverse? Because we do not know how much momentum the colliding quarks and gluons carry along the beam axis (Module 3); since the initial longitudinal momentum is unknown, we cannot set up a longitudinal balance.</p>
+  <div class="widget" data-widget="met"></div>
+
+  <h2>W or Z?</h2>
+  <ul>
+    <li><strong>W → ℓν</strong> (ℓ: electron or muon): a single electron or muon plus substantial MET, usually greater than 20 GeV, suggests W → ℓν. The neutrino is the invisible daughter; the W is the proposed parent. If the W has little transverse momentum, the lepton and the neutrino point in nearly opposite transverse directions.</li>
+    <li><strong>Z → ℓℓ</strong>: two visible, oppositely charged leptons; the MET is usually smaller than 20 GeV or absent.</li>
+  </ul>
+  <p>Measurement errors and regions the detector cannot see can also create a small MET. This is why 20 GeV is not a sharp boundary but a guide that works well. Around 20 GeV, use the rest of the event to guide your classification.</p>
+  <div class="callout"><b class="lbl">Note for teachers</b>QuarkNet's "The Case of the Hidden Neutrino" activity develops the same idea by adding momentum vectors on paper.</div>
+</section>

@@ -1,0 +1,111 @@
+
+<!-- ================= ÖĞRETMEN ================= -->
+<section class="view" data-view="teacher" hidden>
+  <div class="goals"><h3>Öğrenme hedefleri</h3><ul>
+    <li>Masterclass gününü zaman çizelgesiyle planlayabilmek.</li>
+    <li>Öğrencileri hazırlık etkinlikleri ve bu setle önceden hazırlayabilmek.</li>
+    <li>Teknik hazırlığı (internet, tarayıcı, iSpy, CIMA, yedek) gün öncesinde tamamlayabilmek.</li>
+    <li>Analiz sırasında yol gösterip sonuç tartışmasını yönetebilmek.</li>
+  </ul></div>
+
+  <h2>Örnek gün planı</h2>
+  <p>Saatler örnektir; videokonferansın saatini Uluslararası Masterclass programı belirler, gün planını ona göre geriye doğru kurun.</p>
+  <ol class="plan">
+    <li><span class="tm">09:00–09:30 · Karşılama</span>Kayıt (katılımcı sayısını doğru tutun), tanışma, gösteri deneyi (ör. bulut odası). Her grup bir iki soru yazar; sorular gün sonunda yeniden ele alınır.</li>
+    <li><span class="tm">09:30–10:30 · Sunum</span>Fizikçinin sunumu: parçacık fiziği, LHC, CMS. Etkileşimli tutun.</li>
+    <li><span class="tm">10:30–11:30 · Tur</span>Laboratuvar ya da tesis gezisi.</li>
+    <li><span class="tm">11:30–12:30 · Analiz hazırlığı</span>Tercihen bir öğretmen yönetir: iSpy'da örnek olaylar, sınıflandırma kuralları, kütle hesabı, CIMA'ya giriş.</li>
+    <li><span class="tm">12:30–13:30 · Öğle yemeği</span>Öğrenciler fizikçilerle aynı masada.</li>
+    <li><span class="tm">13:30–15:00 · Veri analizi</span>60–90 dk. İki öğrenci bir bilgisayar, çift başına 100 olaylık dosya.</li>
+    <li><span class="tm">15:00–15:45 · Sonuç tartışması</span>Okulun birleşik kütle grafikleri ve oranları; tepeler, tümsekler ve anlamlılık. Okul, eşleştiği başka bir okulun sonuçlarını da inceleyip soru hazırlar.</li>
+    <li><span class="tm">15:45–16:30 · Videokonferans</span>CERN'deki moderatörler ve diğer okullarla.</li>
+    <li><span class="tm">Çıkışta</span>QuarkNet'in katılım formunu doldurun.</li>
+  </ol>
+
+  <h2>Hazırlık etkinlikleri</h2>
+  <p>QuarkNet'in <a href="https://quarknet.org/node/2680" target="_blank" rel="noopener">öğrenci hazırlık sayfası</a> şu etkinlikleri önerir (adlar sayfadaki gibidir):</p>
+  <div class="tbl"><table>
+    <thead><tr><th>Etkinlik</th><th>Ne kazandırır</th><th>Bu setteki karşılığı</th></tr></thead>
+    <tbody>
+      <tr><td>Rolling with Rutherford</td><td>Dolaylı kanıtla iddia kurma; histogramdaki tepeyi yorumlama</td><td>Modül 1, 11</td></tr>
+      <tr><td>Quark Workbench</td><td>Kuarkların mezon ve baryon oluşturması</td><td>Modül 2, 3</td></tr>
+      <tr><td>Shuffling the Particle Deck</td><td>Temel parçacıkları özelliklerine göre ilişkilendirme</td><td>Modül 2</td></tr>
+      <tr><td>Calculate the Z Mass</td><td>Korunum yasalarıyla gözlenmeyen parçacığa kanıt bulma</td><td>Modül 8</td></tr>
+      <tr><td>Calculate the Top Quark Mass</td><td>Aynı fikir, top kuark üzerinde</td><td>Modül 8</td></tr>
+      <tr><td>The Case of the Hidden Neutrino</td><td>Enine momentum dengesi ve kayıp momentum</td><td>Modül 7</td></tr>
+    </tbody></table></div>
+  <p>Sayfa, Quark Workbench ile Shuffling the Particle Deck arasında ve Z kütlesi ile top kuark kütlesi etkinlikleri arasında seçim yapılabileceğini belirtir.</p>
+
+  <h2>Teknik hazırlık</h2>
+  <ol class="steps">
+    <li><strong>İnternet:</strong> Bütün bilgisayarlar aynı anda çevrim içi araçları kullanacak; sağlam bir bağlantı ayarlayın ve gün öncesinde aynı ağda deneyin.</li>
+    <li><strong>Tarayıcı:</strong> Güncel bir tarayıcı gerekir; iSpy-webgl WebGL kullanır. Okul bilgisayarlarında grafik sürücüsü ve tarayıcı sürümünü önceden kontrol edin.</li>
+    <li><strong>iSpy'ı açma:</strong> <a href="https://ispy-masterclass.web.cern.ch/" target="_blank" rel="noopener">iSpy-webgl</a>'i açın, bir örnek veri dosyası yükleyin; Orthographic, Y-X görünümü, HCal Outer açık, Reco tracks kapalı, Missing Et (PAT) açık ayarlarını yapın; iki izi seçip <kbd>m</kbd> ile kütle hesaplatın. Bunu her bilgisayarda en az bir kez deneyin.</li>
+    <li><strong>CIMA:</strong> <a href="https://cima2.web.cern.ch/index.html" target="_blank" rel="noopener">CIMA</a>'yı önce deneme ortamında (sandbox) kullanın; okulunuzun ve grupların veri dosyası atamalarını kontrol edin.</li>
+    <li><strong>Yedek:</strong> Oturumdan önce düzenleyiciye grubunuzun hangi sonuç aracını kullanacağını sorun. Size atanan CIMA çalışma alanını ya da Google Sheet'i deneyin ve bir yedeği önceden kararlaştırın.</li>
+    <li><strong>Belgeler:</strong> <a href="https://quarknet.org/content/cms-wzh-path-measurement" target="_blank" rel="noopener">WZH ölçüm sayfası</a> ve <a href="https://quarknet.org/cmsdoc2026" target="_blank" rel="noopener">CMS masterclass belgeleri</a>; hile kâğıdını her masaya basılı koyun.</li>
+  </ol>
+
+  <h2>Sınıf yönetimi</h2>
+  <ul>
+    <li><strong>Cevap vermeyin.</strong> Masalar arasında dolaşın, yol gösterin ama "Bu bir Z" demeyin. Sorularla kuralı uygulatın: "Kaç lepton var? Hangi renk? MET ne kadar? İz hangi yöne kıvrılıyor?"</li>
+    <li><strong>Her olay bir aday.</strong> Öğrenciler kesinlik aramasın; amaç kuralları tutarlı uygulamak. Gruplar sonuçlarını birleştirdiğinde desenler daha kolay görünür.</li>
+    <li><strong>İki kişi, bir bilgisayar.</strong> Biri iSpy'ı, diğeri CIMA'yı kullansın; belli aralıklarla yer değiştirsinler.</li>
+    <li><strong>Tempo:</strong> 100 olay ve 60–90 dakika, olay başına bir dakikadan az demektir. Bir olayda takılan grup "zoo" seçip ilerleyebilir.</li>
+    <li><strong>Yük belirsizse W<sup>±</sup>.</strong> Tahmin, W<sup>+</sup>:W<sup>−</sup> oranını bozar.</li>
+  </ul>
+
+  <h2>Sık sorulan öğrenci soruları</h2>
+  <details class="faq"><summary>Nötrinoyu neden göremiyoruz?</summary><p>Nötrinonun elektrik ya da renk yükü yoktur. Zayıf etkileşimleri o kadar seyrektir ki CMS'ten neredeyse her zaman kaçar. Bu alıştırmada olası varlığını enine düzlemdeki momentum dengesizliğinden, yani MET'ten çıkarırız.</p></details>
+  <details class="faq"><summary>Neden W<sup>−</sup> bozonlarından daha çok W<sup>+</sup> bozonu görüyoruz?</summary><p>Proton iki u ve bir d değerlik kuarkı taşır; W<sup>+</sup> u <span class="bar">d</span>'dan, W<sup>−</sup> d <span class="bar">u</span>'dan oluşur. Deniz kuarkları ve momentum dağılımları yüzünden oran 2 değil, ≈ 1,3–1,4'tür.</p></details>
+  <details class="faq"><summary>Bugün Higgs'i bulacak mıyız?</summary><p>Veride birkaç Higgs adayı olabilir, ama bir masterclass veri setinde sonuç çıkarmaya yetecek kadar olay yoktur. Keşif, çok daha büyük veriyle yapıldı.</p></details>
+  <details class="faq"><summary>Kütleyi neden GeV ile söylüyoruz?</summary><p>E = mc² sayesinde kütle bir enerjiye karşılık gelir; parçacık fiziğinde c = 1 alınıp kütle GeV (aslında GeV/c²) ile yazılır.</p></details>
+  <details class="faq"><summary>İz neden bazen neredeyse düz?</summary><p>Yarıçap p<sub>T</sub> ile büyür: 3,8 T'de 40 GeV'lik bir izin yarıçapı ≈ 35 m'dir, 1,1 m'lik iz sürücüde neredeyse düz görünür.</p></details>
+  <details class="faq"><summary>Elektronla fotonu nasıl ayırıyoruz?</summary><p>İkisi de ECAL'de durur. Elektronun genellikle çarpışma noktasından başlayan ve ECAL birikimiyle eşleşen bir izi vardır. Dönüşmemiş bir fotonun ECAL birikimi vardır ama böyle bir izi yoktur. Dönüşmüş bir foton, iz sürücünün içinde başlayan iki iz bırakabilir.</p></details>
+  <details class="faq"><summary>LHC tehlikeli bir şey (ör. kara delik) üretebilir mi?</summary><p>Dünya'ya ve diğer gök cisimlerine çarpan kozmik ışınlar, LHC'dekinden daha yüksek enerjili çarpışmaları milyarlarca yıldır doğal olarak yapıyor; bu çarpışmalar tehlikeli bir sonuç doğurmadı.</p></details>
+  <details class="faq"><summary>Bu olaylar gerçekten CMS'ten mi?</summary><p>Masterclass gününde incelenen 100 olaylık dosyalar, CMS'in kaydettiği çarpışmalardan masterclass için seçilir; hangi dosyada ne bulunduğu için QuarkNet belgelerine bakın. Bu setin olay laboratuvarındaki 40 olaylık alıştırma dosyaları ise bilgisayarla üretilmiştir ve öğrenciler tanımayı alıştırsın diye nadir kanallar bunlarda bilerek daha sıktır.</p></details>
+
+  <h2>Sonuç tartışması ve moderatör yorumları için rehber</h2>
+  <p>Videokonferansta moderatörler çoğunlukla okulların birleşik sonuçlarını yorumlar. Öğrencilerin bu yorumları anlaması için şu çerçeveyi önceden konuşun:</p>
+  <ul>
+    <li><strong>Oranlar:</strong> e:μ ≈ 1 bekleniyor; W<sup>+</sup>:W<sup>−</sup> ≈ 1,4 civarında. Okulların değerleri bu değerlerin çevresinde dağılır; dağılım √N ile anlaşılır.</li>
+    <li><strong>2-lepton histogramı:</strong> J/ψ (≈ 3 GeV), Υ (≈ 10 GeV), Z (≈ 90 GeV). "Tepe beklenen yerde mi?" sorusu, "kaç olay var?" sorusundan önce gelir.</li>
+    <li><strong>4-lepton histogramı:</strong> Z → 4ℓ (≈ 90 GeV), olası Higgs (≈ 125 GeV), ZZ çiftleri (≈ 180 GeV üstü). 125 GeV civarındaki birkaç olay bir Higgs bozunumuyla uyumludur, ama arka plan da böyle olaylar üretebilir. Çok sayıda kütle aralığına bakıldığında bir yerde bir tümsek bulma şansı artar.</li>
+    <li><strong>Eşleşilen okul:</strong> Onların sonuçlarına bakıp bir soru hazırlayın: "Sizin oranınız bizimkinden neden farklı olabilir?"</li>
+    <li><strong>Dürüst sonuç:</strong> "Verimiz şunu gösteriyor, şunu göstermek için yetmiyor" cümlesi, bilimsel yorumun özüdür.</li>
+  </ul>
+</section>
+
+<!-- ================= FİNAL ================= -->
+<section class="view" data-view="final" hidden>
+  <p>12 soruluk bu sınav, öğrenci yolundaki konulardan örnekler içerir. Bütün soruları yanıtladığınızda puanınız görünür ve tamamlama belgesi açılır.</p>
+  <div id="finalResult" aria-live="polite"></div>
+  <div id="certBox" hidden>
+    <h2>Tamamlama belgesi</h2>
+    <div class="field"><label for="certName">Adınız ve soyadınız</label><input id="certName" type="text" maxlength="60" autocomplete="name" placeholder="Ad Soyad"></div>
+    <div class="cert" id="cert" aria-live="polite">
+      <span class="kicker">CMS Masterclass Akademi</span>
+      <p style="margin-top:1rem">Bu belge</p>
+      <div class="who" id="certWho">Adınızı yazın</div>
+      <p>CMS WZH yolu e-öğrenme setinin final sınavını tamamladığını gösterir.</p>
+      <p class="mono" id="certStats"></p>
+      <p><small>Bu belge, final sınavının tamamlandığını kaydeder. Modül ilerlemeniz yukarıda görünür. Resmî bir sertifika değildir.</small></p>
+    </div>
+  </div>
+</section>
+
+<footer class="foot">
+  <ul>
+    <li><a href="https://quarknet.org/content/cms-wzh-path-measurement" target="_blank" rel="noopener">QuarkNet WZH ölçümü</a></li>
+    <li><a href="https://quarknet.org/cmsdoc2026" target="_blank" rel="noopener">QuarkNet CMS belgeleri</a></li>
+    <li><a href="https://quarknet.org/node/2680" target="_blank" rel="noopener">Hazırlık etkinlikleri</a></li>
+    <li><a href="https://ispy-masterclass.web.cern.ch/" target="_blank" rel="noopener">iSpy-webgl</a></li>
+    <li><a href="https://cima2.web.cern.ch/index.html" target="_blank" rel="noopener">CIMA</a></li>
+    <li><a href="https://physicsmasterclasses.org/" target="_blank" rel="noopener">International Masterclasses</a></li>
+    <li><a href="https://cms.cern/" target="_blank" rel="noopener">CMS</a></li>
+  </ul>
+  <p>Sorumlu: Prof. Dr. Bora Işıldak, Yıldız Teknik Üniversitesi. Olay görüntüleri: QuarkNet CMS WZH Masterclass hile kâğıdı.</p>
+</footer>
+
+</div>
+</main>
