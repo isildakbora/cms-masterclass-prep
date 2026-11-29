@@ -16,7 +16,7 @@
   </div>
 </header>
 
-<nav class="side" id="sideNav" aria-label="Modules"><ol id="navList"></ol></nav>
+<nav class="side" id="sideNav" aria-label="Modules"><ol id="navList"></ol><p class="navleg">Modules with a blue number are on the short path.</p></nav>
 
 <main class="wrap" id="main" lang="en">
 <div class="col">
@@ -55,10 +55,19 @@
     </svg>
   </div>
 
+  <section class="short" aria-labelledby="short-h">
+    <span class="kicker">Before the masterclass</span>
+    <h2 id="short-h">Short path: <span id="shortN"></span> modules, about <span id="shortMin"></span> minutes</h2>
+    <p>If time is short, finish only these modules first. They cover what you will do on the masterclass day: classifying events and finding the charge and the mass. The other modules give the background; come back to them when you can.</p>
+    <ol class="map" id="mapShort" aria-label="Short path modules"></ol>
+    <div class="overall"><span class="kicker">Short path</span><div class="meter" aria-hidden="true"><i id="shortMeter"></i></div><span class="pct" id="shortPct"></span></div>
+    <a class="btn primary" id="shortBtn" href="#m0" style="display:inline-block;text-decoration:none">Start the short path</a>
+  </section>
+
   <div class="tracks">
     <div class="track">
       <h2>Student path</h2>
-      <p>Work through Modules 0 to 11 in order, take the final quiz at the end and view your completion certificate. Before the Masterclass day, we recommend finishing at least Modules 0, 5, 6, 7, 8 and 10.</p>
+      <p>Work through Modules 0 to 11 in order, take the final quiz at the end and view your completion certificate. If time is short, follow the short path above.</p>
       <a href="#m0">Start with Module 0</a>
     </div>
     <div class="track">

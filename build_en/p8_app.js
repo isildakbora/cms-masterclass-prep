@@ -36,7 +36,7 @@ MODULES.forEach(function (m) {
   var head = el("div", {"class":"mhead"},
     '<span class="kicker">' + label(m) + '</span>' +
     '<h1 id="h-' + m.id + '" tabindex="-1">' + m.t + '</h1>' +
-    '<div class="meta"><span>Duration ≈ ' + m.min + ' min</span><span>' + (QUIZ[m.id] ? QUIZ[m.id].length + ' questions' : '') + '</span><span class="st" data-status="' + m.id + '"></span></div>');
+    '<div class="meta"><span>Duration ≈ ' + m.min + ' min</span><span>' + (QUIZ[m.id] ? QUIZ[m.id].length + ' questions' : '') + '</span>' + (SHORT.indexOf(m.id) >= 0 ? '<span class="sbadge">Short path</span>' : '') + '<span class="st" data-status="' + m.id + '"></span></div>');
   sec.insertBefore(head, sec.firstChild);
 
   var quiz = buildQuiz(m.id);
@@ -135,11 +135,14 @@ function buildMap(list, target) {
 }
 buildMap(STUDENT, $("#mapStudent"));
 buildMap([BYID.teacher], $("#mapTeacher"));
+buildMap(SHORT.map(function (id) { return BYID[id]; }), $("#mapShort"));
+$("#shortN").textContent = SHORT.length;
+$("#shortMin").textContent = SHORT.reduce(function (a, id) { return a + BYID[id].min; }, 0);
 
 // ---------- side navigation ----------
 var navList = $("#navList"), navBtn = $("#navBtn");
 [{id:"home", n:"", t:"Home"}].concat(MODULES).forEach(function (m) {
-  var cls = m.id === "home" ? "home" : m.id === "final" ? "sep" : "";
+  var cls = m.id === "home" ? "home" : m.id === "final" ? "sep" : SHORT.indexOf(m.id) >= 0 ? "onshort" : "";
   navList.appendChild(el("li", {"data-nav": m.id, "class": cls}, '<a href="#' + m.id + '"><span class="n">' + m.n + '</span><span class="t">' + m.t + '</span></a>'));
 });
 function setNav(open) { document.body.classList.toggle("nav-open", open); navBtn.setAttribute("aria-expanded", open ? "true" : "false"); }
@@ -153,8 +156,7 @@ function refresh() {
   $("#topMeter i").style.width = pct + "%"; $("#topMeter").setAttribute("aria-valuenow", pct); $("#topPct").textContent = pct + "%";
   $("#homeMeter").style.width = pct + "%"; $("#homePct").textContent = pct + "% · " + n + "/" + STUDENT.length;
   MODULES.forEach(function (m) {
-    var li = $('[data-map="' + m.id + '"]');
-    if (li) { li.classList.toggle("done", !!state.done[m.id]); $(".sr", li).textContent = state.done[m.id] ? ", completed" : ", not completed"; }
+    $$('[data-map="' + m.id + '"]').forEach(function (li) { li.classList.toggle("done", !!state.done[m.id]); $(".sr", li).textContent = state.done[m.id] ? ", completed" : ", not completed"; });
     var nv = $('[data-nav="' + m.id + '"]'); if (nv) nv.classList.toggle("done", !!state.done[m.id]);
     var st = $('[data-status="' + m.id + '"]'); if (st) st.textContent = state.done[m.id] ? "Completed" : "";
     var b = $('[data-complete="' + m.id + '"]');
@@ -170,6 +172,11 @@ function refresh() {
   var rb = $("#resumeBtn");
   if (nextM) { rb.href = "#" + nextM.id; rb.textContent = (n ? "Continue: " : "Start: ") + label(nextM); }
   else { rb.href = "#final"; rb.textContent = "View your completion certificate"; }
+  var nS = SHORT.filter(function (id) { return state.done[id]; }).length, sp = Math.round(100 * nS / SHORT.length);
+  $("#shortMeter").style.width = sp + "%"; $("#shortPct").textContent = sp + "% · " + nS + "/" + SHORT.length;
+  var nextS = SHORT.filter(function (id) { return !state.done[id]; })[0], sb = $("#shortBtn");
+  if (nextS) { sb.href = "#" + nextS; sb.textContent = nS ? "Continue: " + label(BYID[nextS]) : "Start the short path"; }
+  else { sb.href = rb.href; sb.textContent = "Short path completed"; }
   paintFinal();
 }
 

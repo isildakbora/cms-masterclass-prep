@@ -36,6 +36,15 @@ body{margin:0;background:var(--bg);color:var(--fg);font-family:var(--font-body);
 .wrap{padding-left:max(16px, env(safe-area-inset-left,0px));padding-right:max(16px, env(safe-area-inset-right,0px));padding-bottom:max(32px, env(safe-area-inset-bottom,0px))}
 .col{max-width:960px;margin:0 auto}
 .top .col{max-width:none}
+.view > :is(p,ul,ol:not(.map),h2,h3,dl,blockquote,.goals,.callout){max-width:820px}
+.short{border:1px solid var(--accent);border-radius:8px;background:var(--surface);padding:1rem 1.1rem;margin:1.2rem 0}
+.short h2{margin:.2rem 0 .4rem;font-size:1.5rem}
+.short p{margin:.3rem 0;max-width:820px}
+.short .map{margin:.6rem 0 1rem}
+.short .overall{margin:.4rem 0 .8rem}
+.mhead .meta .sbadge{color:var(--accent);border:1px solid var(--accent);border-radius:4px;padding:0 .4em}
+.side li.onshort .n{color:var(--accent);font-weight:600}
+.navleg{font-size:.78rem;line-height:1.35;color:var(--muted);margin:.8rem .5rem 0}
 /* side navigation */
 :root{--side-w:270px;--top-h:57px}
 .side{position:fixed;z-index:9;left:0;top:calc(var(--top-h) + env(safe-area-inset-top,0px));bottom:0;width:var(--side-w);overflow-y:auto;background:var(--bg);border-right:1px solid var(--line);padding:.6rem .5rem max(1rem, env(safe-area-inset-bottom,0px)) max(.5rem, env(safe-area-inset-left,0px))}

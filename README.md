@@ -23,6 +23,7 @@ python3 make_site.py . docs  # -> docs/index.html (TR), docs/en/index.html (EN)
 node elearn/check_widgets.mjs      # fizik öz-denetimi / physics self-check
 node elearn/check_widgets_en.mjs
 node build/_quizcheck.js build/p7_data.js
+node --check build/p8_app.js && node --check build_en/p8_app.js   # sözdizimi / syntax
 ```
 
 Sayfalar tek dosyadır ve çevrimdışı çalışır (yalnızca yazı tipleri Google Fonts'tan yüklenir). / Pages are single files and work offline (only fonts load from Google Fonts).

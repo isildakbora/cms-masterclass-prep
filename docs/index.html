@@ -43,6 +43,15 @@ body{margin:0;background:var(--bg);color:var(--fg);font-family:var(--font-body);
 .wrap{padding-left:max(16px, env(safe-area-inset-left,0px));padding-right:max(16px, env(safe-area-inset-right,0px));padding-bottom:max(32px, env(safe-area-inset-bottom,0px))}
 .col{max-width:960px;margin:0 auto}
 .top .col{max-width:none}
+.view > :is(p,ul,ol:not(.map),h2,h3,dl,blockquote,.goals,.callout){max-width:820px}
+.short{border:1px solid var(--accent);border-radius:8px;background:var(--surface);padding:1rem 1.1rem;margin:1.2rem 0}
+.short h2{margin:.2rem 0 .4rem;font-size:1.5rem}
+.short p{margin:.3rem 0;max-width:820px}
+.short .map{margin:.6rem 0 1rem}
+.short .overall{margin:.4rem 0 .8rem}
+.mhead .meta .sbadge{color:var(--accent);border:1px solid var(--accent);border-radius:4px;padding:0 .4em}
+.side li.onshort .n{color:var(--accent);font-weight:600}
+.navleg{font-size:.78rem;line-height:1.35;color:var(--muted);margin:.8rem .5rem 0}
 /* side navigation */
 :root{--side-w:270px;--top-h:57px}
 .side{position:fixed;z-index:9;left:0;top:calc(var(--top-h) + env(safe-area-inset-top,0px));bottom:0;width:var(--side-w);overflow-y:auto;background:var(--bg);border-right:1px solid var(--line);padding:.6rem .5rem max(1rem, env(safe-area-inset-bottom,0px)) max(.5rem, env(safe-area-inset-left,0px))}
@@ -237,7 +246,7 @@ details.faq p{margin:.4rem 0 .2rem;color:var(--fg)}
   </div>
 </header>
 
-<nav class="side" id="sideNav" aria-label="Modüller"><ol id="navList"></ol></nav>
+<nav class="side" id="sideNav" aria-label="Modüller"><ol id="navList"></ol><p class="navleg">Numarası mavi olan modüller kısa yoldadır.</p></nav>
 
 <main class="wrap" id="main" lang="tr">
 <div class="col">
@@ -276,10 +285,19 @@ details.faq p{margin:.4rem 0 .2rem;color:var(--fg)}
     </svg>
   </div>
 
+  <section class="short" aria-labelledby="short-h">
+    <span class="kicker">Masterclass'tan önce</span>
+    <h2 id="short-h">Kısa yol: <span id="shortN"></span> modül, yaklaşık <span id="shortMin"></span> dakika</h2>
+    <p>Vaktiniz azsa önce yalnızca bu modülleri bitirin. Masterclass günü yapacağınız işi, yani olayları sınıflandırmayı, yükü ve kütleyi bulmayı bu modüller anlatır. Diğer modüller arka planı verir; fırsat bulunca onlara da dönün.</p>
+    <ol class="map" id="mapShort" aria-label="Kısa yol modülleri"></ol>
+    <div class="overall"><span class="kicker">Kısa yol</span><div class="meter" aria-hidden="true"><i id="shortMeter"></i></div><span class="pct" id="shortPct"></span></div>
+    <a class="btn primary" id="shortBtn" href="#m0" style="display:inline-block;text-decoration:none">Kısa yola başla</a>
+  </section>
+
   <div class="tracks">
     <div class="track">
       <h2>Öğrenci yolu</h2>
-      <p>Modül 0'dan 11'e sırayla ilerleyin, sonunda final sınavını çözün ve tamamlama belgenizi görüntüleyin. Masterclass gününden önce en az Modül 0, 5, 6, 7, 8 ve 10'u bitirmeniz önerilir.</p>
+      <p>Modül 0'dan 11'e sırayla ilerleyin, sonunda final sınavını çözün ve tamamlama belgenizi görüntüleyin. Vaktiniz azsa yukarıdaki kısa yolu izleyin.</p>
       <a href="#m0">Modül 0 ile başla</a>
     </div>
     <div class="track">
@@ -2264,6 +2282,7 @@ var MODULES = [
   {id:"final", n:"F", t:"Final sınavı ve tamamlama belgesi", min:15},
   {id:"teacher", n:"Ö", t:"Öğretmen yolu: günü planlamak ve yönetmek", min:30}
 ];
+var SHORT = ["m0", "m5", "m6", "m7", "m8", "m10"];  // pre-masterclass short path
 
 var SM = [
   {s:"u", n:"yukarı (up)", c:"q", m:"≈ 2,2 MeV/c²", q:"+2/3", sp:"1/2", g:"Kuark · 1. nesil", note:"Protonda iki, nötronda bir tane bulunur."},
@@ -2722,7 +2741,7 @@ MODULES.forEach(function (m) {
   var head = el("div", {"class":"mhead"},
     '<span class="kicker">' + label(m) + '</span>' +
     '<h1 id="h-' + m.id + '" tabindex="-1">' + m.t + '</h1>' +
-    '<div class="meta"><span>Süre ≈ ' + m.min + ' dk</span><span>' + (QUIZ[m.id] ? QUIZ[m.id].length + ' soru' : '') + '</span><span class="st" data-status="' + m.id + '"></span></div>');
+    '<div class="meta"><span>Süre ≈ ' + m.min + ' dk</span><span>' + (QUIZ[m.id] ? QUIZ[m.id].length + ' soru' : '') + '</span>' + (SHORT.indexOf(m.id) >= 0 ? '<span class="sbadge">Kısa yol</span>' : '') + '<span class="st" data-status="' + m.id + '"></span></div>');
   sec.insertBefore(head, sec.firstChild);
 
   var quiz = buildQuiz(m.id);
@@ -2821,11 +2840,14 @@ function buildMap(list, target) {
 }
 buildMap(STUDENT, $("#mapStudent"));
 buildMap([BYID.teacher], $("#mapTeacher"));
+buildMap(SHORT.map(function (id) { return BYID[id]; }), $("#mapShort"));
+$("#shortN").textContent = SHORT.length;
+$("#shortMin").textContent = SHORT.reduce(function (a, id) { return a + BYID[id].min; }, 0);
 
 // ---------- side navigation ----------
 var navList = $("#navList"), navBtn = $("#navBtn");
 [{id:"home", n:"", t:"Ana sayfa"}].concat(MODULES).forEach(function (m) {
-  var cls = m.id === "home" ? "home" : m.id === "final" ? "sep" : "";
+  var cls = m.id === "home" ? "home" : m.id === "final" ? "sep" : SHORT.indexOf(m.id) >= 0 ? "onshort" : "";
   navList.appendChild(el("li", {"data-nav": m.id, "class": cls}, '<a href="#' + m.id + '"><span class="n">' + m.n + '</span><span class="t">' + m.t + '</span></a>'));
 });
 function setNav(open) { document.body.classList.toggle("nav-open", open); navBtn.setAttribute("aria-expanded", open ? "true" : "false"); }
@@ -2839,8 +2861,7 @@ function refresh() {
   $("#topMeter i").style.width = pct + "%"; $("#topMeter").setAttribute("aria-valuenow", pct); $("#topPct").textContent = "%" + pct;
   $("#homeMeter").style.width = pct + "%"; $("#homePct").textContent = "%" + pct + " · " + n + "/" + STUDENT.length;
   MODULES.forEach(function (m) {
-    var li = $('[data-map="' + m.id + '"]');
-    if (li) { li.classList.toggle("done", !!state.done[m.id]); $(".sr", li).textContent = state.done[m.id] ? ", tamamlandı" : ", tamamlanmadı"; }
+    $$('[data-map="' + m.id + '"]').forEach(function (li) { li.classList.toggle("done", !!state.done[m.id]); $(".sr", li).textContent = state.done[m.id] ? ", tamamlandı" : ", tamamlanmadı"; });
     var nv = $('[data-nav="' + m.id + '"]'); if (nv) nv.classList.toggle("done", !!state.done[m.id]);
     var st = $('[data-status="' + m.id + '"]'); if (st) st.textContent = state.done[m.id] ? "Tamamlandı" : "";
     var b = $('[data-complete="' + m.id + '"]');
@@ -2856,6 +2877,11 @@ function refresh() {
   var rb = $("#resumeBtn");
   if (nextM) { rb.href = "#" + nextM.id; rb.textContent = (n ? "Devam et: " : "Başla: ") + label(nextM); }
   else { rb.href = "#final"; rb.textContent = "Tamamlama belgesini gör"; }
+  var nS = SHORT.filter(function (id) { return state.done[id]; }).length, sp = Math.round(100 * nS / SHORT.length);
+  $("#shortMeter").style.width = sp + "%"; $("#shortPct").textContent = "%" + sp + " · " + nS + "/" + SHORT.length;
+  var nextS = SHORT.filter(function (id) { return !state.done[id]; })[0], sb = $("#shortBtn");
+  if (nextS) { sb.href = "#" + nextS; sb.textContent = nS ? "Devam et: " + label(BYID[nextS]) : "Kısa yola başla"; }
+  else { sb.href = rb.href; sb.textContent = "Kısa yol tamamlandı"; }
   paintFinal();
 }
 

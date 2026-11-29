@@ -15,6 +15,7 @@ var MODULES = [
   {id:"final", n:"F", t:"Final quiz and completion certificate", min:15},
   {id:"teacher", n:"T", t:"Teacher path: planning and running the day", min:30}
 ];
+var SHORT = ["m0", "m5", "m6", "m7", "m8", "m10"];  // pre-masterclass short path
 
 var SM = [
   {s:"u", n:"up", c:"q", m:"≈ 2.2 MeV/c²", q:"+2/3", sp:"1/2", g:"Quark · 1st generation", note:"Found twice in the proton and once in the neutron."},
