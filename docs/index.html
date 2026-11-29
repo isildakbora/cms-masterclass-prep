@@ -304,24 +304,17 @@ details.faq p{margin:.4rem 0 .2rem;color:var(--fg)}
     <a class="btn primary" id="shortBtn" href="#m0" style="display:inline-block;text-decoration:none">Kısa yola başla</a>
   </section>
 
-  <div class="tracks">
+  <div class="tracks" style="grid-template-columns:1fr">
     <div class="track">
       <h2>Öğrenci yolu</h2>
       <p>Modül 0'dan 11'e sırayla ilerleyin, sonunda final sınavını çözün ve tamamlama belgenizi görüntüleyin. Vaktiniz azsa yukarıdaki kısa yolu izleyin.</p>
       <a href="#m0">Modül 0 ile başla</a>
-    </div>
-    <div class="track">
-      <h2>Öğretmen yolu</h2>
-      <p>Gün planı, hazırlık etkinlikleri, teknik hazırlık, sınıf yönetimi, sık sorulan sorular ve sonuç tartışması rehberi tek bir modülde. Öğrenci modüllerinin içinde de "Öğretmene not" kutuları var.</p>
-      <a href="#teacher">Öğretmen modülünü aç</a>
     </div>
   </div>
 
   <h2>Modül haritası</h2>
   <p><small>Daire dolu ise modül tamamlanmıştır. Süreler yaklaşıktır.</small></p>
   <ol class="map" id="mapStudent" aria-label="Öğrenci modülleri"></ol>
-  <h3>Öğretmen yolu</h3>
-  <ol class="map" id="mapTeacher" aria-label="Öğretmen modülü"></ol>
   <p><button class="btn small" type="button" id="resetAll">Tüm ilerlemeyi sıfırla</button> <span id="resetMsg" role="status" class="pct"></span></p>
 </section>
 
@@ -359,7 +352,7 @@ details.faq p{margin:.4rem 0 .2rem;color:var(--fg)}
   </ul>
   <p>Gördüğünüz her olay bir <dfn>aday</dfn>dır: "Bu bir W olabilir" deriz, "Bu kesinlikle W'dir" demeyiz. Tek bir olay hiçbir şeyi kanıtlamaz; yüzlerce olay birleşince bir desen ortaya çıkar.</p>
 
-  <div class="callout"><b class="lbl">Öğretmene not</b>Öğrencilerin günü gelmeden Modül 5–8 ve 10'u bitirmesi, analiz hazırlığı oturumunu kısaltır. Ayrıntılı gün planı ve teknik hazırlık listesi <a href="#teacher">Öğretmen yolu</a> modülünde.</div>
+  <div class="callout"><b class="lbl">Öğretmene not</b>Öğrencilerin günü gelmeden Modül 5–8 ve 10'u bitirmesi, analiz hazırlığı oturumunu kısaltır.</div>
 </section>
 
 <!-- ================= M1 ================= -->
@@ -394,7 +387,7 @@ details.faq p{margin:.4rem 0 .2rem;color:var(--fg)}
   <p>Burada <i>h</i> Planck sabiti, <i>p</i> momentumdur. Daha küçük bir yapıyı görmek için daha kısa dalga boyu, yani daha büyük momentum ve enerji gerekir. Rutherford, alfa parçacıklarının saçılmasından atomda küçük bir çekirdek bulunduğu sonucunu çıkardı. Daha sonra elektron mikroskopları, elektronların kısa dalga boyunu kullanarak ince yapıları ayırt etti. Modern hızlandırıcılar daha da küçük uzaklıkları yoklamak için yüksek momentumlu parçacıklar kullanır.</p>
   <p>Örnek: 10<sup>−18</sup> m'lik ayrıntıyı yoklamak için, ışık hızına yakın bir parçacıkta enerji ≈ <i>hc</i>/λ ≈ (1,24 × 10<sup>−6</sup> eV·m)/(10<sup>−18</sup> m) ≈ 1,2 × 10<sup>12</sup> eV, yani ≈ 1 TeV mertebesinde olmalıdır. (eV ve TeV birimlerini Modül 3'te tanımlıyoruz.) LHC'nin TeV ölçeğinde çalışmasının bir nedeni budur.</p>
 
-  <div class="callout"><b class="lbl">Öğretmene not</b>Boyut sırası ve "küçük görmek için yüksek enerji" fikri, gün içindeki sunumun girişiyle aynı hikâyeyi izler. QuarkNet'in "Rolling with Rutherford" hazırlık etkinliği bu modülü tamamlar (bkz. <a href="#teacher">Öğretmen yolu</a>).</div>
+  <div class="callout"><b class="lbl">Öğretmene not</b>Boyut sırası ve "küçük görmek için yüksek enerji" fikri, gün içindeki sunumun girişiyle aynı hikâyeyi izler. QuarkNet'in "Rolling with Rutherford" hazırlık etkinliği bu modülü tamamlar (bkz. <a href="https://quarknet.org/node/2680" target="_blank" rel="noopener">QuarkNet hazırlık etkinlikleri</a>).</div>
 </section>
 
 <!-- ================= M2 ================= -->
@@ -851,85 +844,6 @@ details.faq p{margin:.4rem 0 .2rem;color:var(--fg)}
     <li>Moderatöre sormak istediğiniz bir soru: ör. "CMS'te bir olayın kaydedilmesine nasıl karar veriliyor?" ya da "Higgs'in keşfinde hangi kanallar kullanıldı?"</li>
   </ul>
   <div class="callout"><b class="lbl">Öğretmene not</b>Kendi sonuçlarınızı tartışırken farklı grupların oranlarını yan yana yazmak, √N fikrini somutlaştırır: küçük gruplar daha çok dağılır, birleşik sonucun belirsizliği küçülür ve genellikle referans değere daha yakın düşer.</div>
-</section>
-
-<!-- ================= ÖĞRETMEN ================= -->
-<section class="view" data-view="teacher" hidden>
-  <div class="goals"><h3>Öğrenme hedefleri</h3><ul>
-    <li>Masterclass gününü zaman çizelgesiyle planlayabilmek.</li>
-    <li>Öğrencileri hazırlık etkinlikleri ve bu setle önceden hazırlayabilmek.</li>
-    <li>Teknik hazırlığı (internet, tarayıcı, iSpy, CIMA, yedek) gün öncesinde tamamlayabilmek.</li>
-    <li>Analiz sırasında yol gösterip sonuç tartışmasını yönetebilmek.</li>
-  </ul></div>
-
-  <h2>Örnek gün planı</h2>
-  <p>Saatler örnektir; videokonferansın saatini Uluslararası Masterclass programı belirler, gün planını ona göre geriye doğru kurun.</p>
-  <ol class="plan">
-    <li><span class="tm">09:00–09:30 · Karşılama</span>Kayıt (katılımcı sayısını doğru tutun), tanışma, gösteri deneyi (ör. bulut odası). Her grup bir iki soru yazar; sorular gün sonunda yeniden ele alınır.</li>
-    <li><span class="tm">09:30–10:30 · Sunum</span>Fizikçinin sunumu: parçacık fiziği, LHC, CMS. Etkileşimli tutun.</li>
-    <li><span class="tm">10:30–11:30 · Tur</span>Laboratuvar ya da tesis gezisi.</li>
-    <li><span class="tm">11:30–12:30 · Analiz hazırlığı</span>Tercihen bir öğretmen yönetir: iSpy'da örnek olaylar, sınıflandırma kuralları, kütle hesabı, CIMA'ya giriş.</li>
-    <li><span class="tm">12:30–13:30 · Öğle yemeği</span>Öğrenciler fizikçilerle aynı masada.</li>
-    <li><span class="tm">13:30–15:00 · Veri analizi</span>60–90 dk. İki öğrenci bir bilgisayar, çift başına 100 olaylık dosya.</li>
-    <li><span class="tm">15:00–15:45 · Sonuç tartışması</span>Okulun birleşik kütle grafikleri ve oranları; tepeler, tümsekler ve anlamlılık. Okul, eşleştiği başka bir okulun sonuçlarını da inceleyip soru hazırlar.</li>
-    <li><span class="tm">15:45–16:45 · Videokonferans</span>CERN'deki ya da başka bir araştırma merkezindeki moderatörler ve diğer okullarla.</li>
-    <li><span class="tm">16:45–17:00 · Kapanış</span>Günün özeti ve değerlendirme.</li>
-    <li><span class="tm">Çıkışta</span>QuarkNet'in katılım formunu doldurun.</li>
-  </ol>
-
-  <h2>Hazırlık etkinlikleri</h2>
-  <p>QuarkNet'in <a href="https://quarknet.org/node/2680" target="_blank" rel="noopener">öğrenci hazırlık sayfası</a> şu etkinlikleri önerir (adlar sayfadaki gibidir):</p>
-  <div class="tbl"><table>
-    <thead><tr><th>Etkinlik</th><th>Ne kazandırır</th><th>Bu setteki karşılığı</th></tr></thead>
-    <tbody>
-      <tr><td>Rolling with Rutherford</td><td>Dolaylı kanıtla iddia kurma; histogramdaki tepeyi yorumlama</td><td>Modül 1, 11</td></tr>
-      <tr><td>Quark Workbench</td><td>Kuarkların mezon ve baryon oluşturması</td><td>Modül 2, 3</td></tr>
-      <tr><td>Shuffling the Particle Deck</td><td>Temel parçacıkları özelliklerine göre ilişkilendirme</td><td>Modül 2</td></tr>
-      <tr><td>Calculate the Z Mass</td><td>Korunum yasalarıyla gözlenmeyen parçacığa kanıt bulma</td><td>Modül 8</td></tr>
-      <tr><td>Calculate the Top Quark Mass</td><td>Aynı fikir, top kuark üzerinde</td><td>Modül 8</td></tr>
-      <tr><td>The Case of the Hidden Neutrino</td><td>Enine momentum dengesi ve kayıp momentum</td><td>Modül 7</td></tr>
-    </tbody></table></div>
-  <p>Sayfa, Quark Workbench ile Shuffling the Particle Deck arasında ve Z kütlesi ile top kuark kütlesi etkinlikleri arasında seçim yapılabileceğini belirtir.</p>
-
-  <h2>Teknik hazırlık</h2>
-  <ol class="steps">
-    <li><strong>İnternet:</strong> Bütün bilgisayarlar aynı anda çevrim içi araçları kullanacak; sağlam bir bağlantı ayarlayın ve gün öncesinde aynı ağda deneyin. Çevrimdışı çalışma önerilmez; zorunluysa CMS masterclass koordinasyonuyla önceden iletişime geçin.</li>
-    <li><strong>Tarayıcı:</strong> Güncel bir tarayıcı gerekir; iSpy-webgl WebGL kullanır. Okul bilgisayarlarında grafik sürücüsü ve tarayıcı sürümünü önceden kontrol edin.</li>
-    <li><strong>iSpy'ı açma:</strong> <a href="https://ispy-masterclass.web.cern.ch/" target="_blank" rel="noopener">iSpy-webgl</a>'i açın, bir örnek veri dosyası yükleyin; Orthographic, Y-X görünümü, HCal Outer açık, Reco tracks kapalı, Missing Et (PAT) açık ayarlarını yapın; iki izi seçip <kbd>m</kbd> ile kütle hesaplatın. Bunu her bilgisayarda en az bir kez deneyin.</li>
-    <li><strong>CIMA:</strong> <a href="https://cima2.web.cern.ch/index.html" target="_blank" rel="noopener">CIMA</a>'yı önce deneme ortamında (sandbox) kullanın; okulunuzun ve grupların veri dosyası atamalarını kontrol edin.</li>
-    <li><strong>Veri grupları:</strong> iSpy'daki 190 veri dosyasının her birinde 100 olay vardır. Dosyalar N5, N10, N25, N50 ve N100 gruplarına ayrılır; sayı, gruptaki dosya sayısıdır. Yaklaşık 300 dört leptonlu olay her gruba eşit dağıtılmıştır: N5'te dosya başına yaklaşık 60, N100'de yaklaşık 3 dört leptonlu olay düşer. Her öğrenci çifti bir dosya analiz eder; hangi grubun kullanılacağı sınıf büyüklüğüne bağlıdır, atamayı düzenleyiciden öğrenin.</li>
-    <li><strong>Yedek:</strong> Oturumdan önce düzenleyiciye grubunuzun hangi sonuç aracını kullanacağını sorun. Size atanan CIMA çalışma alanını ya da Google Sheet'i deneyin ve bir yedeği önceden kararlaştırın. Google Sheet'te <em>Next</em> düğmesi yoktur ve sonuçlar doğrudan satırlara girilir; öğrenciler kendi dosya numaralarının (ör. 10.4) satırında çalışmalı, başkasının satırının üstüne yazmamalıdır.</li>
-    <li><strong>Belgeler:</strong> <a href="https://quarknet.org/content/cms-wzh-path-measurement" target="_blank" rel="noopener">WZH ölçüm sayfası</a> ve <a href="https://quarknet.org/cmsdoc2026" target="_blank" rel="noopener">CMS masterclass belgeleri</a>, <a href="https://quarknet.org/content/cms-masterclass-documentation" target="_blank" rel="noopener">CMS Masterclass Documentation</a> (gün akışı, öğrenci adımları, örnek tartışma soruları); hile kâğıdını her masaya basılı koyun.</li>
-  </ol>
-
-  <h2>Sınıf yönetimi</h2>
-  <ul>
-    <li><strong>Cevap vermeyin.</strong> Masalar arasında dolaşın, yol gösterin ama "Bu bir Z" demeyin. Sorularla kuralı uygulatın: "Kaç lepton var? Hangi renk? MET ne kadar? İz hangi yöne kıvrılıyor?"</li>
-    <li><strong>Her olay bir aday.</strong> Öğrenciler kesinlik aramasın; amaç kuralları tutarlı uygulamak. Gruplar sonuçlarını birleştirdiğinde desenler daha kolay görünür.</li>
-    <li><strong>İki kişi, bir bilgisayar.</strong> Biri iSpy'ı, diğeri CIMA'yı kullansın; belli aralıklarla yer değiştirsinler.</li>
-    <li><strong>Tempo:</strong> 100 olay ve 60–90 dakika, olay başına bir dakikadan az demektir. Bir olayda takılan grup "zoo" seçip ilerleyebilir.</li>
-    <li><strong>Yük belirsizse W<sup>±</sup>.</strong> Tahmin, W<sup>+</sup>:W<sup>−</sup> oranını bozar.</li>
-  </ul>
-
-  <h2>Sık sorulan öğrenci soruları</h2>
-  <details class="faq"><summary>Nötrinoyu neden göremiyoruz?</summary><p>Nötrinonun elektrik ya da renk yükü yoktur. Zayıf etkileşimleri o kadar seyrektir ki CMS'ten neredeyse her zaman kaçar. Bu alıştırmada olası varlığını enine düzlemdeki momentum dengesizliğinden, yani MET'ten çıkarırız.</p></details>
-  <details class="faq"><summary>Neden W<sup>−</sup> bozonlarından daha çok W<sup>+</sup> bozonu görüyoruz?</summary><p>Proton iki u ve bir d değerlik kuarkı taşır; W<sup>+</sup> u <span class="bar">d</span>'dan, W<sup>−</sup> d <span class="bar">u</span>'dan oluşur. Deniz kuarkları ve momentum dağılımları yüzünden oran 2 değil, ≈ 1,3–1,4'tür.</p></details>
-  <details class="faq"><summary>Bugün Higgs'i bulacak mıyız?</summary><p>Veride birkaç Higgs adayı olabilir, ama bir masterclass veri setinde sonuç çıkarmaya yetecek kadar olay yoktur. Keşif, çok daha büyük veriyle yapıldı.</p></details>
-  <details class="faq"><summary>Kütleyi neden GeV ile söylüyoruz?</summary><p>E = mc² sayesinde kütle bir enerjiye karşılık gelir; parçacık fiziğinde c = 1 alınıp kütle GeV (aslında GeV/c²) ile yazılır.</p></details>
-  <details class="faq"><summary>İz neden bazen neredeyse düz?</summary><p>Yarıçap p<sub>T</sub> ile büyür: 3,8 T'de 40 GeV'lik bir izin yarıçapı ≈ 35 m'dir, 1,1 m'lik iz sürücüde neredeyse düz görünür.</p></details>
-  <details class="faq"><summary>Elektronla fotonu nasıl ayırıyoruz?</summary><p>İkisi de ECAL'de durur. Elektronun genellikle çarpışma noktasından başlayan ve ECAL birikimiyle eşleşen bir izi vardır. Dönüşmemiş bir fotonun ECAL birikimi vardır ama böyle bir izi yoktur. Dönüşmüş bir foton, iz sürücünün içinde başlayan iki iz bırakabilir.</p></details>
-  <details class="faq"><summary>LHC tehlikeli bir şey (ör. kara delik) üretebilir mi?</summary><p>Dünya'ya ve diğer gök cisimlerine çarpan kozmik ışınlar, LHC'dekinden daha yüksek enerjili çarpışmaları milyarlarca yıldır doğal olarak yapıyor; bu çarpışmalar tehlikeli bir sonuç doğurmadı.</p></details>
-  <details class="faq"><summary>Bu olaylar gerçekten CMS'ten mi?</summary><p>Masterclass gününde incelenen 100 olaylık dosyalar, CMS'in kaydettiği çarpışmalardan masterclass için seçilir; hangi dosyada ne bulunduğu için QuarkNet belgelerine bakın. Bu setin olay laboratuvarındaki 40 olaylık alıştırma dosyaları ise bilgisayarla üretilmiştir ve öğrenciler tanımayı alıştırsın diye nadir kanallar bunlarda bilerek daha sıktır.</p></details>
-
-  <h2>Sonuç tartışması ve moderatör yorumları için rehber</h2>
-  <p>Videokonferansta moderatörler çoğunlukla okulların birleşik sonuçlarını yorumlar. Öğrencilerin bu yorumları anlaması için şu çerçeveyi önceden konuşun:</p>
-  <ul>
-    <li><strong>Oranlar:</strong> e:μ ≈ 1 bekleniyor; W<sup>+</sup>:W<sup>−</sup> ≈ 1,4 civarında. Okulların değerleri bu değerlerin çevresinde dağılır; dağılım √N ile anlaşılır.</li>
-    <li><strong>2-lepton histogramı:</strong> J/ψ (≈ 3 GeV), Υ (≈ 10 GeV), Z (≈ 90 GeV). "Tepe beklenen yerde mi?" sorusu, "kaç olay var?" sorusundan önce gelir.</li>
-    <li><strong>4-lepton histogramı:</strong> Z → 4ℓ (≈ 90 GeV), olası Higgs (≈ 125 GeV), ZZ çiftleri (≈ 180 GeV üstü). 125 GeV civarındaki birkaç olay bir Higgs bozunumuyla uyumludur, ama arka plan da böyle olaylar üretebilir. Çok sayıda kütle aralığına bakıldığında bir yerde bir tümsek bulma şansı artar.</li>
-    <li><strong>Eşleşilen okul:</strong> Onların sonuçlarına bakıp bir soru hazırlayın: "Sizin oranınız bizimkinden neden farklı olabilir?"</li>
-    <li><strong>Dürüst sonuç:</strong> "Verimiz şunu gösteriyor, şunu göstermek için yetmiyor" cümlesi, bilimsel yorumun özüdür.</li>
-  </ul>
 </section>
 
 <!-- ================= FİNAL ================= -->
@@ -2294,7 +2208,6 @@ var MODULES = [
   {id:"m10", n:"10", t:"Olay laboratuvarı", min:25},
   {id:"m11", n:"11", t:"Sonuçları yorumlama", min:18},
   {id:"final", n:"F", t:"Final sınavı ve tamamlama belgesi", min:15},
-  {id:"teacher", n:"Ö", t:"Öğretmen yolu: günü planlamak ve yönetmek", min:30}
 ];
 var SHORT = ["m0", "m5", "m6", "m7", "m8", "m10"];  // pre-masterclass short path
 
@@ -2632,28 +2545,6 @@ m11: [
   ["Başka okulların verisine bakmak yasaktır","Tersine, veriler birleştirilir."],
   ["Tepeler her zaman yanlış yerde çıkar","Beklenen tepeler beklenen yerde çıkar."]]}
 ],
-teacher: [
- {q:"Bir öğrenci “Bu olay Z mi?” diye soruyor. En uygun tepki hangisi?", a:2, o:[
-  ["“Evet, Z.” demek","Hazır cevap, öğrencinin kuralı uygulamasını engeller."],
-  ["Olayı atlamasını söylemek","Atlamak yerine kural uygulanmalıdır."],
-  ["“Kaç lepton görüyorsun, hangi renk, MET var mı?” diye sormak","Doğru: soru ile yönlendirmek, kuralı öğrenciye uygulatır."],
-  ["Hile kâğıdını toplamak","Hile kâğıdı tam bu iş için masadadır."]]},
- {q:"Grubunuza atanmış bir yedek tablo var. CIMA kullanılamazsa ne yapmalısınız?", a:0, o:[
-  ["Önceden kararlaştırılmış, size atanan yedek tabloya geçmek","Doğru: düzenleyiciyle önceden kararlaştırılan bir yedek, sonuçların kaydedilmesini sağlar."],
-  ["Analizi iptal etmek","Yedek yol varken buna gerek yoktur."],
-  ["Sonuçları yalnızca sözlü paylaşmak","Birleşik histogramlar için kayıtlı sonuç gerekir."],
-  ["iSpy'ı kapatıp yeniden açmak","Sorun iSpy'da değil, sonuç toplama aracındadır."]]},
- {q:"Bir grup yükü belirleyemediği W adaylarını W⁺ olarak işaretliyor. Sonuç ne olur?", a:1, o:[
-  ["Hiçbir etkisi olmaz","Oran sistematik olarak etkilenir."],
-  ["W⁺:W⁻ oranı yapay olarak büyür","Doğru: bu yüzden W± seçeneği kullanılmalıdır."],
-  ["e:μ oranı bozulur","Yük seçimi lepton çeşidini değiştirmez."],
-  ["Kütle histogramı kayar","W adayları kütle histogramına girmez."]]},
- {q:"iSpy'da Y-X görünümünü kullanmanın nedeni nedir?", a:3, o:[
-  ["Daha renkli olması","Renkler görünümden bağımsızdır."],
-  ["Kütle hesabının yalnızca orada çalışması","Kütle hesabı izleri seçerek yapılır."],
-  ["MET'in yalnızca orada görünmesi","Asıl neden yük kuralıdır."],
-  ["Yük kuralının (pozitif saat yönünde) bu görünüme göre tanımlanması","Doğru: başka yönden bakınca kıvrım yönü ters görünür."]]}
-],
 final: [
  {q:"Kuark ve elektronun boyutu hakkında ne biliyoruz?", a:2, o:[
   ["≈ 10⁻¹⁵ m, proton kadar","Bu protonun boyutudur; kuarklar protonun içindedir."],
@@ -2853,7 +2744,6 @@ function buildMap(list, target) {
   });
 }
 buildMap(STUDENT, $("#mapStudent"));
-buildMap([BYID.teacher], $("#mapTeacher"));
 buildMap(SHORT.map(function (id) { return BYID[id]; }), $("#mapShort"));
 $("#shortN").textContent = SHORT.length;
 $("#shortMin").textContent = SHORT.reduce(function (a, id) { return a + BYID[id].min; }, 0);

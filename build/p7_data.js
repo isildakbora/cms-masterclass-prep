@@ -13,7 +13,6 @@ var MODULES = [
   {id:"m10", n:"10", t:"Olay laboratuvarı", min:25},
   {id:"m11", n:"11", t:"Sonuçları yorumlama", min:18},
   {id:"final", n:"F", t:"Final sınavı ve tamamlama belgesi", min:15},
-  {id:"teacher", n:"Ö", t:"Öğretmen yolu: günü planlamak ve yönetmek", min:30}
 ];
 var SHORT = ["m0", "m5", "m6", "m7", "m8", "m10"];  // pre-masterclass short path
 
@@ -350,28 +349,6 @@ m11: [
   ["Çok kutulu bir histogramda bir yerde rastgele bir tümsek görmek olağandır","Doğru: bu yüzden tek bir tümseğe hemen anlam yüklenmez."],
   ["Başka okulların verisine bakmak yasaktır","Tersine, veriler birleştirilir."],
   ["Tepeler her zaman yanlış yerde çıkar","Beklenen tepeler beklenen yerde çıkar."]]}
-],
-teacher: [
- {q:"Bir öğrenci “Bu olay Z mi?” diye soruyor. En uygun tepki hangisi?", a:2, o:[
-  ["“Evet, Z.” demek","Hazır cevap, öğrencinin kuralı uygulamasını engeller."],
-  ["Olayı atlamasını söylemek","Atlamak yerine kural uygulanmalıdır."],
-  ["“Kaç lepton görüyorsun, hangi renk, MET var mı?” diye sormak","Doğru: soru ile yönlendirmek, kuralı öğrenciye uygulatır."],
-  ["Hile kâğıdını toplamak","Hile kâğıdı tam bu iş için masadadır."]]},
- {q:"Grubunuza atanmış bir yedek tablo var. CIMA kullanılamazsa ne yapmalısınız?", a:0, o:[
-  ["Önceden kararlaştırılmış, size atanan yedek tabloya geçmek","Doğru: düzenleyiciyle önceden kararlaştırılan bir yedek, sonuçların kaydedilmesini sağlar."],
-  ["Analizi iptal etmek","Yedek yol varken buna gerek yoktur."],
-  ["Sonuçları yalnızca sözlü paylaşmak","Birleşik histogramlar için kayıtlı sonuç gerekir."],
-  ["iSpy'ı kapatıp yeniden açmak","Sorun iSpy'da değil, sonuç toplama aracındadır."]]},
- {q:"Bir grup yükü belirleyemediği W adaylarını W⁺ olarak işaretliyor. Sonuç ne olur?", a:1, o:[
-  ["Hiçbir etkisi olmaz","Oran sistematik olarak etkilenir."],
-  ["W⁺:W⁻ oranı yapay olarak büyür","Doğru: bu yüzden W± seçeneği kullanılmalıdır."],
-  ["e:μ oranı bozulur","Yük seçimi lepton çeşidini değiştirmez."],
-  ["Kütle histogramı kayar","W adayları kütle histogramına girmez."]]},
- {q:"iSpy'da Y-X görünümünü kullanmanın nedeni nedir?", a:3, o:[
-  ["Daha renkli olması","Renkler görünümden bağımsızdır."],
-  ["Kütle hesabının yalnızca orada çalışması","Kütle hesabı izleri seçerek yapılır."],
-  ["MET'in yalnızca orada görünmesi","Asıl neden yük kuralıdır."],
-  ["Yük kuralının (pozitif saat yönünde) bu görünüme göre tanımlanması","Doğru: başka yönden bakınca kıvrım yönü ters görünür."]]}
 ],
 final: [
  {q:"Kuark ve elektronun boyutu hakkında ne biliyoruz?", a:2, o:[

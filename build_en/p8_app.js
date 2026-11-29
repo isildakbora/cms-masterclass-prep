@@ -134,7 +134,6 @@ function buildMap(list, target) {
   });
 }
 buildMap(STUDENT, $("#mapStudent"));
-buildMap([BYID.teacher], $("#mapTeacher"));
 buildMap(SHORT.map(function (id) { return BYID[id]; }), $("#mapShort"));
 $("#shortN").textContent = SHORT.length;
 $("#shortMin").textContent = SHORT.reduce(function (a, id) { return a + BYID[id].min; }, 0);

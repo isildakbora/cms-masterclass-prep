@@ -65,23 +65,16 @@
     <a class="btn primary" id="shortBtn" href="#m0" style="display:inline-block;text-decoration:none">Start the short path</a>
   </section>
 
-  <div class="tracks">
+  <div class="tracks" style="grid-template-columns:1fr">
     <div class="track">
       <h2>Student path</h2>
       <p>Work through Modules 0 to 11 in order, take the final quiz at the end and view your completion certificate. If time is short, follow the short path above.</p>
       <a href="#m0">Start with Module 0</a>
-    </div>
-    <div class="track">
-      <h2>Teacher path</h2>
-      <p>The day plan, preparation activities, technical setup, classroom management, frequently asked questions and a guide to the results discussion, all in one module. The student modules also contain "Note for teachers" boxes.</p>
-      <a href="#teacher">Open the teacher module</a>
     </div>
   </div>
 
   <h2>Module map</h2>
   <p><small>A filled circle means the module is complete. Durations are approximate.</small></p>
   <ol class="map" id="mapStudent" aria-label="Student modules"></ol>
-  <h3>Teacher path</h3>
-  <ol class="map" id="mapTeacher" aria-label="Teacher module"></ol>
   <p><button class="btn small" type="button" id="resetAll">Reset all progress</button> <span id="resetMsg" role="status" class="pct"></span></p>
 </section>

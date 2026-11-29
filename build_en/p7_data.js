@@ -13,7 +13,6 @@ var MODULES = [
   {id:"m10", n:"10", t:"Event lab", min:25},
   {id:"m11", n:"11", t:"Interpreting the results", min:18},
   {id:"final", n:"F", t:"Final quiz and completion certificate", min:15},
-  {id:"teacher", n:"T", t:"Teacher path: planning and running the day", min:30}
 ];
 var SHORT = ["m0", "m5", "m6", "m7", "m8", "m10"];  // pre-masterclass short path
 
@@ -350,28 +349,6 @@ m11: [
   ["In a histogram with many bins it is normal to see a random bump somewhere","Correct: this is why meaning is not read into a single bump right away."],
   ["Looking at the data of other schools is forbidden","On the contrary, the data are combined."],
   ["Peaks always appear in the wrong place","Expected peaks appear in the expected places."]]}
-],
-teacher: [
- {q:"A student asks “Is this event a Z?”. What is the most suitable response?", a:2, o:[
-  ["Saying “Yes, it is a Z.”","A ready-made answer prevents the student from applying the rule."],
-  ["Telling the student to skip the event","The rule should be applied rather than skipping."],
-  ["Asking “How many leptons do you see, what colour, is there MET?”","Correct: guiding with questions gets the student to apply the rule."],
-  ["Collecting the cheat sheet","The cheat sheet is on the desk for exactly this job."]]},
- {q:"Your group has an assigned backup sheet. What should you do if CIMA is unavailable?", a:0, o:[
-  ["Switch to the assigned backup sheet that was agreed beforehand","Correct: a backup agreed with the organiser in advance keeps the results recorded."],
-  ["Cancel the analysis","There is no need for that when a backup route exists."],
-  ["Share the results only by speaking","Recorded results are needed for the combined histograms."],
-  ["Close iSpy and open it again","The problem is not in iSpy but in the tool that collects the results."]]},
- {q:"A group marks the W candidates whose charge it could not determine as W⁺. What is the result?", a:1, o:[
-  ["It has no effect","The ratio is affected systematically."],
-  ["The W⁺:W⁻ ratio is artificially enlarged","Correct: this is why the W± option should be used."],
-  ["The e:μ ratio is distorted","The choice of charge does not change the type of lepton."],
-  ["The mass histogram shifts","W candidates do not go into the mass histogram."]]},
- {q:"What is the reason for using the Y-X view in iSpy?", a:3, o:[
-  ["It is more colourful","The colours do not depend on the view."],
-  ["The mass calculation works only there","The mass calculation is done by selecting tracks."],
-  ["MET appears only there","The main reason is the charge rule."],
-  ["The charge rule (positive clockwise) is defined for this view","Correct: seen from another direction, the direction of curvature appears reversed."]]}
 ],
 final: [
  {q:"What do we know about the size of the quark and the electron?", a:2, o:[

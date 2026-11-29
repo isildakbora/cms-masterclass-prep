@@ -65,23 +65,16 @@
     <a class="btn primary" id="shortBtn" href="#m0" style="display:inline-block;text-decoration:none">Kısa yola başla</a>
   </section>
 
-  <div class="tracks">
+  <div class="tracks" style="grid-template-columns:1fr">
     <div class="track">
       <h2>Öğrenci yolu</h2>
       <p>Modül 0'dan 11'e sırayla ilerleyin, sonunda final sınavını çözün ve tamamlama belgenizi görüntüleyin. Vaktiniz azsa yukarıdaki kısa yolu izleyin.</p>
       <a href="#m0">Modül 0 ile başla</a>
-    </div>
-    <div class="track">
-      <h2>Öğretmen yolu</h2>
-      <p>Gün planı, hazırlık etkinlikleri, teknik hazırlık, sınıf yönetimi, sık sorulan sorular ve sonuç tartışması rehberi tek bir modülde. Öğrenci modüllerinin içinde de "Öğretmene not" kutuları var.</p>
-      <a href="#teacher">Öğretmen modülünü aç</a>
     </div>
   </div>
 
   <h2>Modül haritası</h2>
   <p><small>Daire dolu ise modül tamamlanmıştır. Süreler yaklaşıktır.</small></p>
   <ol class="map" id="mapStudent" aria-label="Öğrenci modülleri"></ol>
-  <h3>Öğretmen yolu</h3>
-  <ol class="map" id="mapTeacher" aria-label="Öğretmen modülü"></ol>
   <p><button class="btn small" type="button" id="resetAll">Tüm ilerlemeyi sıfırla</button> <span id="resetMsg" role="status" class="pct"></span></p>
 </section>

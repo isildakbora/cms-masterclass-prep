@@ -9,7 +9,7 @@ A modular e-learning set for high-school students and teachers taking part in th
 
 ## İçerik / Contents
 
-13 modül: masterclass günü, maddenin yapısı, Standart Model, LHC, parçacık–madde etkileşimleri, CMS ve parçacık imzaları, manyetik alanda izler, kayıp enine momentum, değişmez kütle, W/Z/Higgs, iSpy benzeri olay laboratuvarı, sonuçları yorumlama, öğretmen rehberi ve final sınavı.
+12 modül ve final sınavı: masterclass günü, maddenin yapısı, Standart Model, LHC, parçacık–madde etkileşimleri, CMS ve parçacık imzaları, manyetik alanda izler, kayıp enine momentum, değişmez kütle, W/Z/Higgs, iSpy benzeri olay laboratuvarı, sonuçları yorumlama ve final sınavı.
 
 Olay laboratuvarındaki olaylar bilgisayarla üretilmiş alıştırma olaylarıdır; masterclass günü gerçek CMS verisi iSpy-webgl ve CIMA ile analiz edilir.
 
