@@ -4,8 +4,8 @@ Uluslararası CERN Masterclass'ına (CMS W/Z/Higgs yolu, QuarkNet WZH ölçümü
 
 A modular e-learning set for high-school students and teachers taking part in the CERN International Masterclass (CMS W/Z/Higgs path, QuarkNet WZH measurement). Turkish and English.
 
-- Türkçe: https://isildakbora.github.io/cms-masterclass-prep/
-- English: https://isildakbora.github.io/cms-masterclass-prep/en/
+- English: https://isildakbora.github.io/cms-masterclass-prep/
+- Türkçe: https://isildakbora.github.io/cms-masterclass-prep/tr/
 
 ## İçerik / Contents
 
@@ -19,7 +19,7 @@ The event-lab events are computer-generated practice events; on the masterclass 
 
 ```bash
 python3 make.py .            # build/ + build_en/ + elearn/widgets*.js -> elearn/cms-masterclass-*.html
-python3 make_site.py . docs  # -> docs/index.html (TR), docs/en/index.html (EN)
+python3 make_site.py . docs  # -> docs/index.html (EN), docs/tr/index.html (TR)
 node elearn/check_widgets.mjs      # fizik öz-denetimi / physics self-check
 node elearn/check_widgets_en.mjs
 node build/_quizcheck.js build/p7_data.js
