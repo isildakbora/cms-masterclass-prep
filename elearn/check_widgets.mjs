@@ -179,5 +179,14 @@ for (let f = 1; f <= 100; f++) {
 check('NP: tam sinyal izi seçimi "Doğru" (tam puan)', npN > 0 && npExactBad === 0, `${npN} NP olayı, tam puan almayan: ${npExactBad}`);
 check('NP: sinyal + fazladan hadron izi tam puan almıyor', npWrongN > 0 && npWrongGood === 0, `${npWrongN} yanlış seçim, tam puan alan: ${npWrongGood}`);
 
+{
+  const bad = [];
+  for (const k of ['photon', 'electron', 'muon', 'pion', 'neutron', 'neutrino']) {
+    const rt = P.sigRoute(k, 0, {});
+    rt.blobs.filter((b) => b.kind === 'shower').forEach((b) => { if ((rt.L - b.at) / P.SHOWER_L < 1 - 1e-9) bad.push(k); });
+  }
+  check('İmzalar: her sağanak animasyon sonunda tam boyuta ulaşıyor (tek parçacık)', bad.length === 0, bad.length ? 'yarım kalan: ' + bad.join(', ') : '');
+}
+
 console.log(fails ? `\n${fails} denetim BAŞARISIZ` : '\nTüm denetimler geçti.');
 process.exit(fails ? 1 : 0);

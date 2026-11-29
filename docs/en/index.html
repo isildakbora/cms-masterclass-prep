@@ -1330,6 +1330,7 @@ details.faq p{margin:.4rem 0 .2rem;color:var(--fg)}
   var SIG_DIR = { photon: 4, electron: -5, muon: -9, pion: 9, neutron: 3, neutrino: 2 };
   var SIG_DIR_ALL = { photon: 15, electron: -15, muon: -21, pion: 11, neutron: 4, neutrino: 19 };
 
+  var SHOWER_L = 0.6;  // path length (m) over which a shower grows to full size
   function sigRoute(k, dirDeg, C) {
     var ph = rad(dirDeg), segs = [], blobs = [];
     function straight(r0, r1) { return [[r0 * Math.cos(ph), r0 * Math.sin(ph)], [r1 * Math.cos(ph), r1 * Math.sin(ph)]]; }
@@ -1371,7 +1372,8 @@ details.faq p{margin:.4rem 0 .2rem;color:var(--fg)}
       L0 += s.cum[s.cum.length - 1];
     });
     blobs.forEach(function (b) { b.at = lenAtRadius(segs, b.r0); });
-    return { segs: segs, blobs: blobs, L: L0 };
+    var Lend = blobs.reduce(function (m, b) { return Math.max(m, b.at + (b.kind === 'shower' ? SHOWER_L : 0)); }, L0);
+    return { segs: segs, blobs: blobs, L: Lend };
   }
   function angAt(pts, r) {
     for (var i = 0; i < pts.length; i++) if (Math.hypot(pts[i][0], pts[i][1]) >= r) return Math.atan2(pts[i][1], pts[i][0]);
@@ -1473,7 +1475,7 @@ details.faq p{margin:.4rem 0 .2rem;color:var(--fg)}
         });
         rt.blobs.forEach(function (b) {
           if (Ld < b.at) return;
-          var g = b.kind === 'shower' ? Math.min(1, (Ld - b.at) / 0.6) : 1;
+          var g = b.kind === 'shower' ? Math.min(1, (Ld - b.at) / SHOWER_L) : 1;
           ctx.fillStyle = b.color; ctx.strokeStyle = b.color;
           if (b.kind === 'shower') {
             var r1 = b.r0 + (b.r1 - b.r0) * g, c = Math.cos(b.ang), sn = Math.sin(b.ang), hw = b.w * g;
@@ -2249,7 +2251,7 @@ details.faq p{margin:.4rem 0 .2rem;color:var(--fg)}
     f(el);
   };
   Widgets._phys = {
-    mulberry32: mulberry32, radius: radius, sagitta: sagitta, trackPath: trackPath, p4FromPtEtaPhi: p4FromPtEtaPhi,
+    sigRoute: sigRoute, SHOWER_L: SHOWER_L, mulberry32: mulberry32, radius: radius, sagitta: sagitta, trackPath: trackPath, p4FromPtEtaPhi: p4FromPtEtaPhi,
     invariantMass: invariantMass, massMassless2: massMassless2, boost: boost, twoBody: twoBody, parentP4: parentP4,
     genFile: genFile, genEvent: genEvent, gen4l: gen4l, pickKind: pickKind, lepMass: lepMass, massPresets: massPresets,
     computeStats: computeStats, grade: grade, sigSel: sigSel, KINDS: KINDS, GEO: GEO,
