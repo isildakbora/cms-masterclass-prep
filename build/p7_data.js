@@ -258,7 +258,7 @@ m8: [
   ["≈ 125 GeV, Higgs adayı","√8343 ≈ 91; ayrıca Higgs iki müona çok nadir bozunur."],
   ["≈ 80 GeV, W adayı","W iki müona bozunamaz; yük korunmaz."],
   ["≈ 3 GeV, J/ψ adayı","Bu √9 olurdu; 8343'ün karekökü çok daha büyüktür."]]},
- {q:"M² ≈ 2 p<sub>T1</sub> p<sub>T2</sub> [cosh(Δη) − cos(Δφ)] yaklaşık formülü ne zaman geçerlidir?", a:2, o:[
+ {q:"<span class='advq'>İleri düzey</span> M² ≈ 2 p<sub>T1</sub> p<sub>T2</sub> [cosh(Δη) − cos(Δφ)] yaklaşık formülü ne zaman geçerlidir?", a:2, o:[
   ["Leptonlar yavaşken","Yavaş leptonlarda kütle ihmal edilemez."],
   ["Yalnızca elektronlar için","Müonlar için de geçerlidir, yeter ki E ≫ m olsun."],
   ["Leptonların kütlesi enerjilerinin yanında ihmal edilebilecek kadar küçükse (E ≫ m)","Doğru: Z bozunumundaki birbirinden ayrık ve enerjik leptonlar için iyi çalışır."],
@@ -344,7 +344,7 @@ m11: [
   ["Higgs bozonu yoktur","Az olay, yokluğu da kanıtlamaz."],
   ["Bu olaylar kesinlikle hatalıdır","Olaylar ilginç adaylardır."],
   ["İlginç adaylar, ama bu veride sonuç çıkaracak kadar olay yok","Doğru: dürüst yorum budur."]]},
- {q:"“Başka yere bak” etkisi ne anlatır?", a:1, o:[
+ {q:"<span class='advq'>İleri düzey</span> “Başka yere bak” etkisi ne anlatır?", a:1, o:[
   ["Histogram yalnızca bir kütle aralığında incelenmelidir","Etki tersine, çok yere bakmanın sonucunu anlatır."],
   ["Çok kutulu bir histogramda bir yerde rastgele bir tümsek görmek olağandır","Doğru: bu yüzden tek bir tümseğe hemen anlam yüklenmez."],
   ["Başka okulların verisine bakmak yasaktır","Tersine, veriler birleştirilir."],
@@ -386,7 +386,7 @@ final: [
   ["Tam olarak 20 GeV","20 GeV bir yol göstericidir, sabit bir değer değildir."],
   ["Her zaman sıfır","Ölçüm hataları küçük bir MET oluşturabilir."],
   ["20 GeV'den küçük ya da hiç yok","Doğru."]]},
- {q:"Sırt sırta (Δφ = π) ve aynı η'lı iki lepton, her biri p<sub>T</sub> = 45 GeV. Değişmez kütle kaçtır? (M² ≈ 2 p<sub>T1</sub> p<sub>T2</sub> [cosh Δη − cos Δφ])", a:1, o:[
+ {q:"<span class='advq'>İleri düzey</span> Sırt sırta (Δφ = π) ve aynı η'lı iki lepton, her biri p<sub>T</sub> = 45 GeV. Değişmez kütle kaçtır? (M² ≈ 2 p<sub>T1</sub> p<sub>T2</sub> [cosh Δη − cos Δφ])", a:1, o:[
   ["45 GeV","Kütle tek bir leptonun p<sub>T</sub>'si değildir."],
   ["90 GeV","Doğru: M² = 2·45·45·(1 − (−1)) = 8100, M = 90 GeV."],
   ["0 GeV","Bu, aynı yönde giden iki lepton için olurdu."],

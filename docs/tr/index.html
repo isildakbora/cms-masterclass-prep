@@ -143,6 +143,10 @@ small{color:var(--muted)}
 .goals{border-left:3px solid var(--accent);padding:.2rem 0 .2rem 1rem;margin:1.2rem 0}
 .goals h3{margin:0 0 .2rem;font-size:1.05rem;font-family:var(--font-mono);font-weight:500;letter-spacing:.04em;text-transform:uppercase;color:var(--muted)}
 .goals ul{margin:.2rem 0}
+.adv{border-left:3px dashed var(--line);padding:.1rem 0 .1rem 1rem;margin:1.6rem 0}
+.adv > :is(p,ul,ol,h2,h3){max-width:820px}
+.advtag{color:var(--muted);font-size:.92rem}
+.advtag b,.advq{font-family:var(--font-mono);font-weight:500;font-size:.75rem;letter-spacing:.05em;text-transform:uppercase;color:var(--muted);border:1px solid var(--line);border-radius:4px;padding:.05em .45em;margin-right:.4em}
 .callout{border:1px solid var(--line);border-left:4px solid var(--warn);background:var(--surface);border-radius:0 6px 6px 0;padding:.7rem 1rem;margin:1.2rem 0;font-size:.95rem}
 .callout b.lbl{font-family:var(--font-mono);font-weight:500;font-size:.78rem;letter-spacing:.06em;text-transform:uppercase;color:var(--warn);display:block}
 .callout.info{border-left-color:var(--accent)}
@@ -652,7 +656,7 @@ details.faq p{margin:.4rem 0 .2rem;color:var(--fg)}
   <div class="goals"><h3>Öğrenme hedefleri</h3><ul>
     <li>Değişmez kütleyi enerji ve momentumdan hesaplayabilmek.</li>
     <li>Değişmez kütlenin neden her gözlem çerçevesinde aynı çıktığını açıklayabilmek.</li>
-    <li>Bir izi sözde hızlılık η ve azimut açısı φ ile tarif edip iki leptonlu bir olayda kütle formülünü uygulayabilmek.</li>
+    <li>Bir izi sözde hızlılık η ve azimut açısı φ ile tarif edip iki leptonlu bir olayda kütle formülünü uygulayabilmek. <em>(ileri düzey)</em></li>
     <li>Kütlenin neden yalnızca nötr parçacık adayları için girildiğini söyleyebilmek.</li>
   </ul></div>
 
@@ -665,6 +669,8 @@ details.faq p{margin:.4rem 0 .2rem;color:var(--fg)}
   <p>Aynı olayı farklı hızlarda hareket eden iki gözlemci izlerse, ölçtükleri toplam enerji farklı, ölçtükleri toplam momentum da farklı çıkar. Ama E² − |<b class="vec">p</b>|² birleşimi (c = 1 birimlerinde) özel göreliliğe göre bütün gözlemciler için aynıdır. Bir çubuğu döndürünce x ve y bileşenleri değişir ama boyu değişmez; değişmez kütle de enerji–momentumun bu "boyu" gibidir.</p>
   <p>Ana parçacığın kendi durgun çerçevesinde toplam momentum sıfırdır ve M toplam enerjiye eşittir: bu, parçacığın kütlesidir. Laboratuvarda Z yavaş da hızlı da hareket edebilir; ölçtüğümüz E ve p bu yüzden farklıdır ama M aynı kalır: hızlı hareket eden bir ana parçacık için bile yeniden oluşturulan değişmez kütle aynıdır. Böylece dedektörde ölçtüğümüz leptonlardan, ana parçacığın kütlesini doğrudan elde ederiz.</p>
 
+  <div class="adv">
+  <p class="advtag"><b>İleri düzey · isteğe bağlı</b> Bu bölümü atlayabilirsiniz: Masterclass gününde kütleyi iSpy hesaplar (<kbd>m</kbd> tuşu). Formülün nereden geldiğini merak edenler için.</p>
   <h2>Dedektörün dilinde: p<sub>T</sub>, η ve φ</h2>
   <ul>
     <li><dfn>φ</dfn> (fi, azimut açısı): enine düzlemde, izin x ekseniyle yaptığı açı.</li>
@@ -692,6 +698,7 @@ details.faq p{margin:.4rem 0 .2rem;color:var(--fg)}
     <li>M ≈ √8343 ≈ 91,3 GeV. Z bozonunun kütlesine (91,19 GeV) çok yakın: iyi bir Z adayı.</li>
   </ol>
   <p>Aynı olayı tam formülle denetleyelim: iki müonun enerjileri ≈ 46,92 GeV ve ≈ 44,50 GeV, toplam ≈ 91,42 GeV; toplam momentumun büyüklüğü ≈ 3,80 GeV. M² = 91,42² − 3,80² ≈ 8343 GeV², yani yine M ≈ 91,3 GeV. Laboratuvarda bu Z adayı küçük bir momentumla hareket ediyordu, ama hesaplanan kütle bundan etkilenmedi.</p>
+  </div>
 
   <h2>Kütleyi ne zaman gireriz?</h2>
   <p>CIMA'da kütle yalnızca <strong>nötr parçacık</strong> (NP) adayları için girilir: iki ya da dört lepton gördüğümüz olaylar (Z, Higgs, J/ψ, Υ...). W adaylarında kütle girilmez: nötrinonun boylamsal momentumu bilinmediği için tek bir olaydan W'nin kütlesi bu formülle hesaplanamaz.</p>
@@ -795,7 +802,7 @@ details.faq p{margin:.4rem 0 .2rem;color:var(--fg)}
     <li>e:μ ve W<sup>+</sup>:W<sup>−</sup> oranlarının beklenen değerlerini ve nedenlerini açıklayabilmek.</li>
     <li>2- ve 4-leptonlu kütle histogramlarındaki tepeleri yorumlayabilmek.</li>
     <li>Bir sayımın istatistiksel belirsizliğini √N ile tahmin edebilmek.</li>
-    <li>"Başka yere bak" etkisini (look-elsewhere) tanıyıp aşırı yorumdan kaçınabilmek.</li>
+    <li>"Başka yere bak" etkisini (look-elsewhere) tanıyıp aşırı yorumdan kaçınabilmek. <em>(ileri düzey)</em></li>
   </ul></div>
 
   <h2>e:μ oranı</h2>
@@ -825,8 +832,11 @@ details.faq p{margin:.4rem 0 .2rem;color:var(--fg)}
     <li>Ayrıca küçük, rastgele tümsekler.</li>
   </ul>
 
+  <div class="adv">
+  <p class="advtag"><b>İleri düzey · isteğe bağlı</b> Bu bölümü atlayabilirsiniz. Histogramdaki tek bir tepeyi neden hemen keşif saymadığımızı merak edenler için.</p>
   <h2>Başka yere bak etkisi</h2>
   <p>Histogramda çok sayıda kutu varsa, bunlardan birinin şans eseri yukarı fırlaması beklenen bir şeydir. Örneğin bir kutunun ortalamasının en az iki standart sapma üstüne dalgalanma olasılığı ≈ %2,3 ise (tek yönlü, çan eğrisi yaklaşımında), 50 kutulu bir histogramda böyle bir tümseği ortalama ≈ 1 kutuda görmeyi bekleriz. Buna <dfn>başka yere bak etkisi</dfn> (look-elsewhere effect) denir: "Bir yerde" bir tümsek bulmak, belirli bir kütlede beklenen bir tepe bulmaktan çok daha kolaydır. Yeni bir parçacık iddiası için fizikçiler bu yüzden çok yüksek bir anlamlılık ister ve sonucu başka verilerle sınar.</p>
+  </div>
 
   <h2>Videokonferansa hazırlık</h2>
   <p>Videokonferansta okulunuzun sonuçlarını paylaşacak ve CERN'deki moderatörlere soru sorabileceksiniz. Hazırlanırken şunları düşünün:</p>
@@ -2446,7 +2456,7 @@ m8: [
   ["≈ 125 GeV, Higgs adayı","√8343 ≈ 91; ayrıca Higgs iki müona çok nadir bozunur."],
   ["≈ 80 GeV, W adayı","W iki müona bozunamaz; yük korunmaz."],
   ["≈ 3 GeV, J/ψ adayı","Bu √9 olurdu; 8343'ün karekökü çok daha büyüktür."]]},
- {q:"M² ≈ 2 p<sub>T1</sub> p<sub>T2</sub> [cosh(Δη) − cos(Δφ)] yaklaşık formülü ne zaman geçerlidir?", a:2, o:[
+ {q:"<span class='advq'>İleri düzey</span> M² ≈ 2 p<sub>T1</sub> p<sub>T2</sub> [cosh(Δη) − cos(Δφ)] yaklaşık formülü ne zaman geçerlidir?", a:2, o:[
   ["Leptonlar yavaşken","Yavaş leptonlarda kütle ihmal edilemez."],
   ["Yalnızca elektronlar için","Müonlar için de geçerlidir, yeter ki E ≫ m olsun."],
   ["Leptonların kütlesi enerjilerinin yanında ihmal edilebilecek kadar küçükse (E ≫ m)","Doğru: Z bozunumundaki birbirinden ayrık ve enerjik leptonlar için iyi çalışır."],
@@ -2532,7 +2542,7 @@ m11: [
   ["Higgs bozonu yoktur","Az olay, yokluğu da kanıtlamaz."],
   ["Bu olaylar kesinlikle hatalıdır","Olaylar ilginç adaylardır."],
   ["İlginç adaylar, ama bu veride sonuç çıkaracak kadar olay yok","Doğru: dürüst yorum budur."]]},
- {q:"“Başka yere bak” etkisi ne anlatır?", a:1, o:[
+ {q:"<span class='advq'>İleri düzey</span> “Başka yere bak” etkisi ne anlatır?", a:1, o:[
   ["Histogram yalnızca bir kütle aralığında incelenmelidir","Etki tersine, çok yere bakmanın sonucunu anlatır."],
   ["Çok kutulu bir histogramda bir yerde rastgele bir tümsek görmek olağandır","Doğru: bu yüzden tek bir tümseğe hemen anlam yüklenmez."],
   ["Başka okulların verisine bakmak yasaktır","Tersine, veriler birleştirilir."],
@@ -2574,7 +2584,7 @@ final: [
   ["Tam olarak 20 GeV","20 GeV bir yol göstericidir, sabit bir değer değildir."],
   ["Her zaman sıfır","Ölçüm hataları küçük bir MET oluşturabilir."],
   ["20 GeV'den küçük ya da hiç yok","Doğru."]]},
- {q:"Sırt sırta (Δφ = π) ve aynı η'lı iki lepton, her biri p<sub>T</sub> = 45 GeV. Değişmez kütle kaçtır? (M² ≈ 2 p<sub>T1</sub> p<sub>T2</sub> [cosh Δη − cos Δφ])", a:1, o:[
+ {q:"<span class='advq'>İleri düzey</span> Sırt sırta (Δφ = π) ve aynı η'lı iki lepton, her biri p<sub>T</sub> = 45 GeV. Değişmez kütle kaçtır? (M² ≈ 2 p<sub>T1</sub> p<sub>T2</sub> [cosh Δη − cos Δφ])", a:1, o:[
   ["45 GeV","Kütle tek bir leptonun p<sub>T</sub>'si değildir."],
   ["90 GeV","Doğru: M² = 2·45·45·(1 − (−1)) = 8100, M = 90 GeV."],
   ["0 GeV","Bu, aynı yönde giden iki lepton için olurdu."],

@@ -143,6 +143,10 @@ small{color:var(--muted)}
 .goals{border-left:3px solid var(--accent);padding:.2rem 0 .2rem 1rem;margin:1.2rem 0}
 .goals h3{margin:0 0 .2rem;font-size:1.05rem;font-family:var(--font-mono);font-weight:500;letter-spacing:.04em;text-transform:uppercase;color:var(--muted)}
 .goals ul{margin:.2rem 0}
+.adv{border-left:3px dashed var(--line);padding:.1rem 0 .1rem 1rem;margin:1.6rem 0}
+.adv > :is(p,ul,ol,h2,h3){max-width:820px}
+.advtag{color:var(--muted);font-size:.92rem}
+.advtag b,.advq{font-family:var(--font-mono);font-weight:500;font-size:.75rem;letter-spacing:.05em;text-transform:uppercase;color:var(--muted);border:1px solid var(--line);border-radius:4px;padding:.05em .45em;margin-right:.4em}
 .callout{border:1px solid var(--line);border-left:4px solid var(--warn);background:var(--surface);border-radius:0 6px 6px 0;padding:.7rem 1rem;margin:1.2rem 0;font-size:.95rem}
 .callout b.lbl{font-family:var(--font-mono);font-weight:500;font-size:.78rem;letter-spacing:.06em;text-transform:uppercase;color:var(--warn);display:block}
 .callout.info{border-left-color:var(--accent)}
@@ -649,7 +653,7 @@ details.faq p{margin:.4rem 0 .2rem;color:var(--fg)}
   <div class="goals"><h3>Learning goals</h3><ul>
     <li>Calculate the invariant mass from energy and momentum.</li>
     <li>Explain why the invariant mass comes out the same in every frame of observation.</li>
-    <li>Describe a track using pseudorapidity η and azimuthal angle φ, and apply the mass formula to an event with two leptons.</li>
+    <li>Describe a track using pseudorapidity η and azimuthal angle φ, and apply the mass formula to an event with two leptons. <em>(advanced)</em></li>
     <li>Say why a mass is entered only for neutral-particle candidates.</li>
   </ul></div>
 
@@ -662,6 +666,8 @@ details.faq p{margin:.4rem 0 .2rem;color:var(--fg)}
   <p>If two observers moving at different speeds watch the same event, the total energy they measure is different and so is the total momentum. But the combination E² − |<b class="vec">p</b>|² (in units where c = 1) is the same for all observers according to special relativity. When you rotate a rod, its x and y components change but its length does not; the invariant mass is like this "length" of the energy–momentum.</p>
   <p>In the parent particle's own rest frame the total momentum is zero and M equals the total energy: this is the mass of the particle. In the laboratory the Z can move slowly or fast; the E and p we measure are therefore different, but M stays the same: the reconstructed invariant mass is the same even for a fast-moving parent. In this way, from the leptons measured in the detector, we obtain the mass of the parent particle directly.</p>
 
+  <div class="adv">
+  <p class="advtag"><b>Advanced · optional</b> You can skip this part: on the masterclass day iSpy calculates the mass for you (<kbd>m</kbd> key). It is here for those who want to see where the formula comes from.</p>
   <h2>In the language of the detector: p<sub>T</sub>, η and φ</h2>
   <ul>
     <li><dfn>φ</dfn> (phi, azimuthal angle): in the transverse plane, the angle of the track with the x axis.</li>
@@ -689,6 +695,7 @@ details.faq p{margin:.4rem 0 .2rem;color:var(--fg)}
     <li>M ≈ √8343 ≈ 91.3 GeV. Very close to the mass of the Z boson (91.19 GeV): a good Z candidate.</li>
   </ol>
   <p>Let us check the same event with the full formula: the energies of the two muons are ≈ 46.92 GeV and ≈ 44.50 GeV, a total of ≈ 91.42 GeV; the magnitude of the total momentum is ≈ 3.80 GeV. M² = 91.42² − 3.80² ≈ 8343 GeV², so again M ≈ 91.3 GeV. In the laboratory this Z candidate was moving with a small momentum, but the calculated mass was not affected by it.</p>
+  </div>
 
   <h2>When do we enter the mass?</h2>
   <p>In CIMA the mass is entered only for <strong>neutral-particle</strong> (NP) candidates: events in which we see two or four leptons (Z, Higgs, J/ψ, Υ...). The mass is not entered for W candidates: because the longitudinal momentum of the neutrino is unknown, the mass of the W cannot be calculated from a single event with this formula.</p>
@@ -792,7 +799,7 @@ details.faq p{margin:.4rem 0 .2rem;color:var(--fg)}
     <li>Explain the expected values of the e:μ and W<sup>+</sup>:W<sup>−</sup> ratios and the reasons for them.</li>
     <li>Interpret the peaks in the 2-lepton and 4-lepton mass histograms.</li>
     <li>Estimate the statistical uncertainty of a count with √N.</li>
-    <li>Recognise the look-elsewhere effect and avoid over-interpretation.</li>
+    <li>Recognise the look-elsewhere effect and avoid over-interpretation. <em>(advanced)</em></li>
   </ul></div>
 
   <h2>The e:μ ratio</h2>
@@ -822,8 +829,11 @@ details.faq p{margin:.4rem 0 .2rem;color:var(--fg)}
     <li>Also small, random bumps.</li>
   </ul>
 
+  <div class="adv">
+  <p class="advtag"><b>Advanced · optional</b> You can skip this part. It is here for those who want to know why a single bump in a histogram is not yet a discovery.</p>
   <h2>The look-elsewhere effect</h2>
   <p>If a histogram has many bins, it is to be expected that one of them will jump up by chance. For example, if the probability that a bin fluctuates at least two standard deviations above its mean is ≈ 2.3% (one-sided, in the bell-curve approximation), then in a histogram with 50 bins we expect to see such a bump in ≈ 1 bin on average. This is called the <dfn>look-elsewhere effect</dfn>: finding a bump "somewhere" is much easier than finding an expected peak at a specific mass. This is why, for a claim of a new particle, physicists demand a very high significance and test the result with other data.</p>
+  </div>
 
   <h2>Preparing for the videoconference</h2>
   <p>In the videoconference you will share your school's results and be able to ask the moderators at CERN questions. As you prepare, think about the following:</p>
@@ -2442,7 +2452,7 @@ m8: [
   ["≈ 125 GeV, Higgs candidate","√8343 ≈ 91; also, the Higgs decays into two muons only very rarely."],
   ["≈ 80 GeV, W candidate","A W cannot decay into two muons; charge would not be conserved."],
   ["≈ 3 GeV, J/ψ candidate","That would be √9; the square root of 8343 is much larger."]]},
- {q:"When is the approximate formula M² ≈ 2 p<sub>T1</sub> p<sub>T2</sub> [cosh(Δη) − cos(Δφ)] valid?", a:2, o:[
+ {q:"<span class='advq'>Advanced</span> When is the approximate formula M² ≈ 2 p<sub>T1</sub> p<sub>T2</sub> [cosh(Δη) − cos(Δφ)] valid?", a:2, o:[
   ["When the leptons are slow","For slow leptons the mass cannot be neglected."],
   ["Only for electrons","It is valid for muons too, as long as E ≫ m."],
   ["When the mass of the leptons is small enough to neglect compared with their energy (E ≫ m)","Correct: this works well for the separated, energetic leptons of Z decays."],
@@ -2528,7 +2538,7 @@ m11: [
   ["The Higgs boson does not exist","Few events do not prove its absence either."],
   ["These events are definitely wrong","The events are interesting candidates."],
   ["Interesting candidates, but there are not enough events in this data to draw a conclusion","Correct: this is the honest interpretation."]]},
- {q:"What does the “look-elsewhere” effect describe?", a:1, o:[
+ {q:"<span class='advq'>Advanced</span> What does the “look-elsewhere” effect describe?", a:1, o:[
   ["A histogram should be examined in only one mass range","The effect describes the opposite: the consequence of looking in many places."],
   ["In a histogram with many bins it is normal to see a random bump somewhere","Correct: this is why meaning is not read into a single bump right away."],
   ["Looking at the data of other schools is forbidden","On the contrary, the data are combined."],
@@ -2570,7 +2580,7 @@ final: [
   ["Exactly 20 GeV","20 GeV is a guide, not a fixed value."],
   ["Always zero","Measurement errors can create a small MET."],
   ["Smaller than 20 GeV or absent","Correct."]]},
- {q:"Two leptons back to back (Δφ = π) with the same η, each with p<sub>T</sub> = 45 GeV. What is the invariant mass? (M² ≈ 2 p<sub>T1</sub> p<sub>T2</sub> [cosh Δη − cos Δφ])", a:1, o:[
+ {q:"<span class='advq'>Advanced</span> Two leptons back to back (Δφ = π) with the same η, each with p<sub>T</sub> = 45 GeV. What is the invariant mass? (M² ≈ 2 p<sub>T1</sub> p<sub>T2</sub> [cosh Δη − cos Δφ])", a:1, o:[
   ["45 GeV","The mass is not the p<sub>T</sub> of a single lepton."],
   ["90 GeV","Correct: M² = 2·45·45·(1 − (−1)) = 8100, M = 90 GeV."],
   ["0 GeV","That would be the case for two leptons going in the same direction."],

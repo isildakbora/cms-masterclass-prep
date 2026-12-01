@@ -258,7 +258,7 @@ m8: [
   ["≈ 125 GeV, Higgs candidate","√8343 ≈ 91; also, the Higgs decays into two muons only very rarely."],
   ["≈ 80 GeV, W candidate","A W cannot decay into two muons; charge would not be conserved."],
   ["≈ 3 GeV, J/ψ candidate","That would be √9; the square root of 8343 is much larger."]]},
- {q:"When is the approximate formula M² ≈ 2 p<sub>T1</sub> p<sub>T2</sub> [cosh(Δη) − cos(Δφ)] valid?", a:2, o:[
+ {q:"<span class='advq'>Advanced</span> When is the approximate formula M² ≈ 2 p<sub>T1</sub> p<sub>T2</sub> [cosh(Δη) − cos(Δφ)] valid?", a:2, o:[
   ["When the leptons are slow","For slow leptons the mass cannot be neglected."],
   ["Only for electrons","It is valid for muons too, as long as E ≫ m."],
   ["When the mass of the leptons is small enough to neglect compared with their energy (E ≫ m)","Correct: this works well for the separated, energetic leptons of Z decays."],
@@ -344,7 +344,7 @@ m11: [
   ["The Higgs boson does not exist","Few events do not prove its absence either."],
   ["These events are definitely wrong","The events are interesting candidates."],
   ["Interesting candidates, but there are not enough events in this data to draw a conclusion","Correct: this is the honest interpretation."]]},
- {q:"What does the “look-elsewhere” effect describe?", a:1, o:[
+ {q:"<span class='advq'>Advanced</span> What does the “look-elsewhere” effect describe?", a:1, o:[
   ["A histogram should be examined in only one mass range","The effect describes the opposite: the consequence of looking in many places."],
   ["In a histogram with many bins it is normal to see a random bump somewhere","Correct: this is why meaning is not read into a single bump right away."],
   ["Looking at the data of other schools is forbidden","On the contrary, the data are combined."],
@@ -386,7 +386,7 @@ final: [
   ["Exactly 20 GeV","20 GeV is a guide, not a fixed value."],
   ["Always zero","Measurement errors can create a small MET."],
   ["Smaller than 20 GeV or absent","Correct."]]},
- {q:"Two leptons back to back (Δφ = π) with the same η, each with p<sub>T</sub> = 45 GeV. What is the invariant mass? (M² ≈ 2 p<sub>T1</sub> p<sub>T2</sub> [cosh Δη − cos Δφ])", a:1, o:[
+ {q:"<span class='advq'>Advanced</span> Two leptons back to back (Δφ = π) with the same η, each with p<sub>T</sub> = 45 GeV. What is the invariant mass? (M² ≈ 2 p<sub>T1</sub> p<sub>T2</sub> [cosh Δη − cos Δφ])", a:1, o:[
   ["45 GeV","The mass is not the p<sub>T</sub> of a single lepton."],
   ["90 GeV","Correct: M² = 2·45·45·(1 − (−1)) = 8100, M = 90 GeV."],
   ["0 GeV","That would be the case for two leptons going in the same direction."],
